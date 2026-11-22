@@ -3,7 +3,7 @@ name = "local-elections-rajasthan"
 version = "1.0.0"
 description = "Rajasthan local-election records and reproducible data transformations"
 readme = "README.md"
-authors = [{ name = "Gaurav Sood", email = "contact@gsood.com" }, { name = "Suriyan Laohaprapanon" }]
+authors = [{ name = "Gaurav Sood" }, { name = "Suriyan Laohaprapanon" }]
 license = "MIT"
 license-files = ["LICENSE"]
 keywords = ["Rajasthan", "elections", "panchayats", "reservation", "data"]
