@@ -1,0 +1,648 @@
+
+                                    <table class="overflow-y">
+                                        <thead>
+                                            <tr>
+                                                <th rowspan="2" style="text-align: center; vertical-align: middle">SN</th>
+                                                <th rowspan="2" style="vertical-align: middle">Name Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Category Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    Contesting Candidate</th>
+                                                <th rowspan="2" style="vertical-align: middle">Elected Unoppose
+                                                    <br />
+                                                    (Yes/No)</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Electorate Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Polled Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Rejected Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Valid Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Poll %</th>
+                                                <th rowspan="2" style="vertical-align: middle">Winner Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">View Pledge</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Winner</th>
+                                                <th rowspan="2" style="vertical-align: middle">Runnerup Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Runnerup</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    NOTA Count</th>
+                                                <th rowspan="2" style="vertical-align: middle">Tendered Votes</th>
+                                            </tr>
+                                        </thead>
+                                
+                                    <tr>
+                                        <td>1</td>
+                                        <td>Balwara</td>
+                                        <td>ST (Woman)</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>5824</td>
+                                        <td>4206</td>
+                                        <td>198</td>
+                                        <td>4008</td>
+                                        <td>68.82</td>
+                                        <td>रमीला बरण्डा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_0" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P50P59AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P50P59AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1049</td>
+                                        <td>चम्पा</td>
+                                        <td>961</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>2</td>
+                                        <td>BHATPUR</td>
+                                        <td>ST (Woman)</td>
+                                        <td>10</td>
+                                        <td>NO</td>
+                                        <td>2150</td>
+                                        <td>1802</td>
+                                        <td>81</td>
+                                        <td>1721</td>
+                                        <td>80.05</td>
+                                        <td> सरोज कटारा </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_1" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P44P48AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P44P48AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>709</td>
+                                        <td>तारा कटारा </td>
+                                        <td>332</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>3</td>
+                                        <td>Bhatwara</td>
+                                        <td>ST (Woman)</td>
+                                        <td>10</td>
+                                        <td>NO</td>
+                                        <td>2467</td>
+                                        <td>1907</td>
+                                        <td>113</td>
+                                        <td>1794</td>
+                                        <td>72.72</td>
+                                        <td>कैलाश परमार</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_2" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P39P07AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P39P07AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>469</td>
+                                        <td>शिला कटारा</td>
+                                        <td>236</td>
+                                        <td>8</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>4</td>
+                                        <td>BILRI</td>
+                                        <td>ST</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2631</td>
+                                        <td>2096</td>
+                                        <td>59</td>
+                                        <td>2037</td>
+                                        <td>77.42</td>
+                                        <td> देवीलाल कटारा </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_3" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P44P09AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P44P09AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>997</td>
+                                        <td> रवि कुमार </td>
+                                        <td>635</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>5</td>
+                                        <td>Bori</td>
+                                        <td>ST</td>
+                                        <td>12</td>
+                                        <td>NO</td>
+                                        <td>2625</td>
+                                        <td>2010</td>
+                                        <td>100</td>
+                                        <td>1910</td>
+                                        <td>72.76</td>
+                                        <td>बबली डामोर </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_4" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P52P33AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P52P33AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>738</td>
+                                        <td>अभिषेक बरण्डा </td>
+                                        <td>404</td>
+                                        <td>70</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>6</td>
+                                        <td>Chak Mahudi</td>
+                                        <td>ST (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>2566</td>
+                                        <td>1908</td>
+                                        <td>49</td>
+                                        <td>1859</td>
+                                        <td>72.45</td>
+                                        <td>सीता कुमारी खराडी </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_5" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P50P28AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P50P28AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>595</td>
+                                        <td>हीना रोत</td>
+                                        <td>361</td>
+                                        <td>3</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>7</td>
+                                        <td>Dhumaniya</td>
+                                        <td>ST (Woman)</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2097</td>
+                                        <td>1609</td>
+                                        <td>58</td>
+                                        <td>1551</td>
+                                        <td>73.96</td>
+                                        <td>सवीता देवी</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_6" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P41P30AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P41P30AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>746</td>
+                                        <td>माया कुमारी कलासुआ </td>
+                                        <td>456</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>8</td>
+                                        <td>Garamoraiya</td>
+                                        <td>ST (Woman)</td>
+                                        <td>10</td>
+                                        <td>NO</td>
+                                        <td>2326</td>
+                                        <td>1786</td>
+                                        <td>133</td>
+                                        <td>1653</td>
+                                        <td>71.07</td>
+                                        <td>पिंकी कलासुआ</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_7" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P35P21AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P35P21AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>637</td>
+                                        <td>मीरा देवी बरण्डा</td>
+                                        <td>207</td>
+                                        <td>4</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>9</td>
+                                        <td>Ghooghra</td>
+                                        <td>ST</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>3559</td>
+                                        <td>2872</td>
+                                        <td>125</td>
+                                        <td>2747</td>
+                                        <td>77.18</td>
+                                        <td>कमल चन्द कोटेड़</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_8" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P38P40AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P38P40AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>907</td>
+                                        <td>नरेन्द्र कुमार डोडियार</td>
+                                        <td>756</td>
+                                        <td>10</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>10</td>
+                                        <td>Gokulpura</td>
+                                        <td>ST</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>1869</td>
+                                        <td>1420</td>
+                                        <td>44</td>
+                                        <td>1376</td>
+                                        <td>73.62</td>
+                                        <td>बाबुलाल </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_9" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P42P13AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P42P13AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>423</td>
+                                        <td>महिपाल </td>
+                                        <td>411</td>
+                                        <td>4</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>11</td>
+                                        <td>Kankradara</td>
+                                        <td>ST (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>2498</td>
+                                        <td>1918</td>
+                                        <td>125</td>
+                                        <td>1793</td>
+                                        <td>71.78</td>
+                                        <td>मनिषा कुमारी अहारी</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_10" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P50P11AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P50P11AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>473</td>
+                                        <td>कमला </td>
+                                        <td>345</td>
+                                        <td>10</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>12</td>
+                                        <td>KHEMAROO</td>
+                                        <td>ST</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>2639</td>
+                                        <td>2267</td>
+                                        <td>105</td>
+                                        <td>2162</td>
+                                        <td>81.92</td>
+                                        <td>सुरेश</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_11" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P37P55AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P37P55AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>749</td>
+                                        <td>लालशंकर</td>
+                                        <td>621</td>
+                                        <td>11</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>13</td>
+                                        <td>Khera Kachwasa</td>
+                                        <td>ST</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>2155</td>
+                                        <td>1754</td>
+                                        <td>76</td>
+                                        <td>1678</td>
+                                        <td>77.87</td>
+                                        <td>नरेश कुमार खराडी </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_12" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P49P25AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P49P25AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1099</td>
+                                        <td>बसंतलाल खराडी </td>
+                                        <td>477</td>
+                                        <td>19</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>14</td>
+                                        <td>Kherwara</td>
+                                        <td>ST</td>
+                                        <td>11</td>
+                                        <td>NO</td>
+                                        <td>2391</td>
+                                        <td>1939</td>
+                                        <td>66</td>
+                                        <td>1873</td>
+                                        <td>78.34</td>
+                                        <td>गणेश लाल </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_13" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P36P53AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P36P53AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>727</td>
+                                        <td>शान्ति लाल डामोर</td>
+                                        <td>241</td>
+                                        <td>10</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>15</td>
+                                        <td>Majhola</td>
+                                        <td>ST</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2411</td>
+                                        <td>1945</td>
+                                        <td>50</td>
+                                        <td>1895</td>
+                                        <td>78.60</td>
+                                        <td>जमना घोघरा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_14" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P37P15AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P37P15AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1104</td>
+                                        <td>देवीलाल</td>
+                                        <td>441</td>
+                                        <td>18</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>16</td>
+                                        <td>Mathugamda Pal</td>
+                                        <td>ST</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>3979</td>
+                                        <td>3137</td>
+                                        <td>140</td>
+                                        <td>2997</td>
+                                        <td>75.32</td>
+                                        <td>जितेन्द्र प्रसाद कटारा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_15" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P46P42AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P46P42AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>898</td>
+                                        <td>राजेन्द्र कुमार कटारा </td>
+                                        <td>737</td>
+                                        <td>16</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>17</td>
+                                        <td>Mathugamra Khas</td>
+                                        <td>ST</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>1748</td>
+                                        <td>1268</td>
+                                        <td>55</td>
+                                        <td>1213</td>
+                                        <td>69.39</td>
+                                        <td>दिलीप कुमार कटारा </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_16" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P49P11AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P49P11AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>279</td>
+                                        <td>शारदा </td>
+                                        <td>268</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>18</td>
+                                        <td>Pagara</td>
+                                        <td>ST (Woman)</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>1912</td>
+                                        <td>1394</td>
+                                        <td>58</td>
+                                        <td>1336</td>
+                                        <td>69.87</td>
+                                        <td>कृपा परमार </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_17" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P50P40AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P50P40AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>511</td>
+                                        <td>माया अहारी </td>
+                                        <td>423</td>
+                                        <td>11</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>19</td>
+                                        <td>Pipalada</td>
+                                        <td>ST (Woman)</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2047</td>
+                                        <td>1600</td>
+                                        <td>82</td>
+                                        <td>1518</td>
+                                        <td>74.16</td>
+                                        <td>चम्पा आमलीया  </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_18" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P45P46AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P45P46AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>916</td>
+                                        <td>हीना कुमारी कोटेड </td>
+                                        <td>322</td>
+                                        <td>4</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>20</td>
+                                        <td>SATI RAMPUR</td>
+                                        <td>ST (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>2209</td>
+                                        <td>1808</td>
+                                        <td>100</td>
+                                        <td>1708</td>
+                                        <td>77.32</td>
+                                        <td>दुर्गा </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_19" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P45P20AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P45P20AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>653</td>
+                                        <td>अनिता कोटेड </td>
+                                        <td>330</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>21</td>
+                                        <td>Sidri Kherwara</td>
+                                        <td>ST</td>
+                                        <td>16</td>
+                                        <td>NO</td>
+                                        <td>3517</td>
+                                        <td>2663</td>
+                                        <td>143</td>
+                                        <td>2520</td>
+                                        <td>71.65</td>
+                                        <td>बाबुलाल परमार </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_20" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P48P52AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P48P52AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>405</td>
+                                        <td>तुलसीराम कटारा </td>
+                                        <td>362</td>
+                                        <td>12</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>22</td>
+                                        <td>Sulai</td>
+                                        <td>ST (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>2042</td>
+                                        <td>1607</td>
+                                        <td>92</td>
+                                        <td>1515</td>
+                                        <td>74.19</td>
+                                        <td>मेनका परमार </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_21" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P52P49AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P52P49AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>642</td>
+                                        <td>अमृता मीणा </td>
+                                        <td>272</td>
+                                        <td>9</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>23</td>
+                                        <td>Sundarpur</td>
+                                        <td>ST (Woman)</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>3807</td>
+                                        <td>2795</td>
+                                        <td>153</td>
+                                        <td>2642</td>
+                                        <td>69.40</td>
+                                        <td>उर्मिला पद्मात</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_22" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P48P24AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P48P24AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>2029</td>
+                                        <td>योगिता ननोमा </td>
+                                        <td>480</td>
+                                        <td>24</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>24</td>
+                                        <td>Surpur</td>
+                                        <td>ST</td>
+                                        <td>11</td>
+                                        <td>NO</td>
+                                        <td>2462</td>
+                                        <td>1991</td>
+                                        <td>82</td>
+                                        <td>1909</td>
+                                        <td>77.54</td>
+                                        <td>अमृतलाल परमार </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_23" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P47P06AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P47P06AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>510</td>
+                                        <td>राजेन्द्र मनात </td>
+                                        <td>488</td>
+                                        <td>6</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>25</td>
+                                        <td>Thana</td>
+                                        <td>ST</td>
+                                        <td>12</td>
+                                        <td>NO</td>
+                                        <td>3747</td>
+                                        <td>2670</td>
+                                        <td>136</td>
+                                        <td>2534</td>
+                                        <td>67.63</td>
+                                        <td>गोविन्द </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_24" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P41P14AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P41P14AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>972</td>
+                                        <td>बद्रीलाल</td>
+                                        <td>745</td>
+                                        <td>8</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>26</td>
+                                        <td>Tijwad</td>
+                                        <td>ST (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>1975</td>
+                                        <td>1526</td>
+                                        <td>60</td>
+                                        <td>1466</td>
+                                        <td>74.23</td>
+                                        <td>विमला माल</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_25" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P39P25AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P39P25AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>486</td>
+                                        <td>शीला कटारा </td>
+                                        <td>350</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>27</td>
+                                        <td>Upargaon</td>
+                                        <td>ST (Woman)</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>2523</td>
+                                        <td>2019</td>
+                                        <td>70</td>
+                                        <td>1949</td>
+                                        <td>77.25</td>
+                                        <td>भगवती देवी</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_26" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P49P53AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P49P53AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>721</td>
+                                        <td>सोनी अहारी </td>
+                                        <td>475</td>
+                                        <td>41</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>28</td>
+                                        <td>Vajrada</td>
+                                        <td>ST</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>1997</td>
+                                        <td>1566</td>
+                                        <td>88</td>
+                                        <td>1478</td>
+                                        <td>74.01</td>
+                                        <td>जीवनलाल कटारा </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_27" title="Download PDF here" CommandArgument="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P47P56AM.pdf" href="/Nominations/105_SARPANCH_DEODUNG1_11K2K202611P47P56AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>736</td>
+                                        <td>जितेन्द्र कुमार पारगी </td>
+                                        <td>459</td>
+                                        <td>4</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    </table>
+                                

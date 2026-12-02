@@ -1,4 +1,81 @@
 {
+  "2026/council_bodies.parquet": {
+    "sha256": "5aeb816f0a22891567691e9251bd4f8ee9f9dbd74acecbe54f3c8f171abb5974",
+    "rows": 458,
+    "cols": 8,
+    "bytes": 19382,
+    "columns": [
+      "body_key",
+      "office",
+      "district",
+      "body_name",
+      "body_id",
+      "seats",
+      "declared",
+      "source_file"
+    ],
+    "collection": "chunavdata_councils_2026",
+    "status": "provisional"
+  },
+  "2026/council_party_counts.parquet": {
+    "sha256": "83005bddb632b8f11f9642e31aaf6295d3f2d7fe1d80a06bbb4ea751b2be554c",
+    "rows": 10128,
+    "cols": 4,
+    "bytes": 28328,
+    "columns": [
+      "source_file",
+      "source_row",
+      "party_code",
+      "count"
+    ],
+    "collection": "chunavdata_councils_2026",
+    "status": "provisional"
+  },
+  "2026/council_party_report_rows.parquet": {
+    "sha256": "1ad37e4bdd035618e59d5dab3fab0613eca5714a1a20426fedee0ebc09fc1bab",
+    "rows": 1066,
+    "cols": 13,
+    "bytes": 20098,
+    "columns": [
+      "source_file",
+      "source_row",
+      "office",
+      "measure",
+      "scope",
+      "district",
+      "body_name",
+      "district_id",
+      "body_id",
+      "printed_serial",
+      "body_count",
+      "seats",
+      "reported_total"
+    ],
+    "collection": "chunavdata_councils_2026",
+    "status": "provisional"
+  },
+  "2026/council_ward_results.parquet": {
+    "sha256": "9d36a6c251a473f7946ef769bfbbbde7dbd7bf286458fedeac3e53983a80f961",
+    "rows": 8793,
+    "cols": 12,
+    "bytes": 270543,
+    "columns": [
+      "body_key",
+      "ward",
+      "reserved_raw",
+      "winner_name",
+      "winner_party",
+      "winner_votes",
+      "unopposed",
+      "runner_up_name",
+      "runner_up_party",
+      "runner_up_votes",
+      "margin",
+      "source_row"
+    ],
+    "collection": "chunavdata_councils_2026",
+    "status": "provisional"
+  },
   "linkage/gp_lgd_crosswalk.parquet": {
     "sha256": "3a30702011c86c2227542082f4dd44b83068d685d547de55736cbbebc27e0e40",
     "rows": 6473,
@@ -14,17 +91,6 @@
       "match_type",
       "match_distance",
       "match_confidence"
-    ]
-  },
-  "linkage/sarpanch_lgd.parquet": {
-    "sha256": "55920c4dc5843f6e8521a00c66482ce2f129c47e60b1f04bdbecb6c8067d0517",
-    "rows": 24465,
-    "cols": 3,
-    "bytes": 143741,
-    "columns": [
-      "source_id",
-      "lgd_gp_code",
-      "lgd_basis"
     ]
   },
   "nomination_stats.parquet": {
@@ -254,6 +320,17 @@
       "candidate_children_from_1995_11_28",
       "candidate_mobile",
       "candidate_email"
+    ]
+  },
+  "linkage/sarpanch_lgd.parquet": {
+    "sha256": "55920c4dc5843f6e8521a00c66482ce2f129c47e60b1f04bdbecb6c8067d0517",
+    "rows": 24465,
+    "cols": 3,
+    "bytes": 143741,
+    "columns": [
+      "source_id",
+      "lgd_gp_code",
+      "lgd_basis"
     ]
   },
   "linkage/sarpanch_2005_2010.parquet": {
@@ -547,6 +624,38 @@
       "votes_nota",
       "votes_tendered"
     ]
+  },
+  "2026/sarpanch_winners.parquet": {
+    "sha256": "3f4f162a3c6c15f8b233d9438800b53c09f85ee3c8f3dec163f57fa5f6cf6854",
+    "rows": 14199,
+    "cols": 22,
+    "bytes": 976371,
+    "columns": [
+      "source_file",
+      "district_raw",
+      "samiti_raw",
+      "source_row",
+      "gp_raw",
+      "reserved_raw",
+      "candidate_count",
+      "unopposed",
+      "electors",
+      "votes_polled",
+      "votes_rejected",
+      "votes_valid",
+      "poll_pct",
+      "winner_name",
+      "pledge_path",
+      "winner_votes",
+      "runner_up_name",
+      "runner_up_votes",
+      "nota_votes",
+      "votes_tendered",
+      "pledge_label",
+      "pledge_command_argument"
+    ],
+    "collection": "chunavdata_sarpanch_2026",
+    "status": "provisional"
   },
   "ward_member_winners.parquet": {
     "sha256": "923d02c685137ecec9ebcb8c3b6e301e85d6a4002e606303b0e8a65cef4042fc",

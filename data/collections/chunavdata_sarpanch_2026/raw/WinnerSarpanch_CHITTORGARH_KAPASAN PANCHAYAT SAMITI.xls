@@ -1,0 +1,670 @@
+
+                                    <table class="overflow-y">
+                                        <thead>
+                                            <tr>
+                                                <th rowspan="2" style="text-align: center; vertical-align: middle">SN</th>
+                                                <th rowspan="2" style="vertical-align: middle">Name Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Category Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    Contesting Candidate</th>
+                                                <th rowspan="2" style="vertical-align: middle">Elected Unoppose
+                                                    <br />
+                                                    (Yes/No)</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Electorate Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Polled Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Rejected Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Valid Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Poll %</th>
+                                                <th rowspan="2" style="vertical-align: middle">Winner Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">View Pledge</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Winner</th>
+                                                <th rowspan="2" style="vertical-align: middle">Runnerup Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Runnerup</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    NOTA Count</th>
+                                                <th rowspan="2" style="vertical-align: middle">Tendered Votes</th>
+                                            </tr>
+                                        </thead>
+                                
+                                    <tr>
+                                        <td>1</td>
+                                        <td>Balarada</td>
+                                        <td>General (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>3327</td>
+                                        <td>2924</td>
+                                        <td>90</td>
+                                        <td>2834</td>
+                                        <td>85.18</td>
+                                        <td>SOSAR</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_0" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P30P30PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P30P30PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>806</td>
+                                        <td>ANKITA</td>
+                                        <td>521</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>2</td>
+                                        <td>Bamniya</td>
+                                        <td>General</td>
+                                        <td>18</td>
+                                        <td>NO</td>
+                                        <td>3033</td>
+                                        <td>2593</td>
+                                        <td>51</td>
+                                        <td>2542</td>
+                                        <td>83.81</td>
+                                        <td>SHAMBHU LAL</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_1" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P30P12PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P30P12PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>488</td>
+                                        <td>DEVI LAL</td>
+                                        <td>304</td>
+                                        <td>8</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>3</td>
+                                        <td>Banakiya Kala</td>
+                                        <td>General</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2540</td>
+                                        <td>2317</td>
+                                        <td>124</td>
+                                        <td>2193</td>
+                                        <td>86.34</td>
+                                        <td>POOJA AHIR</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_2" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P24P55PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P24P55PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>894</td>
+                                        <td>MOHAN LAL</td>
+                                        <td>749</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>4</td>
+                                        <td>Bhimkhand</td>
+                                        <td>ST</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2126</td>
+                                        <td>1616</td>
+                                        <td>69</td>
+                                        <td>1547</td>
+                                        <td>72.77</td>
+                                        <td>KALU</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_3" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P30P56PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P30P56PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>748</td>
+                                        <td>UDAY RAM</td>
+                                        <td>598</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>5</td>
+                                        <td>Chakura</td>
+                                        <td>General</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2070</td>
+                                        <td>1774</td>
+                                        <td>52</td>
+                                        <td>1722</td>
+                                        <td>83.19</td>
+                                        <td>DINESH JAAT</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_4" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P27P05PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P27P05PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>732</td>
+                                        <td>RAJMAL JAAT</td>
+                                        <td>540</td>
+                                        <td>6</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>6</td>
+                                        <td>Chhapari</td>
+                                        <td>SC (Woman)</td>
+                                        <td>16</td>
+                                        <td>NO</td>
+                                        <td>2779</td>
+                                        <td>2354</td>
+                                        <td>93</td>
+                                        <td>2261</td>
+                                        <td>81.36</td>
+                                        <td>DEU BAI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_5" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P28P42PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P28P42PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>745</td>
+                                        <td>SITA</td>
+                                        <td>455</td>
+                                        <td>6</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>7</td>
+                                        <td>Dama Khera</td>
+                                        <td>General (Woman)</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2655</td>
+                                        <td>2340</td>
+                                        <td>34</td>
+                                        <td>2306</td>
+                                        <td>86.85</td>
+                                        <td>MANJU </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_6" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P28P04PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P28P04PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>892</td>
+                                        <td>PARAS</td>
+                                        <td>867</td>
+                                        <td>10</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>8</td>
+                                        <td>Devariya</td>
+                                        <td>SC</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>2309</td>
+                                        <td>1813</td>
+                                        <td>104</td>
+                                        <td>1709</td>
+                                        <td>74.01</td>
+                                        <td>PRAKASH</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_7" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P26P20PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P26P20PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>839</td>
+                                        <td>MAHESH</td>
+                                        <td>681</td>
+                                        <td>17</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>9</td>
+                                        <td>Dhamana</td>
+                                        <td>OBC</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>3302</td>
+                                        <td>2611</td>
+                                        <td>57</td>
+                                        <td>2554</td>
+                                        <td>77.35</td>
+                                        <td>LOKESH</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_8" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P31P42PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P31P42PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>990</td>
+                                        <td>HEMANT KUMAR</td>
+                                        <td>698</td>
+                                        <td>15</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>10</td>
+                                        <td>Dowani</td>
+                                        <td>General</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>2027</td>
+                                        <td>1738</td>
+                                        <td>44</td>
+                                        <td>1694</td>
+                                        <td>83.57</td>
+                                        <td>SAVITRI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_9" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P31P58PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P31P58PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>766</td>
+                                        <td>DEVILAL</td>
+                                        <td>592</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>11</td>
+                                        <td>Hathiyana</td>
+                                        <td>General (Woman)</td>
+                                        <td>14</td>
+                                        <td>NO</td>
+                                        <td>2590</td>
+                                        <td>2237</td>
+                                        <td>63</td>
+                                        <td>2174</td>
+                                        <td>83.94</td>
+                                        <td>KAMALA BAI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_10" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P24P42PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P24P42PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>395</td>
+                                        <td>TARA</td>
+                                        <td>395</td>
+                                        <td>21</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>12</td>
+                                        <td>Hingoriya</td>
+                                        <td>OBC (Woman)</td>
+                                        <td>13</td>
+                                        <td>NO</td>
+                                        <td>2193</td>
+                                        <td>1924</td>
+                                        <td>104</td>
+                                        <td>1820</td>
+                                        <td>82.99</td>
+                                        <td>MAMATA VAISHNAV</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_11" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P29P36PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P29P36PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>470</td>
+                                        <td>KANKU DEVI</td>
+                                        <td>358</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>13</td>
+                                        <td>Hiraji ka kheda</td>
+                                        <td>SC (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>1838</td>
+                                        <td>1609</td>
+                                        <td>96</td>
+                                        <td>1513</td>
+                                        <td>82.32</td>
+                                        <td>GEETA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_12" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P29P58PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P29P58PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>443</td>
+                                        <td>KAVITA</td>
+                                        <td>392</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>14</td>
+                                        <td>Kankaria</td>
+                                        <td>OBC</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>1992</td>
+                                        <td>1757</td>
+                                        <td>59</td>
+                                        <td>1698</td>
+                                        <td>85.24</td>
+                                        <td>DINESH</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_13" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P27P21PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P27P21PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>642</td>
+                                        <td>KANHAIYALAL</td>
+                                        <td>588</td>
+                                        <td>7</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>15</td>
+                                        <td>Kanrookada</td>
+                                        <td>General</td>
+                                        <td>10</td>
+                                        <td>NO</td>
+                                        <td>2451</td>
+                                        <td>2234</td>
+                                        <td>69</td>
+                                        <td>2165</td>
+                                        <td>88.33</td>
+                                        <td>LEHRU LAL</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_14" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P30P45PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P30P45PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1014</td>
+                                        <td>RAMESHWAR LAL JAT</td>
+                                        <td>532</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>16</td>
+                                        <td>Karjali</td>
+                                        <td>General (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>2146</td>
+                                        <td>1597</td>
+                                        <td>65</td>
+                                        <td>1532</td>
+                                        <td>71.39</td>
+                                        <td>VARSHA KUMARI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_15" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P27P51PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P27P51PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>765</td>
+                                        <td>RUPA GOTHWAL</td>
+                                        <td>334</td>
+                                        <td>8</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>17</td>
+                                        <td>Langach</td>
+                                        <td>OBC</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2986</td>
+                                        <td>2667</td>
+                                        <td>93</td>
+                                        <td>2574</td>
+                                        <td>86.20</td>
+                                        <td>RATAN LAL JAT</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_16" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P25P48PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P25P48PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>805</td>
+                                        <td>NARAYAN LAL JAT</td>
+                                        <td>789</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>18</td>
+                                        <td>Mungana</td>
+                                        <td>General</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>3186</td>
+                                        <td>2674</td>
+                                        <td>54</td>
+                                        <td>2620</td>
+                                        <td>82.23</td>
+                                        <td>KAILASH CHANDRA </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_17" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P29P04PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P29P04PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1190</td>
+                                        <td>MUKESH JAT</td>
+                                        <td>966</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>19</td>
+                                        <td>Nimbahera</td>
+                                        <td>ST (Woman)</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>3436</td>
+                                        <td>2580</td>
+                                        <td>100</td>
+                                        <td>2480</td>
+                                        <td>72.18</td>
+                                        <td>GYARSI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_18" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P26P12PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P26P12PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1070</td>
+                                        <td>NOSI</td>
+                                        <td>868</td>
+                                        <td>20</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>20</td>
+                                        <td>Pandoli Station</td>
+                                        <td>General (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>2625</td>
+                                        <td>2346</td>
+                                        <td>78</td>
+                                        <td>2268</td>
+                                        <td>86.40</td>
+                                        <td>KAVITA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_19" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P25P59PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P25P59PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>874</td>
+                                        <td>SUMAN KUMARI</td>
+                                        <td>596</td>
+                                        <td>3</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>21</td>
+                                        <td>Ramthali</td>
+                                        <td>General (Woman)</td>
+                                        <td>10</td>
+                                        <td>NO</td>
+                                        <td>1984</td>
+                                        <td>1757</td>
+                                        <td>63</td>
+                                        <td>1694</td>
+                                        <td>85.38</td>
+                                        <td>BHAGGU BAI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_20" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P32P12PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P32P12PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>415</td>
+                                        <td>SHYAMU BAI</td>
+                                        <td>292</td>
+                                        <td>3</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>22</td>
+                                        <td>Roliya</td>
+                                        <td>OBC (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2639</td>
+                                        <td>2378</td>
+                                        <td>85</td>
+                                        <td>2293</td>
+                                        <td>86.89</td>
+                                        <td>SEEMA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_21" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P26P46PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P26P46PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1138</td>
+                                        <td>SANTOSH DEVI</td>
+                                        <td>373</td>
+                                        <td>3</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>23</td>
+                                        <td>Roopa Kheri</td>
+                                        <td>General (Woman)</td>
+                                        <td>10</td>
+                                        <td>NO</td>
+                                        <td>2621</td>
+                                        <td>2326</td>
+                                        <td>106</td>
+                                        <td>2220</td>
+                                        <td>84.70</td>
+                                        <td>HEMLATA KANWAR</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_22" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P29P21PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P29P21PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>657</td>
+                                        <td>NARAYANI BAI</td>
+                                        <td>419</td>
+                                        <td>5</td>
+                                        <td>2</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>24</td>
+                                        <td>Singhpur</td>
+                                        <td>ST</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>4734</td>
+                                        <td>3906</td>
+                                        <td>130</td>
+                                        <td>3776</td>
+                                        <td>79.76</td>
+                                        <td>BHERU</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_23" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P27P37PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P27P37PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1466</td>
+                                        <td>LALU RAM</td>
+                                        <td>1132</td>
+                                        <td>10</td>
+                                        <td>2</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>25</td>
+                                        <td>Surpur</td>
+                                        <td>General</td>
+                                        <td>12</td>
+                                        <td>NO</td>
+                                        <td>2633</td>
+                                        <td>2354</td>
+                                        <td>52</td>
+                                        <td>2302</td>
+                                        <td>87.43</td>
+                                        <td>DINESH CHANDRA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_24" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P31P10PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P31P10PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>537</td>
+                                        <td>SURESH KUMAR SONI</td>
+                                        <td>522</td>
+                                        <td>15</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>26</td>
+                                        <td>Tarnavo ka kheda</td>
+                                        <td>SC</td>
+                                        <td>10</td>
+                                        <td>NO</td>
+                                        <td>1997</td>
+                                        <td>1480</td>
+                                        <td>34</td>
+                                        <td>1446</td>
+                                        <td>72.41</td>
+                                        <td>DEVI LAL</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_25" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P26P34PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P26P34PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>560</td>
+                                        <td>NARAYAN LAL</td>
+                                        <td>306</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>27</td>
+                                        <td>Turkiya Khurd</td>
+                                        <td>OBC (Woman)</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>2616</td>
+                                        <td>2188</td>
+                                        <td>62</td>
+                                        <td>2126</td>
+                                        <td>81.27</td>
+                                        <td>RATANI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_26" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P25P14PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P25P14PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>753</td>
+                                        <td>POOJA</td>
+                                        <td>474</td>
+                                        <td>7</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>28</td>
+                                        <td>Uchnar Khurd</td>
+                                        <td>General (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>2017</td>
+                                        <td>1850</td>
+                                        <td>70</td>
+                                        <td>1780</td>
+                                        <td>88.25</td>
+                                        <td>NARANI DEVI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_27" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P25P36PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P25P36PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>489</td>
+                                        <td>KAMLA</td>
+                                        <td>436</td>
+                                        <td>3</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>29</td>
+                                        <td>Umand</td>
+                                        <td>SC</td>
+                                        <td>11</td>
+                                        <td>NO</td>
+                                        <td>2066</td>
+                                        <td>1776</td>
+                                        <td>97</td>
+                                        <td>1679</td>
+                                        <td>81.27</td>
+                                        <td>SURESH</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_28" title="Download PDF here" CommandArgument="/Nominations/85_SARPANCH_erokapa1_11K13K20265P31P23PM.pdf" href="/Nominations/85_SARPANCH_erokapa1_11K13K20265P31P23PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>426</td>
+                                        <td>BALURAM KHATIK</td>
+                                        <td>419</td>
+                                        <td>11</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    </table>
+                                

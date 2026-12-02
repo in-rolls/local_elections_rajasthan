@@ -1,0 +1,516 @@
+
+                                    <table class="overflow-y">
+                                        <thead>
+                                            <tr>
+                                                <th rowspan="2" style="text-align: center; vertical-align: middle">SN</th>
+                                                <th rowspan="2" style="vertical-align: middle">Name Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Category Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    Contesting Candidate</th>
+                                                <th rowspan="2" style="vertical-align: middle">Elected Unoppose
+                                                    <br />
+                                                    (Yes/No)</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Electorate Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Polled Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Rejected Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Valid Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Poll %</th>
+                                                <th rowspan="2" style="vertical-align: middle">Winner Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">View Pledge</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Winner</th>
+                                                <th rowspan="2" style="vertical-align: middle">Runnerup Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Runnerup</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    NOTA Count</th>
+                                                <th rowspan="2" style="vertical-align: middle">Tendered Votes</th>
+                                            </tr>
+                                        </thead>
+                                
+                                    <tr>
+                                        <td>1</td>
+                                        <td>Achlawada</td>
+                                        <td>ST (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>2181</td>
+                                        <td>2018</td>
+                                        <td>68</td>
+                                        <td>1950</td>
+                                        <td>89.41</td>
+                                        <td>SUGNA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_0" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20262P49P10AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20262P49P10AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>803</td>
+                                        <td>CHHAGAN</td>
+                                        <td>460</td>
+                                        <td>9</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>2</td>
+                                        <td>Achnara</td>
+                                        <td>ST (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2259</td>
+                                        <td>2107</td>
+                                        <td>62</td>
+                                        <td>2045</td>
+                                        <td>90.53</td>
+                                        <td>नर्बदा </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_1" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P46P33AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P46P33AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>659</td>
+                                        <td>ईशा कुमारी मीणा</td>
+                                        <td>532</td>
+                                        <td>11</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>3</td>
+                                        <td>Barwas kalan</td>
+                                        <td>ST</td>
+                                        <td>11</td>
+                                        <td>NO</td>
+                                        <td>1959</td>
+                                        <td>1868</td>
+                                        <td>29</td>
+                                        <td>1839</td>
+                                        <td>93.87</td>
+                                        <td>ROHIT KUMAR MEENA </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_2" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P25P24AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P25P24AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>427</td>
+                                        <td>SOHANLAL</td>
+                                        <td>392</td>
+                                        <td>12</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>4</td>
+                                        <td>Bedma</td>
+                                        <td>ST</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>2449</td>
+                                        <td>2229</td>
+                                        <td>86</td>
+                                        <td>2143</td>
+                                        <td>87.51</td>
+                                        <td>SHIV LAL MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_3" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P55P13AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P55P13AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>563</td>
+                                        <td>KALA MEENA</td>
+                                        <td>500</td>
+                                        <td>3</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>5</td>
+                                        <td>Choopna</td>
+                                        <td>ST (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>3191</td>
+                                        <td>2802</td>
+                                        <td>129</td>
+                                        <td>2673</td>
+                                        <td>83.77</td>
+                                        <td>GAYATRI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_4" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P33P48AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P33P48AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>901</td>
+                                        <td>REKHA</td>
+                                        <td>849</td>
+                                        <td>15</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>6</td>
+                                        <td>Fatehgarh</td>
+                                        <td>ST (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>1432</td>
+                                        <td>1327</td>
+                                        <td>40</td>
+                                        <td>1287</td>
+                                        <td>89.87</td>
+                                        <td>दुर्गा मीणा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_5" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P27P14AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P27P14AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>502</td>
+                                        <td>संगीता</td>
+                                        <td>295</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>7</td>
+                                        <td>Heenglat</td>
+                                        <td>ST (Woman)</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>1981</td>
+                                        <td>1866</td>
+                                        <td>49</td>
+                                        <td>1817</td>
+                                        <td>91.72</td>
+                                        <td>निर्मला बाई मीणा </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_6" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P02P55AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P02P55AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>600</td>
+                                        <td>संगीता कुमारी मीणा </td>
+                                        <td>385</td>
+                                        <td>27</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>8</td>
+                                        <td>Jajali</td>
+                                        <td>ST</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2356</td>
+                                        <td>2142</td>
+                                        <td>71</td>
+                                        <td>2071</td>
+                                        <td>87.90</td>
+                                        <td>MOHAN LAL </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_7" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P07P32AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P07P32AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1002</td>
+                                        <td>VINOD KUMAR MEENA</td>
+                                        <td>522</td>
+                                        <td>9</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>9</td>
+                                        <td>kharkhara</td>
+                                        <td>ST</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>1591</td>
+                                        <td>1515</td>
+                                        <td>46</td>
+                                        <td>1469</td>
+                                        <td>92.33</td>
+                                        <td>भेरुलाल</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_8" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K16K202611P06P05PM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K16K202611P06P05PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>749</td>
+                                        <td>प्रकाश</td>
+                                        <td>245</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>10</td>
+                                        <td>Kodinera</td>
+                                        <td>ST</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>1844</td>
+                                        <td>1685</td>
+                                        <td>73</td>
+                                        <td>1612</td>
+                                        <td>87.42</td>
+                                        <td>KARULAL MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_9" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P53P12AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P53P12AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>707</td>
+                                        <td>SATYANARAYAN</td>
+                                        <td>565</td>
+                                        <td>11</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>11</td>
+                                        <td>Kotari</td>
+                                        <td>ST</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>2581</td>
+                                        <td>2397</td>
+                                        <td>83</td>
+                                        <td>2314</td>
+                                        <td>89.66</td>
+                                        <td>प्रतीक कुमार निनामा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_10" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P08P36AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P08P36AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1146</td>
+                                        <td>भेरू लाल मीणा</td>
+                                        <td>1116</td>
+                                        <td>14</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>12</td>
+                                        <td>Lalgarh</td>
+                                        <td>ST (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>3097</td>
+                                        <td>2808</td>
+                                        <td>104</td>
+                                        <td>2704</td>
+                                        <td>87.31</td>
+                                        <td>PARVATI BAI MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_11" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20262P59P04AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20262P59P04AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1006</td>
+                                        <td>LALITA KUMARI MEENA</td>
+                                        <td>655</td>
+                                        <td>7</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>13</td>
+                                        <td>Loopari</td>
+                                        <td>ST (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>1595</td>
+                                        <td>1485</td>
+                                        <td>72</td>
+                                        <td>1413</td>
+                                        <td>88.59</td>
+                                        <td>ललिता मीणा </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_12" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K16K202611P26P32PM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K16K202611P26P32PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>364</td>
+                                        <td>पानुडी </td>
+                                        <td>358</td>
+                                        <td>14</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>14</td>
+                                        <td>Mandawara</td>
+                                        <td>ST</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2167</td>
+                                        <td>2018</td>
+                                        <td>46</td>
+                                        <td>1972</td>
+                                        <td>91.00</td>
+                                        <td>ईश्वर लाल मीणा </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_13" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P16P02AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P16P02AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1202</td>
+                                        <td>संजय कुमार मीणा </td>
+                                        <td>663</td>
+                                        <td>6</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>15</td>
+                                        <td>Moheda</td>
+                                        <td>ST (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2477</td>
+                                        <td>2219</td>
+                                        <td>62</td>
+                                        <td>2157</td>
+                                        <td>87.08</td>
+                                        <td>कृष्णा मीणा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_14" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20262P11P30AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20262P11P30AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1239</td>
+                                        <td>मांगुडी देवी मीणा</td>
+                                        <td>384</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>16</td>
+                                        <td>Mowai</td>
+                                        <td>ST (Woman)</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2256</td>
+                                        <td>2095</td>
+                                        <td>113</td>
+                                        <td>1982</td>
+                                        <td>87.85</td>
+                                        <td>REKHA BAI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_15" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P04P45AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P04P45AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1134</td>
+                                        <td>SUMANLATA</td>
+                                        <td>509</td>
+                                        <td>8</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>17</td>
+                                        <td>Nagdi</td>
+                                        <td>ST</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>1659</td>
+                                        <td>1543</td>
+                                        <td>40</td>
+                                        <td>1503</td>
+                                        <td>90.60</td>
+                                        <td>कांतिलाल मीणा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_16" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P47P23AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K202612P47P23AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>820</td>
+                                        <td>बालुराम मीणा</td>
+                                        <td>549</td>
+                                        <td>9</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>18</td>
+                                        <td>Nogawan</td>
+                                        <td>ST (Woman)</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>2142</td>
+                                        <td>1775</td>
+                                        <td>66</td>
+                                        <td>1709</td>
+                                        <td>79.79</td>
+                                        <td>निर्मला कुमारी मीणा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_17" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P50P44AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P50P44AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>990</td>
+                                        <td>नारंगी</td>
+                                        <td>646</td>
+                                        <td>11</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>19</td>
+                                        <td>Pratappura</td>
+                                        <td>ST</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>1878</td>
+                                        <td>1785</td>
+                                        <td>36</td>
+                                        <td>1749</td>
+                                        <td>93.13</td>
+                                        <td>राम लाल मीणा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_18" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P28P51AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P28P51AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>442</td>
+                                        <td>रविन्द्र कुमार मीणा</td>
+                                        <td>427</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>20</td>
+                                        <td>Sakhthali Khurd</td>
+                                        <td>ST (Woman)</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2319</td>
+                                        <td>2095</td>
+                                        <td>90</td>
+                                        <td>2005</td>
+                                        <td>86.46</td>
+                                        <td>कमतु</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_19" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P49P06AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P49P06AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>695</td>
+                                        <td>रेखा बाई</td>
+                                        <td>574</td>
+                                        <td>6</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>21</td>
+                                        <td>Sholi</td>
+                                        <td>ST</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>1492</td>
+                                        <td>1391</td>
+                                        <td>64</td>
+                                        <td>1327</td>
+                                        <td>88.94</td>
+                                        <td>दिलीप </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_20" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P02P56AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20261P02P56AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>432</td>
+                                        <td>ISHWAR LAL MEENA</td>
+                                        <td>365</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>22</td>
+                                        <td>Veerawali</td>
+                                        <td>ST</td>
+                                        <td>15</td>
+                                        <td>NO</td>
+                                        <td>2066</td>
+                                        <td>1881</td>
+                                        <td>105</td>
+                                        <td>1776</td>
+                                        <td>85.96</td>
+                                        <td>राकेश कुमार मीणा </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_21" title="Download PDF here" CommandArgument="/Nominations/202_SARPANCH_EROARNO1_11K17K20262P21P33AM.pdf" href="/Nominations/202_SARPANCH_EROARNO1_11K17K20262P21P33AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>299</td>
+                                        <td>जमनालाल </td>
+                                        <td>281</td>
+                                        <td>3</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    </table>
+                                

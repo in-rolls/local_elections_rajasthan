@@ -1,0 +1,626 @@
+
+                                    <table class="overflow-y">
+                                        <thead>
+                                            <tr>
+                                                <th rowspan="2" style="text-align: center; vertical-align: middle">SN</th>
+                                                <th rowspan="2" style="vertical-align: middle">Name Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Category Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    Contesting Candidate</th>
+                                                <th rowspan="2" style="vertical-align: middle">Elected Unoppose
+                                                    <br />
+                                                    (Yes/No)</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Electorate Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Polled Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Rejected Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Valid Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Poll %</th>
+                                                <th rowspan="2" style="vertical-align: middle">Winner Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">View Pledge</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Winner</th>
+                                                <th rowspan="2" style="vertical-align: middle">Runnerup Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Runnerup</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    NOTA Count</th>
+                                                <th rowspan="2" style="vertical-align: middle">Tendered Votes</th>
+                                            </tr>
+                                        </thead>
+                                
+                                    <tr>
+                                        <td>1</td>
+                                        <td>Amarpura</td>
+                                        <td>ST (Woman)</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>2411</td>
+                                        <td>2063</td>
+                                        <td>85</td>
+                                        <td>1978</td>
+                                        <td>82.04</td>
+                                        <td>RENU</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_0" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202612P29P16AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202612P29P16AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>754</td>
+                                        <td>JIJA DEVI</td>
+                                        <td>470</td>
+                                        <td>8</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>2</td>
+                                        <td>Bamniya</td>
+                                        <td>ST (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>1149</td>
+                                        <td>942</td>
+                                        <td>28</td>
+                                        <td>914</td>
+                                        <td>79.55</td>
+                                        <td>PREMLATA KUMARI MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_1" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K24K202611P59P57PM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K24K202611P59P57PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>523</td>
+                                        <td>SEEMA MEENA</td>
+                                        <td>332</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>3</td>
+                                        <td>Baran</td>
+                                        <td>ST</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>3292</td>
+                                        <td>2246</td>
+                                        <td>158</td>
+                                        <td>2088</td>
+                                        <td>63.43</td>
+                                        <td>RAM LAL MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_2" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202610P03P08AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202610P03P08AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1326</td>
+                                        <td>GULAB BAI URF GALALI</td>
+                                        <td>605</td>
+                                        <td>18</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>4</td>
+                                        <td>Chanavada</td>
+                                        <td>ST</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>4057</td>
+                                        <td>2998</td>
+                                        <td>113</td>
+                                        <td>2885</td>
+                                        <td>71.11</td>
+                                        <td>RAJENDRA KUMAR</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_3" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202610P12P30AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202610P12P30AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1592</td>
+                                        <td>CHUNNI  LAL MEENA</td>
+                                        <td>901</td>
+                                        <td>15</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>5</td>
+                                        <td>Chanbora</td>
+                                        <td>ST</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2676</td>
+                                        <td>2116</td>
+                                        <td>184</td>
+                                        <td>1932</td>
+                                        <td>72.20</td>
+                                        <td>SURMAL MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_4" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P43P41AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P43P41AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>750</td>
+                                        <td>ROOP LAL</td>
+                                        <td>530</td>
+                                        <td>16</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>6</td>
+                                        <td>Chandni</td>
+                                        <td>ST</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>1824</td>
+                                        <td>1578</td>
+                                        <td>82</td>
+                                        <td>1496</td>
+                                        <td>82.02</td>
+                                        <td>LAXMAN LAL</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_5" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P08P48AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P08P48AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>508</td>
+                                        <td>MUKESH MEENA</td>
+                                        <td>269</td>
+                                        <td>7</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>7</td>
+                                        <td>CHANSADA</td>
+                                        <td>ST</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2349</td>
+                                        <td>2021</td>
+                                        <td>120</td>
+                                        <td>1901</td>
+                                        <td>80.93</td>
+                                        <td>SHANKAR LAL MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_6" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K24K202610P41P17PM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K24K202610P41P17PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>826</td>
+                                        <td>LAXMAN RAWAT</td>
+                                        <td>647</td>
+                                        <td>8</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>8</td>
+                                        <td>DAKAN KOTDA</td>
+                                        <td>ST (Woman)</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2497</td>
+                                        <td>1798</td>
+                                        <td>123</td>
+                                        <td>1675</td>
+                                        <td>67.08</td>
+                                        <td>DURGA MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_7" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20262P03P39AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20262P03P39AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>875</td>
+                                        <td>JAMNA GAMETI</td>
+                                        <td>788</td>
+                                        <td>6</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>9</td>
+                                        <td>Dedkiya</td>
+                                        <td>ST (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2039</td>
+                                        <td>1747</td>
+                                        <td>107</td>
+                                        <td>1640</td>
+                                        <td>80.43</td>
+                                        <td>LALITA MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_8" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20263P23P53AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20263P23P53AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>556</td>
+                                        <td>JEMLI MEENA</td>
+                                        <td>483</td>
+                                        <td>4</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>10</td>
+                                        <td>Gojya</td>
+                                        <td>ST (Woman)</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>2193</td>
+                                        <td>1939</td>
+                                        <td>50</td>
+                                        <td>1889</td>
+                                        <td>86.14</td>
+                                        <td>BINDU MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_9" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202610P59P46AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202610P59P46AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>416</td>
+                                        <td>BHANWARI MEENA</td>
+                                        <td>414</td>
+                                        <td>18</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>11</td>
+                                        <td>Jabala</td>
+                                        <td>ST</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>2107</td>
+                                        <td>1470</td>
+                                        <td>77</td>
+                                        <td>1393</td>
+                                        <td>66.11</td>
+                                        <td>RAMESH CHANDRA MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_10" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202612P40P58PM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202612P40P58PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>619</td>
+                                        <td>KESHU LAL MEENA</td>
+                                        <td>433</td>
+                                        <td>24</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>12</td>
+                                        <td>JAMAR KOTDA</td>
+                                        <td>ST</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2048</td>
+                                        <td>1865</td>
+                                        <td>66</td>
+                                        <td>1799</td>
+                                        <td>87.84</td>
+                                        <td>LALU RAM MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_11" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20263P06P53AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20263P06P53AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>575</td>
+                                        <td>VIKRAM MEENA</td>
+                                        <td>411</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>13</td>
+                                        <td>Jawar</td>
+                                        <td>ST (Woman)</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>3811</td>
+                                        <td>3068</td>
+                                        <td>109</td>
+                                        <td>2959</td>
+                                        <td>77.64</td>
+                                        <td>SAVITA KUMARI MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_12" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P28P07AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P28P07AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1193</td>
+                                        <td>PARWATI MEENA</td>
+                                        <td>1052</td>
+                                        <td>18</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>14</td>
+                                        <td>Kaya</td>
+                                        <td>ST</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>2812</td>
+                                        <td>2281</td>
+                                        <td>180</td>
+                                        <td>2101</td>
+                                        <td>74.72</td>
+                                        <td>SAHIL DAMOR</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_13" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20262P47P54AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20262P47P54AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1456</td>
+                                        <td>MUKESH KUMAR KHARDI</td>
+                                        <td>452</td>
+                                        <td>21</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>15</td>
+                                        <td>KHARAVA</td>
+                                        <td>ST (Woman)</td>
+                                        <td>2</td>
+                                        <td>NO</td>
+                                        <td>2661</td>
+                                        <td>2404</td>
+                                        <td>115</td>
+                                        <td>2289</td>
+                                        <td>86.02</td>
+                                        <td>RUPLI BAI MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_14" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P20P56AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P20P56AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1319</td>
+                                        <td>DURGA BAI</td>
+                                        <td>954</td>
+                                        <td>16</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>16</td>
+                                        <td>Khegro Ki Bhagal</td>
+                                        <td>ST</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2386</td>
+                                        <td>2034</td>
+                                        <td>166</td>
+                                        <td>1868</td>
+                                        <td>78.29</td>
+                                        <td>JAGURAM MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_15" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20264P06P56AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20264P06P56AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>721</td>
+                                        <td>KESHU LAL MEENA</td>
+                                        <td>613</td>
+                                        <td>26</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>17</td>
+                                        <td>Lakarwas</td>
+                                        <td>ST</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>3232</td>
+                                        <td>2718</td>
+                                        <td>104</td>
+                                        <td>2614</td>
+                                        <td>80.88</td>
+                                        <td>VENI RAM GAMETI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_16" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P38P21AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P38P21AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1010</td>
+                                        <td>NARAYAN LAL MEENA</td>
+                                        <td>810</td>
+                                        <td>42</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>18</td>
+                                        <td>Mordungari</td>
+                                        <td>ST (Woman)</td>
+                                        <td>13</td>
+                                        <td>NO</td>
+                                        <td>1141</td>
+                                        <td>922</td>
+                                        <td>78</td>
+                                        <td>844</td>
+                                        <td>73.97</td>
+                                        <td>GANGA MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_17" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P32P42AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P32P42AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>158</td>
+                                        <td>SURTA KUMARI</td>
+                                        <td>107</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>19</td>
+                                        <td>Nala</td>
+                                        <td>ST (Woman)</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>1549</td>
+                                        <td>1309</td>
+                                        <td>81</td>
+                                        <td>1228</td>
+                                        <td>79.28</td>
+                                        <td>GANGA MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_18" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202612P30P32AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202612P30P32AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>449</td>
+                                        <td>SHARDA KUMARI MEENA</td>
+                                        <td>298</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>20</td>
+                                        <td>Padoona</td>
+                                        <td>ST</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>3490</td>
+                                        <td>2635</td>
+                                        <td>197</td>
+                                        <td>2438</td>
+                                        <td>69.86</td>
+                                        <td>CHHAGAN</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_19" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P49P36AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P49P36AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>758</td>
+                                        <td>AMIT MEENA</td>
+                                        <td>653</td>
+                                        <td>37</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>21</td>
+                                        <td>Patiya</td>
+                                        <td>ST (Woman)</td>
+                                        <td>11</td>
+                                        <td>NO</td>
+                                        <td>2295</td>
+                                        <td>1862</td>
+                                        <td>102</td>
+                                        <td>1760</td>
+                                        <td>76.69</td>
+                                        <td>MONA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_20" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P20P17AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P20P17AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>418</td>
+                                        <td>RAMILA</td>
+                                        <td>326</td>
+                                        <td>102</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>22</td>
+                                        <td>Rava</td>
+                                        <td>ST</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>1418</td>
+                                        <td>1099</td>
+                                        <td>67</td>
+                                        <td>1032</td>
+                                        <td>72.78</td>
+                                        <td>NARESH MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_21" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K24K202611P18P12PM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K24K202611P18P12PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>277</td>
+                                        <td>RAMESH LAL MEENA</td>
+                                        <td>218</td>
+                                        <td>12</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>23</td>
+                                        <td>Saroo</td>
+                                        <td>ST</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>3122</td>
+                                        <td>2068</td>
+                                        <td>95</td>
+                                        <td>1973</td>
+                                        <td>63.20</td>
+                                        <td>CHUNNI LAL MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_22" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P35P11AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P35P11AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>761</td>
+                                        <td>SAROJ</td>
+                                        <td>611</td>
+                                        <td>20</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>24</td>
+                                        <td>Sarupaal</td>
+                                        <td>ST</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>1444</td>
+                                        <td>1069</td>
+                                        <td>87</td>
+                                        <td>982</td>
+                                        <td>68.01</td>
+                                        <td>NARESH KUMAR MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_23" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P58P09AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P58P09AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>444</td>
+                                        <td>CHATAR LAL MEENA</td>
+                                        <td>205</td>
+                                        <td>3</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>25</td>
+                                        <td>SATHPUR MINAD</td>
+                                        <td>ST (Woman)</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>1312</td>
+                                        <td>1230</td>
+                                        <td>81</td>
+                                        <td>1149</td>
+                                        <td>87.58</td>
+                                        <td>NARAYANI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_24" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202612P11P23PM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202612P11P23PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>423</td>
+                                        <td>MONI MEENA</td>
+                                        <td>399</td>
+                                        <td>13</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>26</td>
+                                        <td>Tidi</td>
+                                        <td>ST (Woman)</td>
+                                        <td>10</td>
+                                        <td>NO</td>
+                                        <td>2695</td>
+                                        <td>2165</td>
+                                        <td>90</td>
+                                        <td>2075</td>
+                                        <td>76.99</td>
+                                        <td>BASANTI KUMARI MEENA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_25" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P01P45AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K20261P01P45AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>741</td>
+                                        <td>MANJU MEENA</td>
+                                        <td>430</td>
+                                        <td>12</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>27</td>
+                                        <td>Umarda</td>
+                                        <td>ST (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>3735</td>
+                                        <td>3064</td>
+                                        <td>161</td>
+                                        <td>2903</td>
+                                        <td>77.72</td>
+                                        <td>MEERA BAI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_26" title="Download PDF here" CommandArgument="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P41P20AM.pdf" href="/Nominations/240_SARPANCH_EROGIRW1_10K25K202611P41P20AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1074</td>
+                                        <td>DALI BAI</td>
+                                        <td>571</td>
+                                        <td>23</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    </table>
+                                

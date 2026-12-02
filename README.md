@@ -1,12 +1,12 @@
-# Rajasthan local-election data, 2005–2022
+# Rajasthan local-election data, 2005–2026
 
 [![DOI](https://img.shields.io/badge/DOI-10.7910%2FDVN%2F6YPB5C-blue)](https://doi.org/10.7910/DVN/6YPB5C)
 
-Seat reservations and election results for Rajasthan's rural local governments. The repository provides standardized Gram Panchayat records for 2005, 2010, 2015, and 2020; Panchayat Samiti and Zila Parishad member records for 2005 and 2010; and a separate collection from the commission's 2020–2022 results website. Source publications and extraction files are retained for offline reproduction.
+Seat reservations and election results for Rajasthan's rural local governments. The repository provides standardized Gram Panchayat records for 2005, 2010, 2015, and 2020; Panchayat Samiti and Zila Parishad member records for 2005 and 2010; and a separate collection from the commission's 2020–2022 results website. The [2026 release](data/release/2026/) adds provisional sarpanch and council results obtained from ChunavData. Source publications and extraction files are retained for offline reproduction.
 
 ## Data
 
-The published tables are under [`data/release/`](data/release/), in the folders of the in-rolls [layout standard](https://github.com/in-rolls/local_elections/blob/main/docs/layout.md): one folder per election, `linkage/` for GP links across elections, and the 2020–2022 website tables, which span several elections, directly in `release/`. [MANIFEST.json](data/MANIFEST.json) records each table's sha256, row count and columns.
+The [data guide](data/README.md) maps collections to their source records and results. The published tables are under [`data/release/`](data/release/), in the folders of the in-rolls [layout standard](https://github.com/in-rolls/local_elections/blob/main/docs/layout.md): one folder per election, `linkage/` for GP links across elections, and the 2020–2022 website tables, which span several elections, directly in `release/`. [MANIFEST.json](data/MANIFEST.json) records each table's sha256, row count and columns.
 
 <!-- datasets:start -->
 
@@ -22,12 +22,17 @@ The published tables are under [`data/release/`](data/release/), in the folders 
 | [2020/sarpanch_candidate_events.parquet](data/release/2020/sarpanch_candidate_events.parquet) | 67,689 | Candidate in a 2020 general-election phase |
 | [2020/sarpanch_reservations.parquet](data/release/2020/sarpanch_reservations.parquet) | 11,314 | Gram Panchayat reservation record |
 | [2020/sarpanch_winner_events.parquet](data/release/2020/sarpanch_winner_events.parquet) | 11,300 | Winner in a 2020 general-election phase |
+| [2026/council_bodies.parquet](data/release/2026/council_bodies.parquet) | 458 | Council with a reported ward result |
+| [2026/council_party_counts.parquet](data/release/2026/council_party_counts.parquet) | 10,128 | Party or NOTA count in one party-report row |
+| [2026/council_party_report_rows.parquet](data/release/2026/council_party_report_rows.parquet) | 1,066 | Party-report row, including totals |
+| [2026/council_ward_results.parquet](data/release/2026/council_ward_results.parquet) | 8,793 | Reported council member ward |
+| [2026/sarpanch_winners.parquet](data/release/2026/sarpanch_winners.parquet) | 14,199 | Printed Gram Panchayat winner |
 | [linkage/gp_lgd_crosswalk.parquet](data/release/linkage/gp_lgd_crosswalk.parquet) | 6,473 | Accepted election match key to LGD GP link |
-| [linkage/sarpanch_lgd.parquet](data/release/linkage/sarpanch_lgd.parquet) | 24,465 | Sarpanch source record with an LGD GP code |
 | [linkage/sarpanch_2005_2010.parquet](data/release/linkage/sarpanch_2005_2010.parquet) | 8,320 | Unambiguous GP link between 2005 and 2010 |
 | [linkage/sarpanch_2005_2020.parquet](data/release/linkage/sarpanch_2005_2020.parquet) | 6,024 | Unambiguous GP link across all four years |
 | [linkage/sarpanch_2010_2015.parquet](data/release/linkage/sarpanch_2010_2015.parquet) | 7,899 | Unambiguous GP link between 2010 and 2015 |
 | [linkage/sarpanch_2015_2020.parquet](data/release/linkage/sarpanch_2015_2020.parquet) | 8,291 | Unambiguous GP link between 2015 and 2020 |
+| [linkage/sarpanch_lgd.parquet](data/release/linkage/sarpanch_lgd.parquet) | 24,465 | Sarpanch source record with an LGD GP code |
 | [nomination_stats.parquet](data/release/nomination_stats.parquet) | 13,473 | Gram Panchayat nomination-statistics record |
 | [sarpanch_candidates.parquet](data/release/sarpanch_candidates.parquet) | 68,202 | Contesting Sarpanch candidate |
 | [sarpanch_source_records.parquet](data/release/sarpanch_source_records.parquet) | 39,520 | Source record with reviewed geography and identity |
@@ -38,7 +43,9 @@ The published tables are under [`data/release/`](data/release/), in the folders 
 
 The separate website collection is available as Parquet in `data/release/` (`sarpanch_candidates`, `sarpanch_winners`, `ward_member_winners`, `nomination_stats`; their row IDs in the 2020 event tables read `sarpanch_candidates:<row>` and `sarpanch_winners:<row>`). Its [conversion record](data/build/scrape_conversion.json) gives source and output hashes. The DOI [10.7910/DVN/6YPB5C](https://doi.org/10.7910/DVN/6YPB5C) identifies this deposited 2020–2022 collection, not the subsequently added 2005–2020 standardized files.
 
-The original four `*.csv.gz` files remain under [`data/`](data/). The spelling `WarnWinningPanch` is the original filename. All cells, repeated rows, and empty strings are retained in these four Parquet exports; numeric-looking values remain strings.
+The 2026 edition attributes the archived exports to the Rajasthan State Election Commission and the captured results pages to ChunavData. No separate redistribution license was identified for the captured pages. The repository’s code license and the prior Dataverse deposit’s CC0 designation apply to their respective materials.
+
+The original four `*.csv.gz` files are in [`data/raw/sec_scrape/`](data/raw/sec_scrape/). The spelling `WarnWinningPanch` is the original filename. All cells, repeated rows, and empty strings are retained in these four Parquet exports; numeric-looking values remain strings.
 
 ## Columns
 

@@ -1,0 +1,643 @@
+
+                            <table class="overflow-y" style="width: 100%">
+                                <thead>
+                                    <tr>
+                                        <th>Sr No.</th>
+                                        <th>Name of  District</th>
+                                        <th>
+                                            <span id="Val_localbody">Total PS</span></th>
+                                        <th>
+                                            <span id="Val_Ward">Total Constituency</span></th>
+                                        <th>AAP</th>
+                                        <th>BAP</th>
+                                        <th>BJP</th>
+                                        <th>BSP</th>
+                                        <th>CPIM</th>
+                                        <th>INC</th>
+                                        <th>IND</th>
+                                        <th>NPP</th>
+                                        <th>RLP</th>
+
+                                    </tr>
+                                </thead>
+                        
+                            <tr>
+                                <td>1</td>
+                                <td>AJMER</td>
+                                <th>10</th>
+                                <td>180</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>83</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>81</td>
+                                <td>1</td>
+                                <td>0</td>
+                                <td>15</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>2</td>
+                                <td>ALWAR</td>
+                                <th>11</th>
+                                <td>221</td>
+                                <td>1</td>
+                                <td>0</td>
+                                <td>45</td>
+                                <td>1</td>
+                                <td>0</td>
+                                <td>104</td>
+                                <td>64</td>
+                                <td>0</td>
+                                <td>4</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>3</td>
+                                <td>BALOTRA</td>
+                                <th>11</th>
+                                <td>179</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>73</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>70</td>
+                                <td>5</td>
+                                <td>0</td>
+                                <td>31</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>4</td>
+                                <td>BANSWARA</td>
+                                <th>16</th>
+                                <td>280</td>
+                                <td>0</td>
+                                <td>96</td>
+                                <td>60</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>114</td>
+                                <td>10</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>5</td>
+                                <td>BARMER</td>
+                                <th>17</th>
+                                <td>269</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>62</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>120</td>
+                                <td>12</td>
+                                <td>0</td>
+                                <td>75</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>6</td>
+                                <td>BEAWAR</td>
+                                <th>7</th>
+                                <td>129</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>56</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>65</td>
+                                <td>7</td>
+                                <td>0</td>
+                                <td>1</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>7</td>
+                                <td>BHARATPUR</td>
+                                <th>7</th>
+                                <td>159</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>32</td>
+                                <td>3</td>
+                                <td>0</td>
+                                <td>46</td>
+                                <td>76</td>
+                                <td>0</td>
+                                <td>2</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>8</td>
+                                <td>BHILWARA</td>
+                                <th>16</th>
+                                <td>288</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>108</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>168</td>
+                                <td>10</td>
+                                <td>0</td>
+                                <td>2</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>9</td>
+                                <td>BIKANER</td>
+                                <th>15</th>
+                                <td>263</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>65</td>
+                                <td>0</td>
+                                <td>3</td>
+                                <td>155</td>
+                                <td>12</td>
+                                <td>0</td>
+                                <td>28</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>10</td>
+                                <td>BUNDI</td>
+                                <th>8</th>
+                                <td>142</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>39</td>
+                                <td>22</td>
+                                <td>0</td>
+                                <td>76</td>
+                                <td>4</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>11</td>
+                                <td>CHITTORGARH</td>
+                                <th>11</th>
+                                <td>199</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>79</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>117</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>3</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>12</td>
+                                <td>CHURU</td>
+                                <th>13</th>
+                                <td>231</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>93</td>
+                                <td>0</td>
+                                <td>1</td>
+                                <td>114</td>
+                                <td>12</td>
+                                <td>0</td>
+                                <td>11</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>13</td>
+                                <td>DAUSA</td>
+                                <th>14</th>
+                                <td>240</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>59</td>
+                                <td>5</td>
+                                <td>0</td>
+                                <td>135</td>
+                                <td>41</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>14</td>
+                                <td>DEEDWANA-KUCHAMAN</td>
+                                <th>9</th>
+                                <td>191</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>46</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>68</td>
+                                <td>11</td>
+                                <td>0</td>
+                                <td>66</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>15</td>
+                                <td>DEEG</td>
+                                <th>5</th>
+                                <td>137</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>21</td>
+                                <td>3</td>
+                                <td>0</td>
+                                <td>39</td>
+                                <td>72</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>16</td>
+                                <td>DHOLPUR</td>
+                                <th>6</th>
+                                <td>138</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>29</td>
+                                <td>13</td>
+                                <td>0</td>
+                                <td>66</td>
+                                <td>28</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>17</td>
+                                <td>DUNGARPUR</td>
+                                <th>14</th>
+                                <td>234</td>
+                                <td>0</td>
+                                <td>87</td>
+                                <td>68</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>74</td>
+                                <td>5</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>18</td>
+                                <td>HANUMANGARH</td>
+                                <th>10</th>
+                                <td>208</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>47</td>
+                                <td>0</td>
+                                <td>36</td>
+                                <td>103</td>
+                                <td>20</td>
+                                <td>0</td>
+                                <td>2</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>19</td>
+                                <td>JAIPUR</td>
+                                <th>22</th>
+                                <td>386</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>87</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>216</td>
+                                <td>20</td>
+                                <td>0</td>
+                                <td>60</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>20</td>
+                                <td>JAISALMER</td>
+                                <th>10</th>
+                                <td>150</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>36</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>90</td>
+                                <td>17</td>
+                                <td>0</td>
+                                <td>5</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>21</td>
+                                <td>JALORE</td>
+                                <th>14</th>
+                                <td>262</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>98</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>157</td>
+                                <td>2</td>
+                                <td>0</td>
+                                <td>5</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>22</td>
+                                <td>JHALAWAR</td>
+                                <th>8</th>
+                                <td>178</td>
+                                <td>1</td>
+                                <td>0</td>
+                                <td>79</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>95</td>
+                                <td>3</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>23</td>
+                                <td>JHUNJHUNU</td>
+                                <th>14</th>
+                                <td>248</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>73</td>
+                                <td>4</td>
+                                <td>0</td>
+                                <td>130</td>
+                                <td>39</td>
+                                <td>0</td>
+                                <td>2</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>24</td>
+                                <td>JODHPUR</td>
+                                <th>23</th>
+                                <td>351</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>81</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>195</td>
+                                <td>11</td>
+                                <td>0</td>
+                                <td>62</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>25</td>
+                                <td>KHAIRTHAL-TIJARA</td>
+                                <th>6</th>
+                                <td>110</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>32</td>
+                                <td>3</td>
+                                <td>0</td>
+                                <td>42</td>
+                                <td>32</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>26</td>
+                                <td>KOTPUTLI-BEHROR</td>
+                                <th>8</th>
+                                <td>146</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>31</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>70</td>
+                                <td>41</td>
+                                <td>0</td>
+                                <td>1</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>27</td>
+                                <td>NAGAUR</td>
+                                <th>12</th>
+                                <td>212</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>39</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>62</td>
+                                <td>19</td>
+                                <td>0</td>
+                                <td>92</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>28</td>
+                                <td>PALI</td>
+                                <th>9</th>
+                                <td>179</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>82</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>90</td>
+                                <td>7</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>29</td>
+                                <td>PHALODI</td>
+                                <th>9</th>
+                                <td>141</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>19</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>102</td>
+                                <td>7</td>
+                                <td>0</td>
+                                <td>11</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>30</td>
+                                <td>PRATAPGARH</td>
+                                <th>8</th>
+                                <td>138</td>
+                                <td>0</td>
+                                <td>39</td>
+                                <td>42</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>55</td>
+                                <td>2</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>31</td>
+                                <td>RAJSAMAND</td>
+                                <th>9</th>
+                                <td>161</td>
+                                <td>0</td>
+                                <td>1</td>
+                                <td>58</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>97</td>
+                                <td>4</td>
+                                <td>0</td>
+                                <td>1</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>32</td>
+                                <td>S. MADHOPUR</td>
+                                <th>8</th>
+                                <td>160</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>33</td>
+                                <td>5</td>
+                                <td>0</td>
+                                <td>106</td>
+                                <td>13</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>33</td>
+                                <td>SALUMBER</td>
+                                <th>7</th>
+                                <td>105</td>
+                                <td>0</td>
+                                <td>25</td>
+                                <td>43</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>34</td>
+                                <td>3</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>34</td>
+                                <td>SIKAR</td>
+                                <th>16</th>
+                                <td>304</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>87</td>
+                                <td>0</td>
+                                <td>10</td>
+                                <td>179</td>
+                                <td>21</td>
+                                <td>0</td>
+                                <td>7</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>35</td>
+                                <td>SIROHI</td>
+                                <th>8</th>
+                                <td>146</td>
+                                <td>0</td>
+                                <td>7</td>
+                                <td>36</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>92</td>
+                                <td>11</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>36</td>
+                                <td>TONK</td>
+                                <th>8</th>
+                                <td>160</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>46</td>
+                                <td>1</td>
+                                <td>0</td>
+                                <td>94</td>
+                                <td>8</td>
+                                <td>0</td>
+                                <td>11</td>
+                            </tr>
+                        
+                            <tr>
+                                <td>37</td>
+                                <td>UDAIPUR</td>
+                                <th>20</th>
+                                <td>318</td>
+                                <td>0</td>
+                                <td>23</td>
+                                <td>146</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>137</td>
+                                <td>12</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                        
+                            <tr style="background-color: #eee">
+                                <td colspan="2" style="background-color: #eee">
+                                    <label style="color: brown; font-weight: 700">Grand Total</label></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_localbody" style="color: cornflowerblue; font-weight: 700">419</span></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_ward" style="color: cornflowerblue; font-weight: 700">7543</span></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_AAP" style="color: cornflowerblue; font-weight: 700">2</span></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_BAP" style="color: cornflowerblue; font-weight: 700">278</span></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_BJP" style="color: cornflowerblue; font-weight: 700">2213</span></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_BSP" style="color: cornflowerblue; font-weight: 700">60</span></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_CPIM" style="color: cornflowerblue; font-weight: 700">50</span></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_INC" style="color: cornflowerblue; font-weight: 700">3758</span></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_IND" style="color: cornflowerblue; font-weight: 700">662</span></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_NPP" style="color: cornflowerblue; font-weight: 700">0</span></td>
+                                <td style="background-color: #eee">
+                                    <span id="lbl_RLP" style="color: cornflowerblue; font-weight: 700">497</span></td>
+                            </tr>
+                            </table>
+                        

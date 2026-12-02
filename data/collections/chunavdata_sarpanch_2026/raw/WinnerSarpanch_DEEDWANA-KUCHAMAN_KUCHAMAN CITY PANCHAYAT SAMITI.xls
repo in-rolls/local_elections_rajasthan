@@ -1,0 +1,934 @@
+
+                                    <table class="overflow-y">
+                                        <thead>
+                                            <tr>
+                                                <th rowspan="2" style="text-align: center; vertical-align: middle">SN</th>
+                                                <th rowspan="2" style="vertical-align: middle">Name Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Category Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    Contesting Candidate</th>
+                                                <th rowspan="2" style="vertical-align: middle">Elected Unoppose
+                                                    <br />
+                                                    (Yes/No)</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Electorate Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Polled Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Rejected Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Valid Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Poll %</th>
+                                                <th rowspan="2" style="vertical-align: middle">Winner Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">View Pledge</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Winner</th>
+                                                <th rowspan="2" style="vertical-align: middle">Runnerup Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Runnerup</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    NOTA Count</th>
+                                                <th rowspan="2" style="vertical-align: middle">Tendered Votes</th>
+                                            </tr>
+                                        </thead>
+                                
+                                    <tr>
+                                        <td>1</td>
+                                        <td>Adaksar</td>
+                                        <td>General (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>3503</td>
+                                        <td>2885</td>
+                                        <td>30</td>
+                                        <td>2855</td>
+                                        <td>81.50</td>
+                                        <td>SHARDA KUMARI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_0" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1239</td>
+                                        <td>RENU KANWAR</td>
+                                        <td>736</td>
+                                        <td>4</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>2</td>
+                                        <td>Anandpura</td>
+                                        <td>OBC</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2583</td>
+                                        <td>2153</td>
+                                        <td>24</td>
+                                        <td>2129</td>
+                                        <td>82.42</td>
+                                        <td>SHYAM SINGH</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_1" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>555</td>
+                                        <td>BHAGU RAM</td>
+                                        <td>543</td>
+                                        <td>7</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>3</td>
+                                        <td>Bhanwta</td>
+                                        <td>SC (Woman)</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>5187</td>
+                                        <td>4255</td>
+                                        <td>101</td>
+                                        <td>4154</td>
+                                        <td>80.08</td>
+                                        <td>SARITA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_2" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1962</td>
+                                        <td>GITA</td>
+                                        <td>1436</td>
+                                        <td>0</td>
+                                        <td>2</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>4</td>
+                                        <td>Chandpura</td>
+                                        <td>General (Woman)</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>3577</td>
+                                        <td>3194</td>
+                                        <td>38</td>
+                                        <td>3156</td>
+                                        <td>88.23</td>
+                                        <td>GODAWARI RANWA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_3" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>842</td>
+                                        <td>LICHMA</td>
+                                        <td>764</td>
+                                        <td>0</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>5</td>
+                                        <td>Charanwas</td>
+                                        <td>SC (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2274</td>
+                                        <td>1758</td>
+                                        <td>16</td>
+                                        <td>1742</td>
+                                        <td>76.61</td>
+                                        <td>SUNITA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_4" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>774</td>
+                                        <td>MANJU DEVI</td>
+                                        <td>432</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>6</td>
+                                        <td>Chawandiya</td>
+                                        <td>General</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>2913</td>
+                                        <td>2459</td>
+                                        <td>30</td>
+                                        <td>2429</td>
+                                        <td>83.38</td>
+                                        <td>SANJAY KUMAR PAREEK</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_5" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1484</td>
+                                        <td>BHAWANI SINGH</td>
+                                        <td>839</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>7</td>
+                                        <td>Chitawa</td>
+                                        <td>General</td>
+                                        <td>22</td>
+                                        <td>NO</td>
+                                        <td>6805</td>
+                                        <td>5287</td>
+                                        <td>140</td>
+                                        <td>5147</td>
+                                        <td>75.64</td>
+                                        <td>GANGA SINGH</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_6" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1497</td>
+                                        <td>SUSHILA KUMARI</td>
+                                        <td>707</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>8</td>
+                                        <td>Daulatpura</td>
+                                        <td>General (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2574</td>
+                                        <td>2170</td>
+                                        <td>36</td>
+                                        <td>2134</td>
+                                        <td>82.91</td>
+                                        <td>SOHANI </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_7" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>661</td>
+                                        <td>BABLESH KANWAR`</td>
+                                        <td>464</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>9</td>
+                                        <td>Deeppura</td>
+                                        <td>General (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>3642</td>
+                                        <td>3046</td>
+                                        <td>0</td>
+                                        <td>3046</td>
+                                        <td>83.64</td>
+                                        <td>SUMAN </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_8" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>804</td>
+                                        <td>LICHHAMA DEVI</td>
+                                        <td>593</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>10</td>
+                                        <td>Ghatwa</td>
+                                        <td>General (Woman)</td>
+                                        <td>11</td>
+                                        <td>NO</td>
+                                        <td>7509</td>
+                                        <td>5985</td>
+                                        <td>174</td>
+                                        <td>5811</td>
+                                        <td>77.39</td>
+                                        <td>RAJ KANWAR</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_9" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>2127</td>
+                                        <td>MANJU KUMARI</td>
+                                        <td>1595</td>
+                                        <td>11</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>11</td>
+                                        <td>Heerani</td>
+                                        <td>General</td>
+                                        <td>10</td>
+                                        <td>NO</td>
+                                        <td>4415</td>
+                                        <td>3714</td>
+                                        <td>0</td>
+                                        <td>3714</td>
+                                        <td>84.12</td>
+                                        <td>KAMAL KANT</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_10" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>855</td>
+                                        <td>DILIP SINGH</td>
+                                        <td>730</td>
+                                        <td>4</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>12</td>
+                                        <td>Hudeel</td>
+                                        <td>General (Woman)</td>
+                                        <td>13</td>
+                                        <td>NO</td>
+                                        <td>5964</td>
+                                        <td>4583</td>
+                                        <td>58</td>
+                                        <td>4525</td>
+                                        <td>75.87</td>
+                                        <td>CHHOTI DEVI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_11" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>862</td>
+                                        <td>POOJA KANWAR</td>
+                                        <td>788</td>
+                                        <td>13</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>13</td>
+                                        <td>Indali</td>
+                                        <td>General (Woman)</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>2937</td>
+                                        <td>2577</td>
+                                        <td>37</td>
+                                        <td>2540</td>
+                                        <td>86.48</td>
+                                        <td>VIMAL KANWAR</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_12" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1237</td>
+                                        <td>SANTOSH</td>
+                                        <td>1169</td>
+                                        <td>14</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>14</td>
+                                        <td>Jasrana</td>
+                                        <td>General (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>2578</td>
+                                        <td>2254</td>
+                                        <td>9</td>
+                                        <td>2245</td>
+                                        <td>87.08</td>
+                                        <td>ANITA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_13" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>441</td>
+                                        <td>SUSHILA</td>
+                                        <td>422</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>15</td>
+                                        <td>Jeejot</td>
+                                        <td>OBC (Woman)</td>
+                                        <td>2</td>
+                                        <td>NO</td>
+                                        <td>2850</td>
+                                        <td>2539</td>
+                                        <td>34</td>
+                                        <td>2505</td>
+                                        <td>87.89</td>
+                                        <td>MEERA KUMAWAT</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_14" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1306</td>
+                                        <td>MIRA</td>
+                                        <td>1192</td>
+                                        <td>7</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>16</td>
+                                        <td>Jiliya</td>
+                                        <td>General</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>4464</td>
+                                        <td>3670</td>
+                                        <td>57</td>
+                                        <td>3613</td>
+                                        <td>80.94</td>
+                                        <td>HANUMAN PRASAD</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_15" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1385</td>
+                                        <td>RAHUL JAIN</td>
+                                        <td>610</td>
+                                        <td>4</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>17</td>
+                                        <td>Karkeri</td>
+                                        <td>OBC (Woman)</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2662</td>
+                                        <td>2146</td>
+                                        <td>9</td>
+                                        <td>2137</td>
+                                        <td>80.28</td>
+                                        <td>SINAGARI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_16" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1335</td>
+                                        <td>SANGITA DEVI</td>
+                                        <td>378</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>18</td>
+                                        <td>Khariya</td>
+                                        <td>General (Woman)</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>4430</td>
+                                        <td>3835</td>
+                                        <td>46</td>
+                                        <td>3789</td>
+                                        <td>85.53</td>
+                                        <td>SUPYAR KANWAR</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_17" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>2067</td>
+                                        <td>VIMLA</td>
+                                        <td>1457</td>
+                                        <td>10</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>19</td>
+                                        <td>Khorandi</td>
+                                        <td>General</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>4036</td>
+                                        <td>3467</td>
+                                        <td>43</td>
+                                        <td>3424</td>
+                                        <td>84.84</td>
+                                        <td>MAHABIRA PRASAD</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_18" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1801</td>
+                                        <td>NARAYAN RAM</td>
+                                        <td>1122</td>
+                                        <td>4</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>20</td>
+                                        <td>Kukanwali</td>
+                                        <td>General</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>5680</td>
+                                        <td>4296</td>
+                                        <td>73</td>
+                                        <td>4223</td>
+                                        <td>74.35</td>
+                                        <td>NILESH KUMAR JAIN</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_19" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1750</td>
+                                        <td>BHANWAR JITENDRA RATHORE</td>
+                                        <td>1224</td>
+                                        <td>15</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>21</td>
+                                        <td>Lalas</td>
+                                        <td>OBC</td>
+                                        <td>10</td>
+                                        <td>NO</td>
+                                        <td>3813</td>
+                                        <td>3082</td>
+                                        <td>42</td>
+                                        <td>3040</td>
+                                        <td>79.73</td>
+                                        <td>TRILOKA RAM</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_20" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1060</td>
+                                        <td>RAJKUMAR</td>
+                                        <td>489</td>
+                                        <td>6</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>22</td>
+                                        <td>Lamba</td>
+                                        <td>SC (Woman)</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>3080</td>
+                                        <td>2321</td>
+                                        <td>23</td>
+                                        <td>2298</td>
+                                        <td>74.61</td>
+                                        <td>RANI DEVI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_21" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>775</td>
+                                        <td>SITA DEVI BAWARI</td>
+                                        <td>662</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>23</td>
+                                        <td>Mandawra</td>
+                                        <td>SC</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>4004</td>
+                                        <td>3297</td>
+                                        <td>79</td>
+                                        <td>3218</td>
+                                        <td>80.37</td>
+                                        <td>BAKSHA RAM BALAI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_22" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1050</td>
+                                        <td>HARI RAM MEGHWAL</td>
+                                        <td>908</td>
+                                        <td>15</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>24</td>
+                                        <td>Motipura</td>
+                                        <td>General (Woman)</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2291</td>
+                                        <td>2027</td>
+                                        <td>7</td>
+                                        <td>2020</td>
+                                        <td>88.17</td>
+                                        <td>SANTOSH DEVI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_23" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>643</td>
+                                        <td>TARA CHOUDHARY</td>
+                                        <td>423</td>
+                                        <td>0</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>25</td>
+                                        <td>Nagwara</td>
+                                        <td>SC</td>
+                                        <td>13</td>
+                                        <td>NO</td>
+                                        <td>3780</td>
+                                        <td>2997</td>
+                                        <td>41</td>
+                                        <td>2956</td>
+                                        <td>78.20</td>
+                                        <td>UMA RAM CHAYALYA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_24" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1103</td>
+                                        <td>BANWARI LAL</td>
+                                        <td>515</td>
+                                        <td>21</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>26</td>
+                                        <td>Nalot</td>
+                                        <td>SC</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2805</td>
+                                        <td>2035</td>
+                                        <td>17</td>
+                                        <td>2018</td>
+                                        <td>71.94</td>
+                                        <td>SANWAR MAL</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_25" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1074</td>
+                                        <td>GOPAL RAM</td>
+                                        <td>560</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>27</td>
+                                        <td>Narayanpura</td>
+                                        <td>General</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>3998</td>
+                                        <td>3480</td>
+                                        <td>39</td>
+                                        <td>3441</td>
+                                        <td>86.07</td>
+                                        <td>BHANWAR LAL</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_26" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1389</td>
+                                        <td>NEMICHAND</td>
+                                        <td>737</td>
+                                        <td>7</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>28</td>
+                                        <td>Padampura Sargoth</td>
+                                        <td>SC (Woman)</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>3893</td>
+                                        <td>3276</td>
+                                        <td>81</td>
+                                        <td>3195</td>
+                                        <td>82.07</td>
+                                        <td>KIRAN MEGHWAL</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_27" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1760</td>
+                                        <td>BIMLA DEVI</td>
+                                        <td>1172</td>
+                                        <td>17</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>29</td>
+                                        <td>Palara</td>
+                                        <td>General</td>
+                                        <td>2</td>
+                                        <td>NO</td>
+                                        <td>3965</td>
+                                        <td>3530</td>
+                                        <td>100</td>
+                                        <td>3430</td>
+                                        <td>86.51</td>
+                                        <td>VIJAY SINGH</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_28" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1797</td>
+                                        <td>CHANDU RAM</td>
+                                        <td>1605</td>
+                                        <td>28</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>30</td>
+                                        <td>Panchwa</td>
+                                        <td>OBC (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>6217</td>
+                                        <td>5017</td>
+                                        <td>96</td>
+                                        <td>4921</td>
+                                        <td>79.15</td>
+                                        <td>BABITA SWAMI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_29" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1162</td>
+                                        <td>JHUMALI</td>
+                                        <td>1125</td>
+                                        <td>19</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>31</td>
+                                        <td>Parewadi</td>
+                                        <td>General</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>3266</td>
+                                        <td>2797</td>
+                                        <td>40</td>
+                                        <td>2757</td>
+                                        <td>84.42</td>
+                                        <td>KAMLA DEVI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_30" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1058</td>
+                                        <td>RAJ SINGH</td>
+                                        <td>625</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>32</td>
+                                        <td>Prempura</td>
+                                        <td>OBC</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>4947</td>
+                                        <td>4035</td>
+                                        <td>44</td>
+                                        <td>3991</td>
+                                        <td>80.68</td>
+                                        <td>RAJENDRA DHAKA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_31" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1276</td>
+                                        <td>SUBHASH RANWA</td>
+                                        <td>1087</td>
+                                        <td>9</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>33</td>
+                                        <td>Ranasar</td>
+                                        <td>SC</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>2986</td>
+                                        <td>2455</td>
+                                        <td>31</td>
+                                        <td>2424</td>
+                                        <td>81.18</td>
+                                        <td>NEHA PHULWARIYA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_32" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>738</td>
+                                        <td>GOPI RAM</td>
+                                        <td>628</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>34</td>
+                                        <td>Rasal</td>
+                                        <td>SC (Woman)</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>4056</td>
+                                        <td>3049</td>
+                                        <td>52</td>
+                                        <td>2997</td>
+                                        <td>73.89</td>
+                                        <td>GANGA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_33" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>979</td>
+                                        <td>GANPATI DEVI</td>
+                                        <td>774</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>35</td>
+                                        <td>Rawan</td>
+                                        <td>General (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>2239</td>
+                                        <td>1973</td>
+                                        <td>29</td>
+                                        <td>1944</td>
+                                        <td>86.82</td>
+                                        <td>UGA DEVI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_34" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>811</td>
+                                        <td>SUMAN</td>
+                                        <td>642</td>
+                                        <td>3</td>
+                                        <td>4</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>36</td>
+                                        <td>Rooppura</td>
+                                        <td>General</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>3091</td>
+                                        <td>2599</td>
+                                        <td>51</td>
+                                        <td>2548</td>
+                                        <td>82.43</td>
+                                        <td>MUKESH SINGH</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_35" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>750</td>
+                                        <td>NAVDEEP SINGH RATHORE</td>
+                                        <td>508</td>
+                                        <td>2</td>
+                                        <td>2</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>37</td>
+                                        <td>Sabalpura</td>
+                                        <td>General</td>
+                                        <td>12</td>
+                                        <td>NO</td>
+                                        <td>2326</td>
+                                        <td>1995</td>
+                                        <td>0</td>
+                                        <td>1995</td>
+                                        <td>85.77</td>
+                                        <td>MAHAVEER PRASAD</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_36" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>385</td>
+                                        <td>MAHESH</td>
+                                        <td>306</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>38</td>
+                                        <td>Shiv</td>
+                                        <td>General</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>3936</td>
+                                        <td>3370</td>
+                                        <td>20</td>
+                                        <td>3350</td>
+                                        <td>85.11</td>
+                                        <td>HAREDRA SINGH</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_37" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1917</td>
+                                        <td>LALARAM</td>
+                                        <td>929</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>39</td>
+                                        <td>Thathana</td>
+                                        <td>SC</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2323</td>
+                                        <td>2033</td>
+                                        <td>21</td>
+                                        <td>2012</td>
+                                        <td>86.61</td>
+                                        <td>GULLA RAM BALAI</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_38" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>925</td>
+                                        <td>SUMAN MEGHWAL</td>
+                                        <td>569</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>40</td>
+                                        <td>Todas</td>
+                                        <td>OBC (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>3841</td>
+                                        <td>3214</td>
+                                        <td>34</td>
+                                        <td>3180</td>
+                                        <td>82.79</td>
+                                        <td>SUNITA</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_39" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>1399</td>
+                                        <td>KAMLA</td>
+                                        <td>1395</td>
+                                        <td>9</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>41</td>
+                                        <td>Ugarpura</td>
+                                        <td>OBC</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>2973</td>
+                                        <td>2579</td>
+                                        <td>40</td>
+                                        <td>2539</td>
+                                        <td>85.40</td>
+                                        <td>OMARAM</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_40" title="Download PDF here" CommandArgument="/Nominations/" href="/Nominations/" target="_blank" style="text-decoration:underline;color:blue"></a> 
+                                        </td>   
+                                        <td>960</td>
+                                        <td>MADAN LAL</td>
+                                        <td>784</td>
+                                        <td>9</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    </table>
+                                

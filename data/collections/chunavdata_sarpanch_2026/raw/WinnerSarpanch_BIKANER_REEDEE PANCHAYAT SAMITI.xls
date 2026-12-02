@@ -1,0 +1,714 @@
+
+                                    <table class="overflow-y">
+                                        <thead>
+                                            <tr>
+                                                <th rowspan="2" style="text-align: center; vertical-align: middle">SN</th>
+                                                <th rowspan="2" style="vertical-align: middle">Name Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Category Of GramPanchyat</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    Contesting Candidate</th>
+                                                <th rowspan="2" style="vertical-align: middle">Elected Unoppose
+                                                    <br />
+                                                    (Yes/No)</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Electorate Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Polled Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Rejected Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total Valid Votes</th>
+                                                <th rowspan="2" style="vertical-align: middle">Poll %</th>
+                                                <th rowspan="2" style="vertical-align: middle">Winner Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">View Pledge</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Winner</th>
+                                                <th rowspan="2" style="vertical-align: middle">Runnerup Candidate Name</th>
+                                                <th rowspan="2" style="vertical-align: middle">Vote Secure By Runnerup</th>
+                                                <th rowspan="2" style="vertical-align: middle">Total No. Of
+                                                    <br />
+                                                    NOTA Count</th>
+                                                <th rowspan="2" style="vertical-align: middle">Tendered Votes</th>
+                                            </tr>
+                                        </thead>
+                                
+                                    <tr>
+                                        <td>1</td>
+                                        <td>Badela</td>
+                                        <td>OBC</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2793</td>
+                                        <td>2505</td>
+                                        <td>51</td>
+                                        <td>2454</td>
+                                        <td>87.86</td>
+                                        <td>मूलाराम</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_0" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P34P52AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P34P52AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>915</td>
+                                        <td>तोलाराम</td>
+                                        <td>753</td>
+                                        <td>10</td>
+                                        <td>2</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>2</td>
+                                        <td>Bana</td>
+                                        <td>General</td>
+                                        <td>2</td>
+                                        <td>NO</td>
+                                        <td>4354</td>
+                                        <td>4143</td>
+                                        <td>38</td>
+                                        <td>4105</td>
+                                        <td>94.28</td>
+                                        <td>मेनका देवी</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_1" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P35P08AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P35P08AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>2120</td>
+                                        <td>मांगीलाल</td>
+                                        <td>1983</td>
+                                        <td>1</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>3</td>
+                                        <td>Bapeu</td>
+                                        <td>SC (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>3886</td>
+                                        <td>3462</td>
+                                        <td>66</td>
+                                        <td>3396</td>
+                                        <td>87.39</td>
+                                        <td>लाली देवी</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_2" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P35P50AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P35P50AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1643</td>
+                                        <td>ज्यानी</td>
+                                        <td>1506</td>
+                                        <td>9</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>4</td>
+                                        <td>Barjangsar</td>
+                                        <td>General</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>2879</td>
+                                        <td>2477</td>
+                                        <td>43</td>
+                                        <td>2434</td>
+                                        <td>84.54</td>
+                                        <td>जगदीश प्रसाद</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_3" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P36P49AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P36P49AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>772</td>
+                                        <td>ओम नाथ</td>
+                                        <td>564</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>5</td>
+                                        <td>Derajsar</td>
+                                        <td>General (Woman)</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>3112</td>
+                                        <td>2741</td>
+                                        <td>36</td>
+                                        <td>2705</td>
+                                        <td>86.92</td>
+                                        <td>परमेश्वरी</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_4" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_EROREED1_11K10K202612P33P31PM.pdf" href="/Nominations/375_SARPANCH_EROREED1_11K10K202612P33P31PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1292</td>
+                                        <td>शारदा देवी</td>
+                                        <td>1221</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>6</td>
+                                        <td>Dhaneru</td>
+                                        <td>SC</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>4185</td>
+                                        <td>3404</td>
+                                        <td>144</td>
+                                        <td>3260</td>
+                                        <td>77.90</td>
+                                        <td>तिलोकचंद</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_5" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P37P50AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P37P50AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1016</td>
+                                        <td>सरूपाराम</td>
+                                        <td>958</td>
+                                        <td>11</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>7</td>
+                                        <td>Dharmas</td>
+                                        <td>OBC</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>942</td>
+                                        <td>867</td>
+                                        <td>11</td>
+                                        <td>856</td>
+                                        <td>90.87</td>
+                                        <td>जिनक दास</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_6" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P38P56AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P38P56AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>337</td>
+                                        <td>ओमप्रकाश जाखड</td>
+                                        <td>266</td>
+                                        <td>3</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>8</td>
+                                        <td>Dulchasar</td>
+                                        <td>OBC</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>4068</td>
+                                        <td>3114</td>
+                                        <td>90</td>
+                                        <td>3024</td>
+                                        <td>74.34</td>
+                                        <td>खेताराम</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_7" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P39P37AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P39P37AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1124</td>
+                                        <td>हरिसिंह</td>
+                                        <td>905</td>
+                                        <td>7</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>9</td>
+                                        <td>Dusarna Pandreekji</td>
+                                        <td>General</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>1583</td>
+                                        <td>1496</td>
+                                        <td>22</td>
+                                        <td>1474</td>
+                                        <td>93.11</td>
+                                        <td>दानाराम</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_8" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P38P18AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P38P18AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>607</td>
+                                        <td>रामप्रताप</td>
+                                        <td>524</td>
+                                        <td>1</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>10</td>
+                                        <td>Gopalsar</td>
+                                        <td>General (Woman)</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>1628</td>
+                                        <td>1541</td>
+                                        <td>13</td>
+                                        <td>1528</td>
+                                        <td>93.86</td>
+                                        <td>कमला </td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_9" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P39P54AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P39P54AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>460</td>
+                                        <td>धापू कँवर</td>
+                                        <td>457</td>
+                                        <td>6</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>11</td>
+                                        <td>Indpalsar Bada</td>
+                                        <td>SC (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>1665</td>
+                                        <td>1422</td>
+                                        <td>32</td>
+                                        <td>1390</td>
+                                        <td>83.48</td>
+                                        <td>तारावती</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_10" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P41P00AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P41P00AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>484</td>
+                                        <td>प्रेम</td>
+                                        <td>394</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>12</td>
+                                        <td>Indpalsar Gusainsar</td>
+                                        <td>OBC (Woman)</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>3804</td>
+                                        <td>3424</td>
+                                        <td>74</td>
+                                        <td>3350</td>
+                                        <td>88.07</td>
+                                        <td>भंवरी</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_11" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P41P27AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P41P27AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>2389</td>
+                                        <td>अमरी</td>
+                                        <td>892</td>
+                                        <td>11</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>13</td>
+                                        <td>Indpalsar Sankhlan</td>
+                                        <td>SC (Woman)</td>
+                                        <td>3</td>
+                                        <td>NO</td>
+                                        <td>1706</td>
+                                        <td>1441</td>
+                                        <td>15</td>
+                                        <td>1426</td>
+                                        <td>83.59</td>
+                                        <td>बिमला</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_12" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P41P41AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P41P41AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>585</td>
+                                        <td>अमिता</td>
+                                        <td>568</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>14</td>
+                                        <td>Jakhasar</td>
+                                        <td>General</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2666</td>
+                                        <td>2431</td>
+                                        <td>0</td>
+                                        <td>2431</td>
+                                        <td>91.19</td>
+                                        <td>सूरजाराम</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_13" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P40P45AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P40P45AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>767</td>
+                                        <td>पूनमचंद</td>
+                                        <td>644</td>
+                                        <td>0</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>15</td>
+                                        <td>Jakhasar Bhomsinghavtan</td>
+                                        <td>SC</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>1466</td>
+                                        <td>1286</td>
+                                        <td>28</td>
+                                        <td>1258</td>
+                                        <td>85.81</td>
+                                        <td>बना राम</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_14" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P35P24AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P35P24AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>605</td>
+                                        <td>राजू राम</td>
+                                        <td>385</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>16</td>
+                                        <td>Kalyansar</td>
+                                        <td>General (Woman)</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2369</td>
+                                        <td>2229</td>
+                                        <td>27</td>
+                                        <td>2202</td>
+                                        <td>92.95</td>
+                                        <td>धमी देवी</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_15" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P36P11AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P36P11AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>966</td>
+                                        <td>प्रिता</td>
+                                        <td>919</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>17</td>
+                                        <td>Kalyansar Naya</td>
+                                        <td>General (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>3097</td>
+                                        <td>2902</td>
+                                        <td>61</td>
+                                        <td>2841</td>
+                                        <td>91.73</td>
+                                        <td>शिल्पा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_16" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_EROREED1_11K10K202612P31P15PM.pdf" href="/Nominations/375_SARPANCH_EROREED1_11K10K202612P31P15PM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1470</td>
+                                        <td>अनीता देवी</td>
+                                        <td>1332</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>18</td>
+                                        <td>Keu</td>
+                                        <td>SC</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>1625</td>
+                                        <td>1430</td>
+                                        <td>0</td>
+                                        <td>1430</td>
+                                        <td>88.00</td>
+                                        <td>आसू राम</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_17" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P36P35AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P36P35AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>545</td>
+                                        <td>गोरधन राम</td>
+                                        <td>475</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>19</td>
+                                        <td>Kotasar</td>
+                                        <td>General (Woman)</td>
+                                        <td>2</td>
+                                        <td>NO</td>
+                                        <td>1593</td>
+                                        <td>852</td>
+                                        <td>7</td>
+                                        <td>845</td>
+                                        <td>53.04</td>
+                                        <td>पार्वती</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_18" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P36P25AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P36P25AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>437</td>
+                                        <td>मनोज देवी</td>
+                                        <td>406</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>20</td>
+                                        <td>Kunpalsar</td>
+                                        <td>General (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>1826</td>
+                                        <td>1676</td>
+                                        <td>21</td>
+                                        <td>1655</td>
+                                        <td>90.64</td>
+                                        <td>कमला देवी</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_19" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P37P04AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P37P04AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>486</td>
+                                        <td>ओम कंवर</td>
+                                        <td>414</td>
+                                        <td>21</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>21</td>
+                                        <td>Likhmisar Dikhnada</td>
+                                        <td>SC</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>1575</td>
+                                        <td>1360</td>
+                                        <td>61</td>
+                                        <td>1299</td>
+                                        <td>82.48</td>
+                                        <td>संतोष कुमार</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_20" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P37P20AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P37P20AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>543</td>
+                                        <td>केशराराम</td>
+                                        <td>432</td>
+                                        <td>6</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>22</td>
+                                        <td>Likhmisar Utrada</td>
+                                        <td>General (Woman)</td>
+                                        <td>8</td>
+                                        <td>NO</td>
+                                        <td>3868</td>
+                                        <td>3582</td>
+                                        <td>25</td>
+                                        <td>3557</td>
+                                        <td>91.96</td>
+                                        <td>सुमन</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_21" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P37P35AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P37P35AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1018</td>
+                                        <td>मंजू देवी</td>
+                                        <td>993</td>
+                                        <td>9</td>
+                                        <td>2</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>23</td>
+                                        <td>Mingsariya</td>
+                                        <td>OBC (Woman)</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2101</td>
+                                        <td>1821</td>
+                                        <td>29</td>
+                                        <td>1792</td>
+                                        <td>85.29</td>
+                                        <td>मनोज</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_22" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P38P03AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P38P03AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>872</td>
+                                        <td>कमला</td>
+                                        <td>859</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>24</td>
+                                        <td>Rajedu</td>
+                                        <td>General</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>3002</td>
+                                        <td>2647</td>
+                                        <td>63</td>
+                                        <td>2584</td>
+                                        <td>86.08</td>
+                                        <td>श्रवण कुमार</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_23" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P38P31AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P38P31AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>972</td>
+                                        <td>रमेशचन्द्र</td>
+                                        <td>670</td>
+                                        <td>9</td>
+                                        <td>3</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>25</td>
+                                        <td>Ridi</td>
+                                        <td>General</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>8008</td>
+                                        <td>7345</td>
+                                        <td>129</td>
+                                        <td>7216</td>
+                                        <td>90.11</td>
+                                        <td>हेतराम</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_24" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P39P09AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P39P09AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>3712</td>
+                                        <td>किशननाथ</td>
+                                        <td>2785</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>26</td>
+                                        <td>Sawantsar</td>
+                                        <td>General (Woman)</td>
+                                        <td>7</td>
+                                        <td>NO</td>
+                                        <td>3844</td>
+                                        <td>3482</td>
+                                        <td>51</td>
+                                        <td>3431</td>
+                                        <td>89.26</td>
+                                        <td>कविता</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_25" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P39P21AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P39P21AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>991</td>
+                                        <td>गोमती देवी</td>
+                                        <td>795</td>
+                                        <td>7</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>27</td>
+                                        <td>Soniyasar Mithiya</td>
+                                        <td>SC (Woman)</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2464</td>
+                                        <td>2143</td>
+                                        <td>45</td>
+                                        <td>2098</td>
+                                        <td>85.15</td>
+                                        <td>सुमित्रा</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_26" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P40P08AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P40P08AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>809</td>
+                                        <td>राजू</td>
+                                        <td>579</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>28</td>
+                                        <td>Soniyasar Shivdansingh</td>
+                                        <td>General</td>
+                                        <td>4</td>
+                                        <td>NO</td>
+                                        <td>2519</td>
+                                        <td>2283</td>
+                                        <td>23</td>
+                                        <td>2260</td>
+                                        <td>89.72</td>
+                                        <td>अशोक सिंह</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_27" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P40P22AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P40P22AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>716</td>
+                                        <td>छोटूलाल</td>
+                                        <td>635</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>29</td>
+                                        <td>Sudsar</td>
+                                        <td>OBC</td>
+                                        <td>6</td>
+                                        <td>NO</td>
+                                        <td>2173</td>
+                                        <td>1979</td>
+                                        <td>37</td>
+                                        <td>1942</td>
+                                        <td>89.37</td>
+                                        <td>कोडा राम</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_28" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P34P35AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P34P35AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>939</td>
+                                        <td>कोडा राम</td>
+                                        <td>340</td>
+                                        <td>2</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>30</td>
+                                        <td>Teu</td>
+                                        <td>General</td>
+                                        <td>9</td>
+                                        <td>NO</td>
+                                        <td>2255</td>
+                                        <td>2047</td>
+                                        <td>25</td>
+                                        <td>2022</td>
+                                        <td>89.67</td>
+                                        <td>टिकु राम</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_29" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P41P12AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P41P12AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>595</td>
+                                        <td>अशोक कुमार शर्मा</td>
+                                        <td>458</td>
+                                        <td>5</td>
+                                        <td>0</td>
+                                    </tr>
+                                
+                                    <tr>
+                                        <td>31</td>
+                                        <td>Upani</td>
+                                        <td>OBC (Woman)</td>
+                                        <td>5</td>
+                                        <td>NO</td>
+                                        <td>3502</td>
+                                        <td>3287</td>
+                                        <td>40</td>
+                                        <td>3247</td>
+                                        <td>92.72</td>
+                                        <td>तुलछी</td>
+                                         <td> 
+                                            <a id="ContentPlaceHolder1_WinnerSarpanchRepeater_DownloadButton_30" title="Download PDF here" CommandArgument="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P41P54AM.pdf" href="/Nominations/375_SARPANCH_Eroreed1_11K11K202610P41P54AM.pdf" target="_blank" style="text-decoration:underline;color:blue">Download</a> 
+                                        </td>   
+                                        <td>1417</td>
+                                        <td>मीरां</td>
+                                        <td>1106</td>
+                                        <td>5</td>
+                                        <td>1</td>
+                                    </tr>
+                                
+                                    </table>
+                                

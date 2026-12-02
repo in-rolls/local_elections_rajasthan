@@ -29,12 +29,11 @@ from local_elections_rajasthan.paths import (
 )
 
 
-def describe(key):
-    path = table(key)
+def describe_path(path):
     parquet = pq.ParquetFile(path)
     with path.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
-    return {
+    description = {
         "sha256": digest,
         "rows": parquet.metadata.num_rows,
         "cols": parquet.metadata.num_columns,
@@ -42,15 +41,35 @@ def describe(key):
         "columns": parquet.schema_arrow.names,
     }
 
+    metadata = parquet.schema_arrow.metadata or {}
+    if b"collection" in metadata:
+        description["collection"] = metadata[b"collection"].decode()
+        description["status"] = metadata[b"status"].decode()
+    return description
+
+
+def metadata_paths():
+    # Independently produced inference tables also have entries in the shared manifest.
+    base = [TABLES[key] for key in sorted(TABLES)]
+    return base + [
+        p.relative_to(RELEASE).as_posix()
+        for p in sorted((RELEASE / "inferred").glob("*.parquet"))
+    ]
+
 
 def build():
     """Record every published table in data/MANIFEST.json, keyed by its path
     under data/release/."""
-    manifest = {TABLES[key]: describe(key) for key in sorted(TABLES)}
+    manifest = {path: describe_path(RELEASE / path) for path in metadata_paths()}
     MANIFEST.write_text(json.dumps(manifest, indent=2) + "\n")
 
 
 UNITS = {
+    "sarpanch_winners_2026": "Printed Gram Panchayat winner",
+    "council_bodies_2026": "Council with a reported ward result",
+    "council_ward_results_2026": "Reported council member ward",
+    "council_party_report_rows_2026": "Party-report row, including totals",
+    "council_party_counts_2026": "Party or NOTA count in one party-report row",
     "sarpanch_2005": "Gram Panchayat seat",
     "sarpanch_2010": "Gram Panchayat seat",
     "sarpanch_2015": "Gram Panchayat seat",
@@ -159,11 +178,11 @@ def check_geography(geography):
 
 def verify():
     manifest = json.loads(MANIFEST.read_text())
-    if set(manifest) != set(TABLES.values()):
+    if set(manifest) != set(metadata_paths()):
         raise ValueError("Published file inventory changed")
-    for key in TABLES:
-        if manifest[TABLES[key]] != describe(key):
-            raise ValueError(f"{table(key)}: metadata differs")
+    for path in metadata_paths():
+        if manifest[path] != describe_path(RELEASE / path):
+            raise ValueError(f"{path}: metadata differs")
     geography = GEOGRAPHY
     manifest = json.loads((geography / "MANIFEST.json").read_text())
     if {p.name for p in geography.glob("*.csv")} != {
@@ -222,7 +241,9 @@ def verify():
                 pq.read_table(out / "elections" / TABLES[key]),
                 key,
             )
-    print(f"All {len(TABLES)} published tables reproduce from retained sources.")
+    print(
+        f"Verified {len(metadata_paths())} table records and rebuilt historical tables."
+    )
 
 
 def main():
