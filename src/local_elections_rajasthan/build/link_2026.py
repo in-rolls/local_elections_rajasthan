@@ -3,6 +3,7 @@
 import pandas as pd
 
 from local_elections_rajasthan.build.block_review_2026 import block_routes, keys
+from local_elections_rajasthan.build.common import jaro_distance
 from local_elections_rajasthan.paths import MANUAL, table
 
 
@@ -63,9 +64,48 @@ def main():
     )
     links = pd.concat([available.loc[unique], resolved], ignore_index=True)
     links = links.loc[links.gp.ne("")].copy()
+
+    # Compare the whole candidate graph, including already linked offices.
+    # A competing exact office must still be able to veto a spelling match.
+    def spelling_key(names):
+        return names.str.replace(r"([aeiou])\1+", r"\1", regex=True).str.replace(
+            r"(?<=[a-z])[ -]+(?=[a-z])", "", regex=True
+        )
+
+    old_names = left.rename(columns={"block": "block_2020", "gp": "gp_2020"})
+    new_names = right.rename(columns={"block": "block_2026", "gp": "gp_2026"})
+    old_names["spelling"] = spelling_key(old_names.gp_2020)
+    new_names["spelling"] = spelling_key(new_names.gp_2026)
+    pairs = (
+        new_names.merge(
+            routes[["district_2026", "block_2026", "district_2020", "block_2020"]]
+        )
+        .merge(old_names)
+        .dropna(subset=["spelling"])
+    )
+    unique = ~pairs.duplicated(ids[0], keep=False) & ~pairs.duplicated(
+        ids[1], keep=False
+    )
+    variants = pairs.loc[
+        unique
+        & pairs.spelling.ne("")
+        & pairs.gp_2020.ne(pairs.gp_2026)
+        & ~pairs.gp_2020.str.contains(r"\d")
+        & ~pairs.gp_2026.str.contains(r"\d")
+        & ~pairs[ids[0]].isin(links[ids[0]])
+        & ~pairs[ids[1]].isin(links[ids[1]])
+    ].copy()
+    variants["link_basis"] = "unique GP spelling variant within eligible block pair"
+    variants["gp"] = variants.gp_2026
+    links["gp_2020"] = links.gp
+    links["gp_2026"] = links.gp
+    links = pd.concat([links, variants.drop(columns="spelling")], ignore_index=True)
     assert all(links[c].is_unique for c in ids)
     links["block"] = links.block_2026
-    links["name_score"] = 1.0
+    links["name_score"] = [
+        1.0 - jaro_distance(a, b)
+        for a, b in zip(links.gp_2020, links.gp_2026, strict=True)
+    ]
     links.sort_values(ids).to_parquet(table("sarpanch_links_2020_2026"), index=False)
 
 

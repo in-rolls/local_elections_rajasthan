@@ -524,10 +524,10 @@
     ]
   },
   "linkage/sarpanch_2020_2026.parquet": {
-    "sha256": "0cc173e9b06aafa299f27d9a9f30f581a59856f818eb04d62f473e2cb01a0aee",
-    "rows": 3793,
-    "cols": 10,
-    "bytes": 115347,
+    "sha256": "4a65ddb1e8494c1fa558da7a268fe14fb4c40a6f4ae94f8d484a6ad1a6d0586a",
+    "rows": 4088,
+    "cols": 12,
+    "bytes": 193442,
     "columns": [
       "district_2026",
       "block_2026",
@@ -537,6 +537,8 @@
       "block_2020",
       "link_basis",
       "source_id_2020",
+      "gp_2020",
+      "gp_2026",
       "block",
       "name_score"
     ]
