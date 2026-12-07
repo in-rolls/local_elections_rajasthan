@@ -43,7 +43,7 @@ def main():
     )
     links = matches.loc[
         unique & matches.gp.ne("") & matches.block.ne(""),
-        ids + ["district_2020", "district_2026", "block", "gp"],
+        [*ids, "district_2020", "district_2026", "block", "gp"],
     ].copy()
     links["link_basis"] = "exact block and GP within reviewed district pair"
     links["name_score"] = 1.0
