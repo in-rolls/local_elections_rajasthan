@@ -41,6 +41,7 @@ TABLES = {
     "sarpanch_winner_events_2020": "2020/sarpanch_winner_events.parquet",
     "sarpanch_links_2005_2010": "linkage/sarpanch_2005_2010.parquet",
     "sarpanch_links_2010_2015": "linkage/sarpanch_2010_2015.parquet",
+    "sarpanch_links_2020_2026": "linkage/sarpanch_2020_2026.parquet",
     "sarpanch_links_2015_2020": "linkage/sarpanch_2015_2020.parquet",
     "sarpanch_links_2005_2020": "linkage/sarpanch_2005_2020.parquet",
     "gp_lgd_crosswalk": "linkage/gp_lgd_crosswalk.parquet",

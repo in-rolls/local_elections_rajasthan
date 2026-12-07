@@ -88,6 +88,7 @@ UNITS = {
     "sarpanch_links_2005_2010": "Unambiguous GP link between 2005 and 2010",
     "sarpanch_links_2010_2015": "Unambiguous GP link between 2010 and 2015",
     "sarpanch_links_2015_2020": "Unambiguous GP link between 2015 and 2020",
+    "sarpanch_links_2020_2026": "Unique block and GP names within a reviewed district pair",
     "sarpanch_links_2005_2020": "Unambiguous GP link across all four years",
     "gp_lgd_crosswalk": "Accepted election match key to LGD GP link",
     "sarpanch_lgd": "Sarpanch source record with an LGD GP code",

@@ -15,6 +15,7 @@ sources:
 elections:
 	$(PY) -m local_elections_rajasthan.build.candidate_events
 	$(PY) -m local_elections_rajasthan.build.election_panels
+	$(PY) -m local_elections_rajasthan.build.link_2026
 	$(PY) -m local_elections_rajasthan.build.geographic_bridge
 	$(PY) -m local_elections_rajasthan.build.release build
 	$(PY) -m local_elections_rajasthan.build.release summary
