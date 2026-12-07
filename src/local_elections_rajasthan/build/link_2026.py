@@ -2,22 +2,8 @@
 
 import pandas as pd
 
+from local_elections_rajasthan.build.block_review_2026 import block_routes, keys
 from local_elections_rajasthan.paths import MANUAL, table
-
-
-def keys(frame, gp, year):
-    def clean(column):
-        return (
-            frame[column].str.lower().str.strip().str.replace(r"\s+", " ", regex=True)
-        )
-
-    return pd.DataFrame(
-        {
-            f"district_{year}": clean("district_raw"),
-            "block": clean("samiti_raw").str.removesuffix(" panchayat samiti"),
-            "gp": clean(gp),
-        }
-    )
 
 
 def main():
@@ -36,16 +22,49 @@ def main():
             raise ValueError(f"Repeated source locator in {year}")
     if parents.duplicated(["district_2020", "district_2026"]).any():
         raise ValueError("Repeated district pair")
-    matches = right.merge(parents).merge(left).dropna(subset=["gp", "block"])
+    routes = block_routes(left, right)
+    routes = routes.loc[
+        routes.same_block_name | routes.lgd_block_code.notna() | routes.evidence.notna()
+    ].copy()
+    routes["link_basis"] = "exact GP in blocks sharing a reviewed LGD identifier"
+    routes.loc[routes.same_block_name, "link_basis"] = (
+        "exact block and GP within reviewed district pair"
+    )
+    routes.loc[routes.evidence.notna(), "link_basis"] = (
+        "exact GP within documented Beawar block pair"
+    )
+    matches = (
+        right.rename(columns={"block": "block_2026"})
+        .merge(
+            routes[
+                [
+                    "district_2026",
+                    "block_2026",
+                    "district_2020",
+                    "block_2020",
+                    "link_basis",
+                ]
+            ]
+        )
+        .merge(left.rename(columns={"block": "block_2020"}))
+        .dropna(subset=["gp"])
+    )
     ids = ["source_id_2020", "source_id_2026"]
-    unique = ~matches.duplicated(ids[0], keep=False) & ~matches.duplicated(
+    manual = pd.read_csv(MANUAL / "crosswalks/beawar_amarpura_review.csv")
+    resolved = manual[ids].merge(matches, on=ids, validate="one_to_one")
+    if len(resolved) != len(manual):
+        raise ValueError("Manual GP review no longer matches source records")
+    resolved["link_basis"] = "Beawar Gazette and dated LGD GP identifier"
+    available = matches.loc[
+        ~matches[ids[0]].isin(manual[ids[0]]) & ~matches[ids[1]].isin(manual[ids[1]])
+    ]
+    unique = ~available.duplicated(ids[0], keep=False) & ~available.duplicated(
         ids[1], keep=False
     )
-    links = matches.loc[
-        unique & matches.gp.ne("") & matches.block.ne(""),
-        [*ids, "district_2020", "district_2026", "block", "gp"],
-    ].copy()
-    links["link_basis"] = "exact block and GP within reviewed district pair"
+    links = pd.concat([available.loc[unique], resolved], ignore_index=True)
+    links = links.loc[links.gp.ne("")].copy()
+    assert all(links[c].is_unique for c in ids)
+    links["block"] = links.block_2026
     links["name_score"] = 1.0
     links.sort_values(ids).to_parquet(table("sarpanch_links_2020_2026"), index=False)
 

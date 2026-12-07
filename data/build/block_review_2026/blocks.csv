@@ -1,0 +1,454 @@
+district_2026,block_2026,offices,candidate_routes,reviewed_routes,same_name_routes,unique_gp_names
+ajmer,ajmer rural,26,1,0,1,3
+ajmer,arain,23,1,0,0,8
+ajmer,badlya,25,1,0,0,5
+ajmer,bhinay,30,1,0,1,15
+ajmer,kekri,22,1,0,1,9
+ajmer,kishangarh (silora),36,1,0,0,13
+ajmer,pisangan,26,1,0,0,10
+ajmer,sarwar,25,1,0,0,6
+ajmer,sawar,20,2,0,1,9
+ajmer,srinagar,28,1,0,1,14
+alwar,govindgarh,28,2,0,1,7
+alwar,kathumar,50,1,0,1,11
+alwar,khedli-sonkhar,24,1,0,0,5
+alwar,laxmangarh,30,1,0,1,4
+alwar,malakheda,39,1,0,1,12
+alwar,mubarikpur,26,1,0,0,2
+alwar,rajgarh,41,1,0,1,10
+alwar,ramgarh,29,1,0,1,4
+alwar,reni,48,1,0,0,10
+alwar,thanagazi,37,2,0,1,12
+alwar,umren,38,2,0,0,10
+balotra,balotra,56,1,0,1,16
+balotra,dhorimanna,47,1,0,1,13
+balotra,gira,61,2,0,0,11
+balotra,gudhamalani,53,2,0,1,8
+balotra,kalyanpur,39,1,0,1,7
+balotra,padroo,23,2,0,0,2
+balotra,panyla kla,27,1,0,0,4
+balotra,patodi,42,1,0,0,8
+balotra,samdari,29,1,0,0,9
+balotra,sindhari,37,1,0,1,14
+balotra,siwana,34,1,0,1,11
+banswara,anandpuri,30,1,0,0,6
+banswara,arthuna,34,2,0,0,8
+banswara,bagidora,36,2,0,1,9
+banswara,banswara,53,3,0,1,12
+banswara,chhoti sarwa,23,1,0,0,4
+banswara,chhoti sarwan,29,1,0,0,6
+banswara,doongra chhota,31,1,0,0,2
+banswara,gangar talai,39,1,0,0,8
+banswara,ganodha,26,1,0,0,6
+banswara,garhi,40,1,0,0,7
+banswara,ghatol,60,1,0,1,12
+banswara,kushalgarh,44,1,0,1,9
+banswara,naharpura,28,1,0,0,3
+banswara,sajjangarh,30,1,0,1,6
+banswara,saredi badi,22,2,0,0,3
+banswara,talwara,24,1,0,0,6
+baran,anta,23,1,0,1,7
+baran,atru,34,1,0,0,14
+baran,baran,26,1,0,1,6
+baran,chhabra,35,1,0,1,9
+baran,chhipabarod,37,2,0,1,10
+baran,kelwara,28,1,0,0,3
+baran,kishanganj,28,1,0,1,5
+baran,mangrol,18,1,0,1,5
+baran,nahargarh,19,1,0,0,6
+baran,shahbad,31,1,0,1,3
+barmer,aadel,24,1,0,1,7
+barmer,barmer,49,2,0,1,10
+barmer,barmer rural,32,1,0,1,7
+barmer,batadoo,25,1,0,0,5
+barmer,baytoo,39,2,0,0,11
+barmer,bhiyad,25,1,0,0,7
+barmer,bishala,19,1,0,0,3
+barmer,chohtan,60,2,0,0,14
+barmer,dhanau,50,2,0,1,7
+barmer,doogero ka tala,19,1,0,0,4
+barmer,fagliya,47,1,0,1,8
+barmer,gadra road,55,1,0,0,17
+barmer,leelsar,25,1,0,0,7
+barmer,mangta,20,1,0,0,1
+barmer,ramsar,51,1,0,1,12
+barmer,sedwa,48,1,0,0,9
+barmer,sheo,37,1,0,0,6
+beawar,badnor,20,1,1,1,6
+beawar,jaitaran,30,1,1,1,10
+beawar,jawaja,28,1,1,1,7
+beawar,masooda,46,1,1,0,8
+beawar,narbadkhera,30,2,2,0,9
+beawar,raas,28,2,2,0,4
+beawar,raipur,34,2,1,2,7
+bharatpur,bayana,56,1,0,1,12
+bharatpur,bhusawar,29,1,0,1,8
+bharatpur,nadbai,42,2,0,1,11
+bharatpur,rupbas,38,1,0,0,9
+bharatpur,sewar,35,2,0,1,6
+bharatpur,uchain,23,1,0,0,7
+bharatpur,weir,29,1,0,0,8
+bhilwara,asind,27,1,0,1,4
+bhilwara,banera,29,1,0,1,6
+bhilwara,bijoliya,26,1,0,0,6
+bhilwara,hurda,24,1,0,0,5
+bhilwara,jahazpur,32,1,0,1,7
+bhilwara,kareda,37,1,0,1,9
+bhilwara,khajuri,27,1,0,0,4
+bhilwara,kotri,46,1,0,1,13
+bhilwara,mandal,36,1,0,1,4
+bhilwara,mandalgarh,39,2,0,1,6
+bhilwara,phooliya kalan,25,1,0,0,5
+bhilwara,raipur,29,1,0,1,7
+bhilwara,sahara,30,1,0,1,15
+bhilwara,shahpura,26,1,0,1,8
+bhilwara,shambhugarh,24,2,0,0,6
+bhilwara,suwana,54,1,0,1,12
+bikaner,bajju khalsa,38,1,0,0,12
+bikaner,beethnok,18,2,0,0,5
+bikaner,bikaner,37,1,0,1,12
+bikaner,chhatargarh,29,2,0,0,9
+bikaner,hadan,19,1,0,0,6
+bikaner,jasrasar,24,1,0,0,9
+bikaner,khajuwala,30,1,0,1,15
+bikaner,kolayat,25,1,0,1,9
+bikaner,lunkaransar,48,1,0,1,19
+bikaner,nokha,40,2,0,1,11
+bikaner,panchoo,28,1,0,0,6
+bikaner,poogal,30,1,0,0,6
+bikaner,reedee,31,1,0,0,17
+bikaner,rooniya hq bikaner,23,1,0,0,5
+bikaner,sri dungargarh,33,1,0,0,11
+bundi,bundi,24,1,0,1,6
+bundi,dablana,26,1,0,0,5
+bundi,hindoli,29,1,0,1,10
+bundi,keshoraipatan,26,1,0,0,7
+bundi,khatkad,23,2,0,0,4
+bundi,nainwa,39,1,0,1,12
+bundi,talera,40,1,0,1,12
+chittorgarh,bari sadri,28,1,0,0,5
+chittorgarh,begun,35,1,0,1,0
+chittorgarh,bhadesar,33,1,0,1,8
+chittorgarh,bhainsrorgarh,30,1,0,1,3
+chittorgarh,bhopalsagar,20,1,0,1,8
+chittorgarh,chittorgarh,53,1,0,1,15
+chittorgarh,dungla,29,1,0,0,15
+chittorgarh,gangrar,33,1,0,1,7
+chittorgarh,kapasan,29,1,0,1,8
+chittorgarh,nimbahera,44,1,0,1,13
+chittorgarh,rashmi,25,1,0,1,8
+churu,bhanipura,37,1,0,0,8
+churu,bidasar,44,1,0,1,7
+churu,chandgothi hq rajgarh,33,1,0,0,4
+churu,churu,32,1,0,1,9
+churu,churu north hq churu,28,1,0,0,8
+churu,rajgarh,43,1,0,1,8
+churu,ratangarh,59,1,0,1,15
+churu,sardarshahar,33,1,0,1,10
+churu,sardarshahar east,27,1,0,0,4
+churu,siddhmukh,29,1,0,0,8
+churu,sujangarh,51,1,0,1,9
+churu,taranagar east,33,2,0,0,5
+churu,taranagar west(bhaleri) hq taranagar,27,1,0,0,11
+dausa,baijupada,18,1,0,1,4
+dausa,bandikui,44,2,0,1,7
+dausa,baswa,18,1,0,1,3
+dausa,dausa,37,2,0,1,9
+dausa,lalsot,30,1,0,1,7
+dausa,lawan,16,1,0,1,3
+dausa,mahwa,23,2,0,0,6
+dausa,mandawar,15,1,0,0,4
+dausa,manoharpur khedla,23,1,0,0,4
+dausa,nangal rajawatan,28,1,0,1,9
+dausa,ramgarh pachwara,34,1,0,1,9
+dausa,shivsinghpura,19,1,0,0,5
+dausa,sikandara,30,1,0,0,9
+dausa,sikrai,27,1,0,1,7
+deedwana-kuchaman,didwana,47,1,0,0,11
+deedwana-kuchaman,itawa bamniya,26,1,0,0,4
+deedwana-kuchaman,kuchaman city,41,1,0,0,9
+deedwana-kuchaman,ladnu,44,1,0,1,17
+deedwana-kuchaman,makrana,25,1,0,1,9
+deedwana-kuchaman,molasar,36,1,0,0,12
+deedwana-kuchaman,nawa,31,1,0,0,8
+deedwana-kuchaman,parbatsar,24,1,0,1,8
+deedwana-kuchaman,peelwa,24,1,0,0,10
+deeg,brijnagar,53,1,0,0,20
+deeg,kaman,40,1,0,1,11
+deeg,pahari,41,1,0,0,5
+dholpur,bari,44,2,0,1,13
+dholpur,baseri,29,2,0,1,6
+dholpur,dhaulpur,39,1,0,0,10
+dholpur,rajakhera,45,1,0,1,7
+dholpur,saipau,43,1,0,1,12
+dholpur,saramathura,24,1,0,0,7
+dungarpur,aspur,40,1,0,1,5
+dungarpur,bhandari,23,1,0,0,4
+dungarpur,bichiwara,30,1,0,1,8
+dungarpur,chikhali,31,1,0,1,11
+dungarpur,dovada,38,1,0,1,16
+dungarpur,dungarpur,28,1,0,1,3
+dungarpur,galiyakoat,31,1,0,0,11
+dungarpur,gamdi ahara,18,1,0,0,5
+dungarpur,jothari,36,1,0,0,7
+dungarpur,padawa,20,2,0,0,8
+dungarpur,paldeval,19,2,0,0,4
+dungarpur,sabla,36,1,0,1,16
+dungarpur,sagwara,58,2,0,1,18
+dungarpur,simalwara,34,2,0,1,11
+ganganagar,anupgarh,45,1,0,1,19
+ganganagar,gharsana,44,1,0,0,8
+ganganagar,karanpur,36,1,0,1,11
+ganganagar,padampur,36,1,0,1,15
+ganganagar,raisinghnagar,55,1,0,0,16
+ganganagar,rajiyasar,27,1,0,0,5
+ganganagar,sadulshahar,39,1,0,0,9
+ganganagar,sri ganganagar north hq sri ganganagar,32,1,0,0,10
+ganganagar,sri ganganagar south hq sri ganganagar,20,1,0,0,5
+ganganagar,suratgarh,36,1,0,1,12
+ganganagar,vijainagar,39,1,0,0,16
+hanumangarh,bhadra,26,1,0,1,10
+hanumangarh,hanumangarh junction,23,1,0,0,7
+hanumangarh,hanumangarh town,30,1,0,0,9
+hanumangarh,nohar,59,2,0,1,26
+hanumangarh,pallu,25,2,0,0,7
+hanumangarh,pilibanga,43,1,0,1,17
+hanumangarh,rajpura 8 bhd,29,1,0,0,17
+hanumangarh,rawatsar,30,3,0,1,16
+hanumangarh,sangaria,27,1,0,0,14
+hanumangarh,tibbi,33,1,0,1,17
+jaipur,amarsar,22,1,0,0,2
+jaipur,amber,25,1,0,0,8
+jaipur,andhi,32,2,0,0,7
+jaipur,bassi,42,1,0,1,7
+jaipur,chaksu,32,1,0,1,6
+jaipur,chomu,34,1,0,0,6
+jaipur,dudu,25,1,0,1,6
+jaipur,govindgarh,27,1,0,1,8
+jaipur,jalsu,25,1,0,0,3
+jaipur,jamwa ramgarh,42,2,0,0,17
+jaipur,jhotwara,19,1,0,1,3
+jaipur,jobner,28,2,0,1,10
+jaipur,kishangarh renwal,26,2,0,1,3
+jaipur,kotkhawada,27,1,0,1,4
+jaipur,madhorajpura,25,1,0,0,4
+jaipur,mauzamabad,27,1,0,0,5
+jaipur,phagi,26,1,0,1,5
+jaipur,rampura dabari,21,1,0,0,4
+jaipur,sambhar,26,1,0,0,10
+jaipur,sanganer,23,1,0,1,6
+jaipur,shahpura,19,2,0,0,3
+jaipur,tunga,24,1,0,1,6
+jaisalmer,bhaniyana,21,1,0,1,2
+jaisalmer,fathegarh,38,1,0,0,14
+jaisalmer,jaisalmer,31,3,0,1,7
+jaisalmer,khuhadi,33,1,0,0,16
+jaisalmer,mohangarh,20,1,0,1,7
+jaisalmer,nachana,20,2,0,0,3
+jaisalmer,ramdevra hq pokhran,23,1,0,0,11
+jaisalmer,ramgarh,19,1,0,0,3
+jaisalmer,sankra,1,1,0,0,0
+jalore,ahore,25,1,0,1,4
+jalore,bagoda,10,1,0,1,6
+jalore,bhadrajun,24,1,0,0,5
+jalore,bhadruna,25,2,0,0,5
+jalore,bhinmal,37,2,0,0,14
+jalore,chitalwana,26,1,0,1,4
+jalore,jalore,40,1,0,1,13
+jalore,jaswantpura,35,1,0,1,8
+jalore,raniwara,49,1,0,1,10
+jalore,sanchore,28,1,0,1,5
+jalore,sarnau,19,1,0,1,6
+jalore,sarwana,32,2,0,0,4
+jalore,sayla,38,1,0,1,10
+jalore,ummedabad,21,1,0,0,4
+jhalawar,aklera,35,1,0,0,6
+jhalawar,bakani,25,1,0,1,3
+jhalawar,bhawani mandi,29,1,0,0,5
+jhalawar,dag,34,1,0,0,6
+jhalawar,jhalrapatan,32,1,0,1,8
+jhalawar,khanpur,40,1,0,1,11
+jhalawar,manoharthana,30,1,0,1,12
+jhalawar,pirawa (sunel),45,1,0,0,6
+jhunjhunu,alsisar,32,1,0,1,23
+jhunjhunu,babaai,26,1,0,0,5
+jhunjhunu,buhana,30,1,0,1,17
+jhunjhunu,chirawa,30,2,0,1,15
+jhunjhunu,gothada,25,1,0,0,10
+jhunjhunu,gudha gaudji,32,2,0,0,14
+jhunjhunu,jhunjhunu,32,1,0,1,16
+jhunjhunu,khetri,30,1,0,1,14
+jhunjhunu,mandawa,27,1,0,1,12
+jhunjhunu,nawalgarh,26,1,0,1,16
+jhunjhunu,pilani,26,1,0,1,8
+jhunjhunu,singhana,22,1,0,1,7
+jhunjhunu,surajgarh,27,1,0,1,13
+jhunjhunu,udaipurwati,24,1,0,1,9
+jodhpur,aagolai,23,1,0,0,4
+jodhpur,aasop,21,1,0,0,8
+jodhpur,balesar,40,1,0,1,6
+jodhpur,bawadi,27,1,0,0,7
+jodhpur,bhopalgarh,18,2,0,1,8
+jodhpur,bilara,24,1,0,1,6
+jodhpur,chaba,33,1,0,0,7
+jodhpur,chamu,48,2,0,1,8
+jodhpur,dhawa,22,1,0,0,6
+jodhpur,hatundi,23,2,0,0,7
+jodhpur,jhanwar hq pal road,27,2,0,0,7
+jodhpur,kaparda,28,3,0,0,13
+jodhpur,keru,26,1,0,1,5
+jodhpur,luni,34,2,0,1,8
+jodhpur,mandor,36,1,0,0,6
+jodhpur,osian,32,1,0,0,7
+jodhpur,peepad sahar,22,1,0,0,8
+jodhpur,salwakhurd,21,1,0,0,6
+jodhpur,samrau,20,2,0,0,4
+jodhpur,sekhala,31,1,0,1,7
+jodhpur,shergarh,31,1,0,1,6
+jodhpur,tinwari,41,1,0,1,6
+jodhpur,ummednagar,20,2,0,0,4
+karauli,balghat,26,1,0,0,4
+karauli,hindaun,27,1,0,1,6
+karauli,karauli,25,1,0,0,2
+karauli,kudgaon,32,2,0,0,9
+karauli,mandrayal,29,1,0,1,9
+karauli,masalpur,26,1,0,1,7
+karauli,nadauti,38,1,0,0,11
+karauli,sapotra,32,1,0,1,6
+karauli,sherpur-suroth,25,2,0,0,10
+karauli,shri mahaveer ji,24,1,0,0,6
+karauli,todabhim,24,1,0,1,3
+khairthal-tijara,kishangarh bas,32,1,0,0,7
+khairthal-tijara,kotkasim,32,2,0,1,9
+khairthal-tijara,mandawar,30,1,0,0,7
+khairthal-tijara,tapukada,29,1,0,0,7
+khairthal-tijara,tatarpur,26,1,0,0,8
+khairthal-tijara,tijara,31,1,0,1,9
+kota,chechat,24,1,0,0,5
+kota,itawa,42,1,0,1,9
+kota,khairabad,23,1,0,0,4
+kota,ladpura,29,1,0,1,10
+kota,sangod,48,1,0,1,12
+kota,sultanpur,44,1,0,1,7
+kotputli-behror,bansur,45,1,0,1,6
+kotputli-behror,behror,23,2,0,1,5
+kotputli-behror,kotputli,30,1,0,1,7
+kotputli-behror,maid kundla,18,1,0,0,3
+kotputli-behror,narayanpur,25,2,0,0,4
+kotputli-behror,neemrana,40,3,0,1,11
+kotputli-behror,paota,30,1,0,0,4
+kotputli-behror,viratnagar,27,2,0,1,4
+nagaur,bherunda,31,1,0,0,4
+nagaur,degana,46,1,0,1,17
+nagaur,deh,23,1,0,0,5
+nagaur,jayal,30,1,0,1,5
+nagaur,khinvsar,26,1,0,0,9
+nagaur,merta city,25,1,0,0,8
+nagaur,merta road - gotan,24,1,0,0,8
+nagaur,mundwa,38,1,0,1,13
+nagaur,nagaur,28,1,0,1,9
+nagaur,panchaudi,25,1,0,0,6
+nagaur,riyanbadi,25,1,0,0,10
+nagaur,sri balaji - alay,26,1,0,0,6
+pali,bagadi,15,1,0,0,5
+pali,bali,62,1,0,1,18
+pali,desuri,28,1,0,1,13
+pali,marwar jun,51,1,0,1,22
+pali,pali,24,1,0,1,9
+pali,rani station,29,1,0,0,13
+pali,rohat,32,1,0,1,13
+pali,sojat,28,1,0,1,10
+pali,sumerpur,34,1,0,1,13
+phalodi,aau,22,1,0,1,4
+phalodi,bap,59,3,0,1,15
+phalodi,bapini,31,1,0,1,10
+phalodi,dechu,22,2,0,1,3
+phalodi,ghantiyali,44,2,0,1,10
+phalodi,lohawat,43,2,0,1,8
+phalodi,peelwa,26,2,0,0,3
+phalodi,phalodi,36,1,0,1,7
+phalodi,setrava,22,1,0,0,5
+pratapgarh,arnod,22,1,0,1,6
+pratapgarh,chhoti sadri,44,1,0,0,10
+pratapgarh,dalot,28,1,0,1,10
+pratapgarh,dhamotar,38,1,0,1,11
+pratapgarh,dhariawad,53,2,0,0,16
+pratapgarh,peepal khoont,36,2,0,0,3
+pratapgarh,pratapgarh,37,1,0,1,11
+pratapgarh,suhagpura,19,1,0,1,5
+rajsamand,amet,31,1,0,1,7
+rajsamand,bhim,39,1,0,1,10
+rajsamand,charbhuja hq gadhbore,25,1,0,0,8
+rajsamand,delwada,21,1,0,0,2
+rajsamand,deogarh,26,1,0,1,10
+rajsamand,khamnor,30,1,0,1,12
+rajsamand,kumbhalgarh,26,1,0,1,6
+rajsamand,railmagra,38,1,0,1,8
+rajsamand,rajsamand,44,1,0,1,11
+s. madhopur,bamanwas,49,1,0,1,13
+s. madhopur,bonli,32,1,0,1,10
+s. madhopur,chauth ka barwara,27,1,0,0,7
+s. madhopur,gangapur city,27,2,0,0,10
+s. madhopur,khandar,35,2,0,1,12
+s. madhopur,malarna dungar,29,1,0,1,8
+s. madhopur,sawai madhopur,41,1,0,0,16
+s. madhopur,wajeerpur,22,1,0,0,4
+salumber,geengla,21,1,0,0,8
+salumber,jaisamand,29,1,0,0,3
+salumber,jhallara,35,1,0,1,6
+salumber,lasadiya,29,1,0,0,9
+salumber,salumbar,31,2,0,0,9
+salumber,sarada,32,1,0,1,6
+salumber,semari,30,1,0,1,6
+sikar,ajeetgarh,20,1,0,0,9
+sikar,balaran,20,1,0,0,2
+sikar,danta ramgarh,23,2,0,0,5
+sikar,dhod,31,1,0,1,7
+sikar,dhod gramin hq sikar,33,2,0,0,7
+sikar,fatehpur,28,1,0,1,6
+sikar,khachariyawas,19,2,0,0,7
+sikar,khandela,52,1,0,1,11
+sikar,lachhmangarh,25,1,0,0,5
+sikar,nechwa,26,1,0,1,6
+sikar,neem ka thana,39,2,0,0,10
+sikar,palsana,28,1,0,1,3
+sikar,patan,26,1,0,1,9
+sikar,piprali,27,1,0,1,4
+sikar,ramgarh shekhawati,24,1,0,0,5
+sikar,sri madhopur,28,1,0,0,4
+sirohi,abu road,43,1,0,1,14
+sirohi,bhavari,27,1,0,0,7
+sirohi,kalandri,20,1,0,0,11
+sirohi,mandar,22,1,0,0,9
+sirohi,pindwara,30,1,0,1,11
+sirohi,reodar,31,1,0,1,9
+sirohi,sheoganj,28,1,0,0,14
+sirohi,sirohi,21,1,0,1,7
+tonk,deoli,48,1,0,1,15
+tonk,malpura,22,1,0,1,5
+tonk,newai,52,1,0,0,9
+tonk,pachevar,20,1,0,0,5
+tonk,peeplu,31,1,0,0,4
+tonk,todaraisingh,38,1,0,1,10
+tonk,tonk,26,1,0,1,8
+tonk,uniara,45,1,0,1,11
+udaipur,bargaon,30,1,0,0,10
+udaipur,bhinder,32,1,0,1,11
+udaipur,devla,26,1,0,0,8
+udaipur,ghasa,26,1,0,0,10
+udaipur,girwa,27,2,0,1,5
+udaipur,gogunda,39,1,0,1,8
+udaipur,jhadol,34,1,0,1,14
+udaipur,kalyanpur,20,0,0,0,0
+udaipur,kherwara,36,1,0,0,8
+udaipur,kotra,36,1,0,0,5
+udaipur,kurabad,29,1,0,1,8
+udaipur,mavli,29,2,0,0,12
+udaipur,naai,20,1,0,0,7
+udaipur,nayagaon,31,1,0,1,7
+udaipur,ogana,24,2,0,0,10
+udaipur,phalasiya,35,1,0,1,10
+udaipur,rishbhdeo,30,1,0,0,11
+udaipur,sayra,35,1,0,0,13
+udaipur,sulav,23,1,0,0,6
+udaipur,vallabhnagar,28,3,0,1,10

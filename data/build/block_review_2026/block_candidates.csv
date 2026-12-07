@@ -1,0 +1,546 @@
+district_2026,block_2026,reported_offices,district_2020,block_2020,same_block_name,lgd_block_code,unique_gp_names,example_gps,example_gp,evidence,status
+ajmer,ajmer rural,26,ajmer,ajmer rural,True,295190.0,3,chachiyawas | kayampura | narwar,,,candidate for review
+ajmer,arain,23,ajmer,arai,False,1149.0,8,bhagwantpura | bhogadeet | dabrela | gothiyana | katsura,,,candidate for review
+ajmer,badlya,25,ajmer,ajmer rural,False,,5,badlya | beer | bhudol | bubani | rasulpura,,,candidate for review
+ajmer,bhinay,30,ajmer,bhinay,True,1150.0,15,bandanwara | bhinay | boobkiya | chapaneri | devliyakalan,,,candidate for review
+ajmer,kekri,22,ajmer,kekri,True,1152.0,9,ajgara | kalera krishna gopal | kanoj | khawas | lallai,,,candidate for review
+ajmer,kishangarh (silora),36,ajmer,kishangarh,False,1153.0,13,bandarsindri | bhilawat | buharu | harmada | jajota,,,candidate for review
+ajmer,pisangan,26,ajmer,peesangan,False,1155.0,10,bhatsuri | bidkchiyawas | budhwara | gola | kalesara,,,candidate for review
+ajmer,sarwar,25,ajmer,sarwad,False,,6,birla | harpura | jotaya | kebaniya | satolav,,,candidate for review
+ajmer,sawar,20,ajmer,sawar,True,295478.0,9,aloli | bhandawas | cheetiwas | dhundhari | ghatiyali,,,candidate for review
+ajmer,sawar,20,ajmer,sarwad,False,295478.0,0,,,,candidate for review
+ajmer,srinagar,28,ajmer,srinagar,True,1156.0,14,baghsuri | bhatiyani | bithoor | derathu | dhal,,,candidate for review
+alwar,govindgarh,28,alwar,govindgarh,True,295311.0,6,baroli | ghat | kharsanki | nyana | ronpur,,,candidate for review
+alwar,govindgarh,28,alwar,laxmangarh,False,,1,butoli,,,candidate for review
+alwar,kathumar,50,alwar,kathumar,True,1159.0,11,adoli | baseth | berka | jadla | jahadu,,,candidate for review
+alwar,khedli-sonkhar,24,alwar,kathumar,False,,5,daroda | natoj | rampura patan | salwadi | samuchi,,,candidate for review
+alwar,laxmangarh,30,alwar,laxmangarh,True,1162.0,4,badka | harsana | jhalatala | khudiyana,,,candidate for review
+alwar,malakheda,39,alwar,malakheda,True,295372.0,12,bandipura | bhadkol | bhandodi | bilandi | dadar,,,candidate for review
+alwar,mubarikpur,26,alwar,ramgarh,False,,2,mubarikpur | pata,,,candidate for review
+alwar,rajgarh,41,alwar,rajgarh,True,1165.0,10,baldevgarh | birkari | kaleshan | mallana | nandu,,,candidate for review
+alwar,ramgarh,29,alwar,ramgarh,True,1166.0,4,bahala | bamboli | dhadholi | jatpur,,,candidate for review
+alwar,reni,48,alwar,raini,False,1167.0,10,babeli | bairer | bhuda | bhuleri | bileta,,,candidate for review
+alwar,thanagazi,37,alwar,thanagazi,True,1168.0,11,ajabgarh | angari | bhikampura | dwarapur | kaled,,,candidate for review
+alwar,thanagazi,37,alwar,mundawar,False,,1,balluwas,,,candidate for review
+alwar,umren,38,alwar,umrain,False,1170.0,8,bhajeet | bhandwada | ghegholi | gujuki | kakrali,,,candidate for review
+alwar,umren,38,alwar,kishangarhbas,False,,2,chikani | jajor,,,candidate for review
+balotra,balotra,56,barmer,balotra,True,1186.0,16,asada | bhandiyawas | bhimarlai | jagsa | janiyana,,,candidate for review
+balotra,dhorimanna,47,barmer,dhorimanna,True,1190.0,13,andaniyon ki dhani | arniyali | bhalikhal | bhalisar | bheemthal,,,candidate for review
+balotra,gira,61,barmer,gida,False,,10,chidiya | danpura | devpura urf gogasar | jagram ki dhani | karaliya bera,,,candidate for review
+balotra,gira,61,barmer,bayatu,False,,1,khothon ki dhani,,,candidate for review
+balotra,gudhamalani,53,barmer,gudhamalani,True,262692.0,5,barasan | berigaon | dabad | ramji ka gol phanta | roli,,,candidate for review
+balotra,gudhamalani,53,barmer,aadel,False,,3,band | chhotu | ranasar khurd,,,candidate for review
+balotra,kalyanpur,39,barmer,kalyanpur,True,262773.0,7,doli kalan | doli rajguran | gangawas | gwalnada | jasti,,,candidate for review
+balotra,padroo,23,barmer,sindhari,False,,1,bhata,,,candidate for review
+balotra,padroo,23,barmer,siwana,False,,1,beranadi,,,candidate for review
+balotra,panyla kla,27,barmer,payala kalan,False,,4,amaliyala | darguda | kadanadi | talbaniyo ki dhani,,,candidate for review
+balotra,patodi,42,barmer,pataudi,False,,8,chilanadi | daukiyo ka tala | jawaharpura | okatiya bera | patasar,,,candidate for review
+balotra,samdari,29,barmer,samdadi,False,,9,bamseen | jethantari | karmawas | khandap | lalana,,,candidate for review
+balotra,sindhari,37,barmer,sindhari,True,1192.0,14,arniyali mahechan | bilasar | dandali | dankha | godaron ka sara,,,candidate for review
+balotra,siwana,34,barmer,siwana,True,1193.0,11,arjiyana | bhagwa raghunathgarh | dheera | goliya | indrana,,,candidate for review
+banswara,anandpuri,30,banswara,anadpuri,False,1171.0,6,anandpuri | chhaja | chikli teja | dhanku | madkola mogji,,,candidate for review
+banswara,arthuna,34,banswara,arathuna,False,,7,bassi moti | bhatar | gosai ka parda | jolana | kuwaliya,,,candidate for review
+banswara,arthuna,34,banswara,sajjangarh,False,,1,bildi,,,candidate for review
+banswara,bagidora,36,banswara,bagidora,True,1172.0,8,bagidora | barigama | bodigama | jalda | pindarma,,,candidate for review
+banswara,bagidora,36,banswara,talwada,False,,1,sewna,,,candidate for review
+banswara,banswara,53,banswara,banswara,True,1173.0,10,abapura | badvi | boriya | katiyor | laxmangarh jhari,,,candidate for review
+banswara,banswara,53,banswara,gadhi,False,,1,nawa gaon,,,candidate for review
+banswara,banswara,53,banswara,talwada,False,,1,umrai,,,candidate for review
+banswara,chhoti sarwa,23,banswara,kushalgarh,False,,4,bijori badi | darobadiya | sarona | sataliya,,,candidate for review
+banswara,chhoti sarwan,29,banswara,chhoti sarvan,False,,6,jahanpura | kalakhet | katumbi | muliya | napla,,,candidate for review
+banswara,doongra chhota,31,banswara,sajjangarh,False,,2,khunta chatra | tandi badi,,,candidate for review
+banswara,gangar talai,39,banswara,gangadtalai,False,,8,hadmat | handi | khunti bijiya | lankai | moti timbi,,,candidate for review
+banswara,ganodha,26,banswara,ghatol,False,,6,amarsingh ka gada | bassi ada | isarwala | mota tanda | motagaon,,,candidate for review
+banswara,garhi,40,banswara,gadhi,False,1174.0,7,agarpura | amja | kheran ka parda | lohariya | metwala,,,candidate for review
+banswara,ghatol,60,banswara,ghatol,True,1175.0,12,badana | bijor | borpi khanta | ghatol | gorchha,,,candidate for review
+banswara,kushalgarh,44,banswara,kushalgarh,True,1176.0,9,dungripada | khajura | khedpur | kushlapada | lohariya bada,,,candidate for review
+banswara,naharpura,28,banswara,anadpuri,False,,3,kajliya | sundrav | udaipura bada,,,candidate for review
+banswara,sajjangarh,30,banswara,sajjangarh,True,1178.0,6,andeshwar | itala | pali chhoti | sajjangarh | tanda mangla,,,candidate for review
+banswara,saredi badi,22,banswara,gadhi,False,,2,saredi badi | saredi chhoti,,,candidate for review
+banswara,saredi badi,22,banswara,ghatol,False,,1,rujiya,,,candidate for review
+banswara,talwara,24,banswara,talwada,False,262588.0,6,ghalkiya | jhantla | masotiya | sageta | sundanpur,,,candidate for review
+baran,anta,23,baran,anta,True,1179.0,7,balakhera | baldara | bijora | niyana | pachel kalan,,,candidate for review
+baran,atru,34,baran,ataru,False,1180.0,14,antana | ardand | badora | dara | jeerod,,,candidate for review
+baran,baran,26,baran,baran,True,1181.0,6,mathana | miyada | patheda | ratawad | sambalpur,,,candidate for review
+baran,chhabra,35,baran,chhabra,True,1182.0,9,bahari | bapcha | dilod | ghatakheri | godiyamehar,,,candidate for review
+baran,chhipabarod,37,baran,chhipabarod,True,1183.0,9,dholam | gagchana | harnawada shahji | kalmodiya | kalpa jageer,,,candidate for review
+baran,chhipabarod,37,baran,chhabra,False,,1,faliya,,,candidate for review
+baran,kelwara,28,baran,shahbad,False,,3,gadreta | natai | samraniya,,,candidate for review
+baran,kishanganj,28,baran,kishanganj,True,1184.0,5,bakanpura | bhanwargarh | relawan | sewani | shobhagpura,,,candidate for review
+baran,mangrol,18,baran,mangrol,True,295475.0,5,bamorikalan | bohat | ishwarpura | jaloda tejaji | mahalpur,,,candidate for review
+baran,nahargarh,19,baran,kishanganj,False,,6,badipura | bandakhurd | ghatti | jalwara | khalda,,,candidate for review
+baran,shahbad,31,baran,shahbad,True,1185.0,3,bhoyal | kasbathana | shubhghara,,,candidate for review
+barmer,aadel,24,barmer,aadel,True,295254.0,7,ankhiya | arjun ki dhani | dholanada | goliya jetmal | khariya khurd,,,candidate for review
+barmer,barmer,49,barmer,barmer rural,False,,6,bandra | jalipa | kapurdi | khariya tala | lakhetali,,,candidate for review
+barmer,barmer,49,barmer,barmer,True,1187.0,4,juna patrasar | langera | mahabar | meethda,,,candidate for review
+barmer,barmer rural,32,barmer,barmer rural,True,295251.0,7,beriwala tala | bhurtiya | dablisara | matasar | sanjata,,,candidate for review
+barmer,batadoo,25,barmer,bayatu,False,,5,batadu | bheemda | chhitar ka par | hudon ki dhani | khanji ka tala,,,candidate for review
+barmer,baytoo,39,barmer,bayatu,False,1188.0,10,akdara | hemji ka tala | jogasar | madhasar | madpura barwala,,,candidate for review
+barmer,baytoo,39,barmer,sindhari,False,,1,kharantiya,,,candidate for review
+barmer,bhiyad,25,barmer,shiv,False,,7,aarang | bariyada | chochara | dharvi khurd | rajbera,,,candidate for review
+barmer,bishala,19,barmer,barmer,False,,3,bola | dudaberi | gudisar,,,candidate for review
+barmer,chohtan,60,barmer,chauhatan,False,1189.0,13,dharasar | dhok | gumane ka tala | jaisar | juna lakhwara,,,candidate for review
+barmer,chohtan,60,barmer,dhanau,False,,1,konra,,,candidate for review
+barmer,dhanau,50,barmer,dhanau,True,262617.0,6,beesasar | burhan ka tala | dhanau | jaleela | kitnoriya,,,candidate for review
+barmer,dhanau,50,barmer,chauhatan,False,,1,bisarniya,,,candidate for review
+barmer,doogero ka tala,19,barmer,barmer,False,,4,balau | garal | hathitala | kagau,,,candidate for review
+barmer,fagliya,47,barmer,fagliya,True,295252.0,8,arti | bakhasar | bawarwala | bhalgaon | boli,,,candidate for review
+barmer,gadra road,55,barmer,gadraroad,False,262776.0,17,aasadi | bandasar | beejawal | chetrodi | drabha,,,candidate for review
+barmer,leelsar,25,barmer,chauhatan,False,,7,goliyar | ishrol | kharawala | khempura | leelsar,,,candidate for review
+barmer,mangta,20,barmer,dhorimanna,False,,1,mangta,,,candidate for review
+barmer,ramsar,51,barmer,ramsar,True,262681.0,12,abhe ka par | babuguleriya | basra | bhachbhar | chadar madrup,,,candidate for review
+barmer,sedwa,48,barmer,sedhawa,False,,9,bhanwar | gule ki beri | harpaliya | janpaliya | kartiya,,,candidate for review
+barmer,sheo,37,barmer,shiv,False,1191.0,6,balai | balasar | joranada | junejo ki basti | kayam ki basti,,,candidate for review
+beawar,badnor,20,bhilwara,badnor,True,295444.0,6,badnor | bajunda | bhadsi | jaitgarh | mogar,badnor,"774, Badnor schedule; Rajasthan samiti crosswalk, LGD 295444",reviewed
+beawar,jaitaran,30,pali,jaitaran,True,1336.0,10,digarna | garniya | ghorawar | kanecha | mohrai,digarna,"815, p. 2010",reviewed
+beawar,jawaja,28,ajmer,jawaja,True,1151.0,7,badiya bhau | dewata | jawaja | lotiyana | rawatmal,jawaja,"815, p. 2013",reviewed
+beawar,masooda,46,ajmer,masuda,False,1154.0,8,devmali | harrajpura | jamola | kirap | lodiyana,devmali,"774, Masuda schedule; Rajasthan samiti crosswalk, LGD 1154; quota_spending Rajasthan block crosswalk",reviewed
+beawar,narbadkhera,30,ajmer,jawaja,False,,9,ateetmand | durgawas | fatehgarh salla | gohana | pakhriyawas,ateetmand,"815, pp. 2013 and 2015",reviewed
+beawar,narbadkhera,30,rajsamand,bhim,False,,0,,bar,"761, Bar subtehsil transfer; 815, pp. 2014 and 2015",reviewed
+beawar,raas,28,pali,jaitaran,False,,2,kekindara | raas,lambiya,"815, pp. 2010 and 2012",reviewed
+beawar,raas,28,pali,raipur,False,,2,babra | giri,giri,"815, p. 2012",reviewed
+beawar,raipur,34,pali,raipur,True,1339.0,7,chang | hajiwas | jhala ki chauki | kalaliya | mohra kalan,chang,"815, p. 2011",reviewed
+beawar,raipur,34,bhilwara,raipur,True,1210.0,0,,,,candidate for review
+bharatpur,bayana,56,bharatpur,bayana,True,1194.0,12,bagren | farso | gurdha nadi | jaisora | kair,,,candidate for review
+bharatpur,bhusawar,29,bharatpur,bhusawar,True,295301.0,8,ballabhgarh | chaintoli | ghatri | itamada | mainapura,,,candidate for review
+bharatpur,nadbai,42,bharatpur,nadbai,True,1198.0,10,akhaigarh | atari | jahangeerpur | jharkai | karhi,,,candidate for review
+bharatpur,nadbai,42,bharatpur,kumher,False,,1,dahra,,,candidate for review
+bharatpur,rupbas,38,bharatpur,roopwas,False,1200.0,9,dumariya | jatmasi | jotroli | madapura | madoli,,,candidate for review
+bharatpur,sewar,35,bharatpur,sewar,True,1201.0,4,bahnera | chiksana | jharoli | madhoni,,,candidate for review
+bharatpur,sewar,35,bharatpur,uchhain,False,,2,chichana | tehra lodha,,,candidate for review
+bharatpur,uchain,23,bharatpur,uchhain,False,,7,aghapur | andhiyari | bahrarekhpura | barigha | bhainsa,,,candidate for review
+bharatpur,weir,29,bharatpur,vair,False,1202.0,8,bhutoli | dharsoni | halena | hateejar | hathodi,,,candidate for review
+bhilwara,asind,27,bhilwara,asind,True,1203.0,4,jindras | karjaliya | mod ka nimbaheda | tiloli,,,candidate for review
+bhilwara,banera,29,bhilwara,banera,True,1204.0,6,kankoliya | kasoriya | khedliya | mahuakhurd | mushi,,,candidate for review
+bhilwara,bijoliya,26,bhilwara,bijauliya,False,,6,bhopatpura | bijoliya khurd | kansya | makredi | mangtala,,,candidate for review
+bhilwara,hurda,24,bhilwara,hurda mandal,False,1205.0,5,antali | bhojras | hurda | kaniya | sareri,,,candidate for review
+bhilwara,jahazpur,32,bhilwara,jahazpur,True,1206.0,7,amarwasi | dhunwala | gangithala | itunda | jamoli,,,candidate for review
+bhilwara,kareda,37,bhilwara,kareda,True,295453.0,9,bhabhana | chileshwar | chitamba | dahimatha | gorkhya,,,candidate for review
+bhilwara,khajuri,27,bhilwara,jahazpur,False,,4,bhagunagar | biletha | dhor | ulela,,,candidate for review
+bhilwara,kotri,46,bhilwara,kotri,True,1207.0,13,badliyas | bishniya | gega ka khera | gendliya | kothaj,,,candidate for review
+bhilwara,mandal,36,bhilwara,mandal,True,1208.0,4,meja | peethas | santokpura | tahunka,,,candidate for review
+bhilwara,mandalgarh,39,bhilwara,mandalgarh,True,1209.0,5,barundani | jhanjhola | khachrol | singoli | thalkalan,,,candidate for review
+bhilwara,mandalgarh,39,bhilwara,banera,False,,1,baldrakha,,,candidate for review
+bhilwara,phooliya kalan,25,bhilwara,shahpura,False,,5,biliya | dhanop | khamor | nai rajyas | sangari,,,candidate for review
+bhilwara,raipur,29,bhilwara,raipur,True,1210.0,7,aashaholi | bagoliya | borana | boriyapura | mokhunda,,,candidate for review
+bhilwara,sahara,30,bhilwara,sahara,True,1211.0,15,bharak | bhunas | delana | dhosar | govliya,,,candidate for review
+bhilwara,shahpura,26,bhilwara,shahpura,True,1212.0,8,arniya rasa | dabla chanda | girdiya | ietmariya | kadisahna,,,candidate for review
+bhilwara,shambhugarh,24,bhilwara,asind,False,,3,iras | kaliyas | motipur,,,candidate for review
+bhilwara,shambhugarh,24,bhilwara,badnor,False,,3,akarsada | motras | sangramgarh,,,candidate for review
+bhilwara,suwana,54,bhilwara,suwana,True,1213.0,12,arjiya | bardod | bholi | danthal | haled,,,candidate for review
+bikaner,bajju khalsa,38,bikaner,bajju (bajju khalsa),False,,12,bajju tejpura | bangarsar | bhaluri | bhurasar | bijeri,,,candidate for review
+bikaner,beethnok,18,bikaner,kolayat,False,,3,devdo ki dhani | girajsar | mandal charnan,,,candidate for review
+bikaner,beethnok,18,bikaner,bajju (bajju khalsa),False,,2,grandhi | kolasar paschim,,,candidate for review
+bikaner,bikaner,37,bikaner,bikaner,True,1214.0,12,ambasar | bachhasar | badrasar | jaimalsar | jamsar,,,candidate for review
+bikaner,chhatargarh,29,bikaner,pugal,False,,7,1 km | bhansar | kelan | mahadevwali | motigarh,,,candidate for review
+bikaner,chhatargarh,29,bikaner,khajuwala,False,,2,4 awm | kharwali,,,candidate for review
+bikaner,hadan,19,bikaner,kolayat,False,,6,bhelu | chak vijaysinghpura | hadan | jhajhu | khakhusar,,,candidate for review
+bikaner,jasrasar,24,bikaner,nokha,False,,9,bagseu | bilniyasar | gajsukhdesar | lalamdesar chota | mainsar,,,candidate for review
+bikaner,khajuwala,30,bikaner,khajuwala,True,6898.0,15,14 bd | 17 khm | 17 kyd | 20 bd | 22 kyd,,,candidate for review
+bikaner,kolayat,25,bikaner,kolayat,True,1215.0,9,akkasar | bholasar | chandasar | chani | gajner,,,candidate for review
+bikaner,lunkaransar,48,bikaner,lunkaransar,True,1216.0,19,arjansar station | bakhusar | baladesar | bamanwali | bhaderan,,,candidate for review
+bikaner,nokha,40,bikaner,nokha,True,1217.0,9,gondusar | himmatsar | hinyadesar | kukaniya | morkhana,,,candidate for review
+bikaner,nokha,40,bikaner,panchu,False,,2,kedli | rasisar,,,candidate for review
+bikaner,panchoo,28,bikaner,panchu,False,,6,bandhala | chitana | dharnok | kahira | saisar,,,candidate for review
+bikaner,poogal,30,bikaner,pugal,False,,6,2 adm | 2 pb | bhutto ka kua | dandi | gangajali,,,candidate for review
+bikaner,reedee,31,bikaner,dungargarh,False,,17,badela | bana | dhaneru | dharmas | dulchasar,,,candidate for review
+bikaner,rooniya hq bikaner,23,bikaner,bikaner,False,,5,belasar | hemera | rajera | sherera | tejrasar,,,candidate for review
+bikaner,sri dungargarh,33,bikaner,dungargarh,False,1218.0,11,benisar | bigga | jodhasar | kitasar bhatiyan | kuntasar,,,candidate for review
+bundi,bundi,24,bundi,bundi,True,257862.0,6,dhanatari | gadegal | gudha nathawatan | kalpuriya | loicha,,,candidate for review
+bundi,dablana,26,bundi,hindoli,False,,5,anantganj | dabeta | dablana | mendi | theekarda,,,candidate for review
+bundi,hindoli,29,bundi,hindoli,True,1219.0,10,basoli | chatarganj | gudha bandh | gudha gokulpura | kherkhata,,,candidate for review
+bundi,keshoraipatan,26,bundi,k.patan,False,1220.0,7,ajanda | arnetha | balkasa | balod | jhaliji ka barana,,,candidate for review
+bundi,khatkad,23,bundi,bundi,False,,3,ajeta | matunda | rihana,,,candidate for review
+bundi,khatkad,23,bundi,k.patan,False,,1,pholai,,,candidate for review
+bundi,nainwa,39,bundi,nainwa,True,1221.0,12,bachhola | bamangaon | bhajneri | dugari | jajawar,,,candidate for review
+bundi,talera,40,bundi,talera,True,1222.0,12,ballop | budhpura | dabi | dehit | dhaneshwar,,,candidate for review
+chittorgarh,bari sadri,28,chittorgarh,barisadri,False,1224.0,5,ameerama | boheda | jarkhana | kachumra | khermaliya,,,candidate for review
+chittorgarh,begun,35,chittorgarh,begun,True,1225.0,0,,,,candidate for review
+chittorgarh,bhadesar,33,chittorgarh,bhadesar,True,1226.0,8,bagund | bansen | bhadesar | bhalundi | gardana,,,candidate for review
+chittorgarh,bhainsrorgarh,30,chittorgarh,bhainsrorgarh,True,1227.0,3,eklingpura | jharjhani | kushalgarh,,,candidate for review
+chittorgarh,bhopalsagar,20,chittorgarh,bhopalsagar,True,1228.0,8,chorwadi | jashma | murla | nilod | pari,,,candidate for review
+chittorgarh,chittorgarh,53,chittorgarh,chittorgarh,True,1230.0,15,abhaypur | arniyapanth | chiksi | ghatiyawali | ghosunda,,,candidate for review
+chittorgarh,dungla,29,chittorgarh,doongla,False,1231.0,15,arned | badwai | bhatoli bagariyan | bilot | chikarda,,,candidate for review
+chittorgarh,gangrar,33,chittorgarh,gangrar,True,1232.0,7,gangrar | kharkhanda | kunwaliya | mandpiya | putholi,,,candidate for review
+chittorgarh,kapasan,29,chittorgarh,kapasan,True,1233.0,8,chhapari | hathiyana | hingoriya | karjali | langach,,,candidate for review
+chittorgarh,nimbahera,44,chittorgarh,nimbahera,True,1234.0,13,arniya joshi | arnoda | badoli ghata | badoli madhosingh | bangreda,,,candidate for review
+chittorgarh,rashmi,25,chittorgarh,rashmi,True,1236.0,8,adana | dindoli | lasadiya kalan | marmi | pawali,,,candidate for review
+churu,bhanipura,37,churu,sardarshahar,False,,8,bayala | bhojasar chhota | jaitsisar | malaksar | rajasar panwaran,,,candidate for review
+churu,bidasar,44,churu,bidasar,True,262145.0,7,dhani kalera | dhani swamiyan | jogalsar | jyak | reda,,,candidate for review
+churu,chandgothi hq rajgarh,33,churu,rajgarh,False,,4,bhojan | kalri | rawatsar kunjala | sankhantal,,,candidate for review
+churu,churu,32,churu,churu,True,1237.0,9,binasar | buntiya | depalsar | dhadhar | lakhau,,,candidate for review
+churu,churu north hq churu,28,churu,churu,False,,8,asalkhedi | chalkoi banirotan | ghantel | jasasar | jhariya,,,candidate for review
+churu,rajgarh,43,churu,rajgarh,True,1238.0,8,bairasar chhota | dhandhal lekhu | gulpura | harpalu kushala | lakhlan,,,candidate for review
+churu,ratangarh,59,churu,ratangarh,True,1239.0,15,alsar | bhukhredi | budhwali | gogasar | golsar,,,candidate for review
+churu,sardarshahar,33,churu,sardarshahar,True,1240.0,10,adsisar | baijasar | bhojrasar | bukansar chhota | dalman,,,candidate for review
+churu,sardarshahar east,27,churu,sardarshahar,False,,4,dulrasar | kaklasar | mehrasar chachera | nainasar,,,candidate for review
+churu,siddhmukh,29,churu,rajgarh,False,,8,bhagela | birmi khalsa | chainpura chhota | ghanau | kanjan,,,candidate for review
+churu,sujangarh,51,churu,sujangarh,True,1241.0,9,bobasar bidawatan | gedap | jogliya | khariya kaniram | malasi,,,candidate for review
+churu,taranagar east,33,churu,taranagar,False,,4,baniyala | kalwas | lunas | mikhala,,,candidate for review
+churu,taranagar east,33,churu,rajgarh,False,,1,bhuwadi,,,candidate for review
+churu,taranagar west(bhaleri) hq taranagar,27,churu,taranagar,False,,11,bhaleri | buchawas | gajuwas | hadiyal | kharatwasiya,,,candidate for review
+dausa,baijupada,18,dausa,baijupada,True,295151.0,4,baijupada | dhigariya bheem | lotwada | pundarpada,,,candidate for review
+dausa,bandikui,44,dausa,bandikui,True,1243.0,6,abhaneri | bhandeda | pamadi | peechupada kalan | peechupada khurd,,,candidate for review
+dausa,bandikui,44,dausa,baijupada,False,,1,golada,,,candidate for review
+dausa,baswa,18,dausa,baswa,True,295152.0,3,gullana | jhajhirampura | muhi,,,candidate for review
+dausa,dausa,37,dausa,dausa,True,1244.0,7,bapi | boroda | chawandeda | jasota | maheshwara kalan,,,candidate for review
+dausa,dausa,37,dausa,lawan,False,,2,bhandana | jirota khurd,,,candidate for review
+dausa,lalsot,30,dausa,lalsot,True,1245.0,7,bilona kalan | bilona khurd | didwana | khatwa | khedla khurd,,,candidate for review
+dausa,lawan,16,dausa,lawan,True,262601.0,3,baniyana | dhigariya | khanwas,,,candidate for review
+dausa,mahwa,23,dausa,mahuwa,False,1246.0,5,hadiya | khonchpuri | peepalkheda | salimpur | samleti,,,candidate for review
+dausa,mahwa,23,dausa,sikrai,False,,1,padali,,,candidate for review
+dausa,mandawar,15,dausa,mahuwa,False,,4,haldena | kesra | reendli | ukrund,,,candidate for review
+dausa,manoharpur khedla,23,dausa,mahuwa,False,,4,bada bujurg | gahnoli | nahida | santha,,,candidate for review
+dausa,nangal rajawatan,28,dausa,nangal rajawatan,True,295150.0,9,baijwadi | chhareda | chudiyawas | kalikhad | malwas,,,candidate for review
+dausa,ramgarh pachwara,34,dausa,ramgarh pachwara,True,295066.0,9,amrabad | beedoli | bidarkha | dob | dungarpur,,,candidate for review
+dausa,shivsinghpura,19,dausa,lalsot,False,,5,hodayali | jhanpda | nirjharna | sanwasa | shyampura kalan,,,candidate for review
+dausa,sikandara,30,dausa,sikandra,False,,9,agawali | bawanpada | brahman bairada | dolika | gandrawa,,,candidate for review
+dausa,sikrai,27,dausa,sikrai,True,1247.0,7,farrashpura | gadhora | ganipur | geejgarh | kalwan,,,candidate for review
+deedwana-kuchaman,didwana,47,nagaur,deedwana,False,1324.0,11,baliya | barangana | dadu basni | kerap | kharesh,,,candidate for review
+deedwana-kuchaman,itawa bamniya,26,nagaur,makrana,False,,4,altawa | besroli | hudiya | ramsiya,,,candidate for review
+deedwana-kuchaman,kuchaman city,41,nagaur,kuchaman,False,1326.0,9,adaksar | ghatwa | jasrana | jeejot | kukanwali,,,candidate for review
+deedwana-kuchaman,ladnu,44,nagaur,ladnu,True,1327.0,17,balsamand | bhidasari | chhapara | dhyawa | dujar,,,candidate for review
+deedwana-kuchaman,makrana,25,nagaur,makrana,True,1328.0,9,bharnai | billu | chandi | gelasar | jakhali,,,candidate for review
+deedwana-kuchaman,molasar,36,nagaur,moulasar,False,,12,alakhpura | bardawa | begsar | dakipura | deendarpura,,,candidate for review
+deedwana-kuchaman,nawa,31,nagaur,navan,False,,8,barjan | chosla | govindi | lichana | maroth,,,candidate for review
+deedwana-kuchaman,parbatsar,24,nagaur,parbatsar,True,1332.0,8,bagot | bidiyad | gingoli | harnawa patti | huldhani,,,candidate for review
+deedwana-kuchaman,peelwa,24,nagaur,parbatsar,False,,10,bajwas | barev | chitai | dhadhota | gular,,,candidate for review
+deeg,brijnagar,53,bharatpur,nagar,False,,20,alamshah | basburja | bhatpura | chirawalmali | dabak,,,candidate for review
+deeg,kaman,40,bharatpur,kaman,True,1196.0,11,bilond | chicharwadi | jurhara | jurhari | luhesar,,,candidate for review
+deeg,pahari,41,bharatpur,pahadi,False,,5,gangora | ghatmeeka | ladlaka | pathrali | sahsan,,,candidate for review
+dholpur,bari,44,dholpur,bari,True,1248.0,12,bahadurpur | barpura | basaidang | dhannu ka pura | kudinna,,,candidate for review
+dholpur,bari,44,dholpur,baseri,False,,1,nidhara,,,candidate for review
+dholpur,baseri,29,dholpur,baseri,True,1249.0,5,bagthar | banora | bharli | khidora | kunkuta,,,candidate for review
+dholpur,baseri,29,dholpur,sarmathura,False,,1,nadanpur,,,candidate for review
+dholpur,dhaulpur,39,dholpur,dholpur,False,,10,baretha | basaiyalalu | bothpura | dayeri | dubati,,,candidate for review
+dholpur,rajakhera,45,dholpur,rajakhera,True,1251.0,7,anandapura | chauhanpura | jasupura | khudila | kotpura,,,candidate for review
+dholpur,saipau,43,dholpur,saipau,True,262816.0,12,basainawab | bhadiyana | donari | jaroli | kanasil,,,candidate for review
+dholpur,saramathura,24,dholpur,sarmathura,False,,7,angai | dhaundh | domai | gaulari | madasil,,,candidate for review
+dungarpur,aspur,40,dungarpur,aspur,True,1252.0,5,dhanela | ganeshpur | nepalpura | punjpur | sakani,,,candidate for review
+dungarpur,bhandari,23,dungarpur,simalwara,False,,4,dunka | jhalai | jharni | peeth,,,candidate for review
+dungarpur,bichiwara,30,dungarpur,bichiwara,True,1253.0,8,barothi | chhapi | dhamod | malmatha | modar,,,candidate for review
+dungarpur,chikhali,31,dungarpur,chikhali,True,262113.0,11,bhachadiya khas | bormata | dariyati | dhangaon | dungarsaran,,,candidate for review
+dungarpur,dovada,38,dungarpur,dovada,True,262207.0,16,baiyoda | devsomnath | doja | faloj | ghatau,,,candidate for review
+dungarpur,dungarpur,28,dungarpur,dungarpur,True,1254.0,3,bhatpur | chak mahudi | upargaon,,,candidate for review
+dungarpur,galiyakoat,31,dungarpur,galiya kot,False,,11,baba ki bar | daiyana | gadajasrajpur | galiyakot | ghata ka gaon,,,candidate for review
+dungarpur,gamdi ahara,18,dungarpur,bichiwara,False,,5,bhehana | jelana | padradi | rampur mewada | sharam,,,candidate for review
+dungarpur,jothari,36,dungarpur,jothali,False,,7,balwaniya | bhinda | gorada | negala | renta,,,candidate for review
+dungarpur,padawa,20,dungarpur,sagwara,False,,7,ben | bhasor | gamdi devki | kahela | nokhna,,,candidate for review
+dungarpur,padawa,20,dungarpur,jothali,False,,1,charwada,,,candidate for review
+dungarpur,paldeval,19,dungarpur,dungarpur,False,,3,metali | pal gamadi | paldewal,,,candidate for review
+dungarpur,paldeval,19,dungarpur,bichiwara,False,,1,shishod,,,candidate for review
+dungarpur,sabla,36,dungarpur,sabla,True,262099.0,16,bodigama bada | bodigama chhota | bosi | jhariyana | kabja,,,candidate for review
+dungarpur,sagwara,58,dungarpur,sagwara,True,1255.0,15,decha | falated | gada vejaniya | govadi | karada,,,candidate for review
+dungarpur,sagwara,58,dungarpur,galiya kot,False,,3,divda bada | divda chhota | jogpur,,,candidate for review
+dungarpur,simalwara,34,dungarpur,simalwara,True,1256.0,9,bhadar | dhambola | dhodhra | ghuved | kharpeda,,,candidate for review
+dungarpur,simalwara,34,dungarpur,jothali,False,,2,bedsa | nagariya panchela,,,candidate for review
+ganganagar,anupgarh,45,ganganagar,anupgarh,True,1257.0,19,12 a-b | 15 lm | 18 p | 27 a | 3 nd,,,candidate for review
+ganganagar,gharsana,44,ganganagar,ghadsana,False,,8,10 dol | 12 knd | 12 mld-a | 19 gd | 22 rjd,,,candidate for review
+ganganagar,karanpur,36,ganganagar,karanpur,True,1259.0,11,14 ff | 15 o | 2 ffa | 2 x | 25 h (dalpatsinghpur),,,candidate for review
+ganganagar,padampur,36,ganganagar,padampur,True,1260.0,15,1 ps | 11 eea | 16 bb | 19 bb | 20 bba,,,candidate for review
+ganganagar,raisinghnagar,55,ganganagar,raisnghnagar,False,1261.0,16,10 tk | 11 tk | 16 ps | 22 ps | 3 mk,,,candidate for review
+ganganagar,rajiyasar,27,ganganagar,suratgarh,False,,5,1 lm | 6 dwm | daidaspura | maler | singrasar,,,candidate for review
+ganganagar,sadulshahar,39,ganganagar,sadulsahar,False,1262.0,9,baharampura bodla | banwali | bhagsar | budharwali | dungarsinghpura,,,candidate for review
+ganganagar,sri ganganagar north hq sri ganganagar,32,ganganagar,sri ganganagar,False,,10,10 z | 13 g chhoti | 18 z | 27 gg | 3 c chhoti,,,candidate for review
+ganganagar,sri ganganagar south hq sri ganganagar,20,ganganagar,sri ganganagar,False,,5,4 z | 5 ll | 8 hh | ganeshgarh | tatarsar,,,candidate for review
+ganganagar,suratgarh,36,ganganagar,suratgarh,True,1263.0,12,13 sd | 2 ap | 2 sd | 7 sgm | 8 shpd,,,candidate for review
+ganganagar,vijainagar,39,ganganagar,shri vijaynagar,False,,16,10 as | 10 sarkari | 12 gb | 24 gb | 28 gb,,,candidate for review
+hanumangarh,bhadra,26,hanumangarh,bhadra,True,1264.0,10,bharwana | bhirani | jhansal | khachwana | mahrana,,,candidate for review
+hanumangarh,hanumangarh junction,23,hanumangarh,hanumangarh,False,,7,banwala | dholipal | jandawali | makkasar | manuka,,,candidate for review
+hanumangarh,hanumangarh town,30,hanumangarh,hanumangarh,False,,9,amarpura thedi | araiyawali | bhunnawali dhani | chohilawali | gurusar,,,candidate for review
+hanumangarh,nohar,59,hanumangarh,nohar,True,1266.0,25,22 ntr | ararki | badbirana | bhanguli | bhograna,,,candidate for review
+hanumangarh,nohar,59,hanumangarh,tibbi,False,,1,khinaniya,,,candidate for review
+hanumangarh,pallu,25,hanumangarh,rawatsar,False,,4,moter | naiyasar | pallu | purabsar,,,candidate for review
+hanumangarh,pallu,25,hanumangarh,nohar,False,,3,kansar | nanau | sirangsar,,,candidate for review
+hanumangarh,pilibanga,43,hanumangarh,pilibanga,True,6842.0,17,11 stb | 18 spd | 27 pbn | 4 nr nihalpura | 45 ndr,,,candidate for review
+hanumangarh,rajpura 8 bhd,29,hanumangarh,bhadra,False,,17,anoopshahar | bhadi | bhanai | bhangwa | bojhala,,,candidate for review
+hanumangarh,rawatsar,30,hanumangarh,rawatsar,True,6845.0,14,15-16 kwd | 22 ag | 29 dwd | 4 cym | 4 dwm,,,candidate for review
+hanumangarh,rawatsar,30,hanumangarh,nohar,False,,1,thalarka,,,candidate for review
+hanumangarh,rawatsar,30,hanumangarh,sangariya,False,,1,bhakhrawali,,,candidate for review
+hanumangarh,sangaria,27,hanumangarh,sangariya,False,,14,amarpura jalu | bolanwali | dhaban | inderpura | jandwala sikhan,,,candidate for review
+hanumangarh,tibbi,33,hanumangarh,tibbi,True,6844.0,17,2 ksp | 4 ksp | chahuwali | chandurwali | dabli kalan,,,candidate for review
+jaipur,amarsar,22,jaipur,sahapura,False,,2,dhanota | hanutpura,,,candidate for review
+jaipur,amber,25,jaipur,amer,False,1267.0,8,achrol | bagwada | chandwaji | ghatwada | kukas,,,candidate for review
+jaipur,andhi,32,jaipur,aandhii,False,,6,birasana | dagota | dangarwada | devitala | lalwas,,,candidate for review
+jaipur,andhi,32,jaipur,sanganer,False,,1,dantali,,,candidate for review
+jaipur,bassi,42,jaipur,bassi,True,1268.0,7,bainada | hansmahal | jeetawala | mangarh khokhawala | ramratanpura,,,candidate for review
+jaipur,chaksu,32,jaipur,chaksu,True,1269.0,6,bhojyada | dahar | girdharilalpura | kareda khurd | nimodiya,,,candidate for review
+jaipur,chomu,34,jaipur,govindgarh,False,,6,dola ka bas | ghinoi | hathnoda | jatawali | morija,,,candidate for review
+jaipur,dudu,25,jaipur,dudu,True,1270.0,6,dhandholi | jadawata | mamana | marwa | sali,,,candidate for review
+jaipur,govindgarh,27,jaipur,govindgarh,True,1271.0,8,alisar | bhuteda | devthala | dhoblai | hasteda,,,candidate for review
+jaipur,jalsu,25,jaipur,jalasu,False,262103.0,3,jalsu | khannipura | punana,,,candidate for review
+jaipur,jamwa ramgarh,42,jaipur,jamwaramgarh,False,1272.0,16,bhuranpura | bilod | booj | chawand ka mand | dantala meena,,,candidate for review
+jaipur,jamwa ramgarh,42,jaipur,aandhii,False,,1,mathasula,,,candidate for review
+jaipur,jhotwara,19,jaipur,jhotwara,True,1273.0,3,begas | mundiyaramsar | shyosinghpura,,,candidate for review
+jaipur,jobner,28,jaipur,jobner,True,295302.0,9,bassi naga | bobas | dehra | dhani boraj | dhani nagan,,,candidate for review
+jaipur,jobner,28,jaipur,kishangarh renwal,False,,1,dyodi,,,candidate for review
+jaipur,kishangarh renwal,26,jaipur,kishangarh renwal,True,295304.0,2,badhal | malikpura,,,candidate for review
+jaipur,kishangarh renwal,26,jaipur,pawata,False,,1,bhaislana,,,candidate for review
+jaipur,kotkhawada,27,jaipur,kotkhawada,True,295415.0,4,ajmeripura | harinarayanpura | narpatpura urf haripura | radoli,,,candidate for review
+jaipur,madhorajpura,25,jaipur,madhorajpur,False,,4,dabich | dosara | heerapura | mohabbatpura,,,candidate for review
+jaipur,mauzamabad,27,jaipur,mozamabad,False,,5,gadota | gidani | jhag | mangalwara | raseeli,,,candidate for review
+jaipur,phagi,26,jaipur,phagi,True,1275.0,5,kansel | mandi | parwan | sawai jaisinghpura | sultaniya,,,candidate for review
+jaipur,rampura dabari,21,jaipur,jalasu,False,,4,bhatton ki gali | bhurthal | nangal siras | sewapura,,,candidate for review
+jaipur,sambhar,26,jaipur,sambharlake,False,1276.0,10,habaspura | hirnoda | kajipura | khediram | korseena,,,candidate for review
+jaipur,sanganer,23,jaipur,sanganer,True,1277.0,6,ajairajpura | bhambhoriya | bhapura | kalwada | lakhana,,,candidate for review
+jaipur,shahpura,19,jaipur,sahapura,False,1278.0,2,chharsa | khora ladkhani,,,candidate for review
+jaipur,shahpura,19,jaipur,viratnagar,False,,1,govindpura dhabai,,,candidate for review
+jaipur,tunga,24,jaipur,tunga,True,295305.0,6,bhateri | danau kalan | karangarh | khatepura | nagrajpura,,,candidate for review
+jaisalmer,bhaniyana,21,jaisalmer,bhaniyana,True,295290.0,2,bagthal | bhaniyana,,,candidate for review
+jaisalmer,fathegarh,38,jaisalmer,fatehgarh,False,,14,baiya | bhadli | bhakhrani | bhambhara | chelak,,,candidate for review
+jaisalmer,jaisalmer,31,jaisalmer,jaisalmer,True,1280.0,5,badoda gaon | dedha | dhaysar | moolsagar | ridwa,,,candidate for review
+jaisalmer,jaisalmer,31,jaisalmer,fatehgarh,False,,1,narsingo ki dhani,,,candidate for review
+jaisalmer,jaisalmer,31,jaisalmer,sam,False,,1,sipla,,,candidate for review
+jaisalmer,khuhadi,33,jaisalmer,sam,False,,16,adbala | balidad ki basti | bida | damodara | dav,,,candidate for review
+jaisalmer,mohangarh,20,jaisalmer,mohangarh,True,295287.0,7,bahla | boha | hadda | kathodi | mandau,,,candidate for review
+jaisalmer,nachana,20,jaisalmer,nachna,False,,2,chhayan | satyaya,,,candidate for review
+jaisalmer,nachana,20,jaisalmer,mohangarh,False,,1,tadana,,,candidate for review
+jaisalmer,ramdevra hq pokhran,23,jaisalmer,sankda,False,,11,barath ka gaon | didaniya | eka | gomat | jhalariya,,,candidate for review
+jaisalmer,ramgarh,19,jaisalmer,sam,False,,3,sonu | tanot | tejpala,,,candidate for review
+jaisalmer,sankra,1,jaisalmer,sankda,False,1282.0,0,,,,candidate for review
+jalore,ahore,25,jalore,ahore,True,1283.0,4,aipura | bhavrani | dodiyali | guda balotan,,,candidate for review
+jalore,bagoda,10,jalore,bagoda,True,295292.0,6,bagoda | bijaliya | jaisawas | khokha | morseem,,,candidate for review
+jalore,bhadrajun,24,jalore,ahore,False,,5,bhadrajun | bhorda | chunda | norva | sugaliya jodha,,,candidate for review
+jalore,bhadruna,25,jalore,chitalwana,False,,3,jhab | khirodi | nimbau,,,candidate for review
+jalore,bhadruna,25,jalore,sanchore,False,,2,bhadruna | bijrol kheda,,,candidate for review
+jalore,bhinmal,37,jalore,bheenmal,False,1284.0,11,bharudi | borta | daspa | dhansa | junjani,,,candidate for review
+jalore,bhinmal,37,jalore,bagoda,False,,3,jeran | jetu | rah,,,candidate for review
+jalore,chitalwana,26,jalore,chitalwana,True,6907.0,4,gomi | hadecha | hotigaon | meghawa,,,candidate for review
+jalore,jalore,40,jalore,jalore,True,1285.0,13,bagra | bakra road | bhagli sindhlan | bibalsar | chura,,,candidate for review
+jalore,jaswantpura,35,jalore,jaswantpura,True,1286.0,8,dantlawas | dorda | gajipura | kalapura | panseri,,,candidate for review
+jalore,raniwara,49,jalore,raniwara,True,1287.0,10,bamanwara | chitrodi | daipur | dhanol | gang,,,candidate for review
+jalore,sanchore,28,jalore,sanchore,True,1288.0,5,bhadval | dabal | golasan | karola | paharpura,,,candidate for review
+jalore,sarnau,19,jalore,sarnau,True,295294.0,6,data | dugawa | gundau | sankad | sarnau,,,candidate for review
+jalore,sarwana,32,jalore,chitalwana,False,,3,janvi | khasarvi | surachand,,,candidate for review
+jalore,sarwana,32,jalore,ahore,False,,1,vediya,,,candidate for review
+jalore,sayla,38,jalore,sayla,True,1289.0,10,asana | bhundwa | dadal | komta | poshana,,,candidate for review
+jalore,ummedabad,21,jalore,sayla,False,,4,alasan | bairath | tikhi | ummedabad,,,candidate for review
+jhalawar,aklera,35,jhalawar,akalera,False,262180.0,6,ametha | bhalta | borband | kharpa | lhas,,,candidate for review
+jhalawar,bakani,25,jhalawar,bakani,True,1290.0,3,bakani | nasirabad | ratlai,,,candidate for review
+jhalawar,bhawani mandi,29,jhalawar,bhavani mandi,False,,5,bhaisani | mogra | naharghatta | pagariya | silehgarh,,,candidate for review
+jhalawar,dag,34,jhalawar,dug,False,1291.0,6,dudhaliya | gangdhar | guradiya jhala | mandirpur | rojhana,,,candidate for review
+jhalawar,jhalrapatan,32,jhalawar,jhalrapatan,True,1292.0,8,donda | durgpura | gagron | jhumki | khanpuriya,,,candidate for review
+jhalawar,khanpur,40,jhalawar,khanpur,True,1293.0,11,bagher | baisar | bareda | borda mau | harigarh,,,candidate for review
+jhalawar,manoharthana,30,jhalawar,manoharthana,True,1294.0,12,arjunpura | baneth | chandipur | dangipura | kamkheda,,,candidate for review
+jhalawar,pirawa (sunel),45,jhalawar,pidawa,False,1295.0,6,dabla bhoj | dola | gelani | kadodiya | mathaniya,,,candidate for review
+jhunjhunu,alsisar,32,jhunjhunu,alsisar,True,1296.0,23,alsisar | badet | bajla | bhuda ka bas | churela,,,candidate for review
+jhunjhunu,babaai,26,jhunjhunu,khetri,False,,5,barau | gadrata | hardiya | papurana | ramkumarpura,,,candidate for review
+jhunjhunu,buhana,30,jhunjhunu,buhana,True,1297.0,17,badbar | bhaloth | bhirr | dhani bhaloth | dhoolwa,,,candidate for review
+jhunjhunu,chirawa,30,jhunjhunu,chirawa,True,1298.0,14,ardawata | bhamarwasi | bhukana | budaniya | chanana,,,candidate for review
+jhunjhunu,chirawa,30,jhunjhunu,pilani,False,,1,khudia,,,candidate for review
+jhunjhunu,gothada,25,jhunjhunu,nawalgarh,False,,10,bagoriyo ki dhani | basawa | chirana | khiror | kolsiya,,,candidate for review
+jhunjhunu,gudha gaudji,32,jhunjhunu,udaipurwati,False,,13,bamlas | bhatiwar | bhorki | chhaosari | chhau,,,candidate for review
+jhunjhunu,gudha gaudji,32,jhunjhunu,khetri,False,,1,charawas,,,candidate for review
+jhunjhunu,jhunjhunu,32,jhunjhunu,jhunjhunu,True,1299.0,16,abusar | ajari kalan | bas nanag | beebasar | bhadunda kalan,,,candidate for review
+jhunjhunu,khetri,30,jhunjhunu,khetri,True,1300.0,14,bankoti | bansiyal | gorir | jasrapur | loyal,,,candidate for review
+jhunjhunu,mandawa,27,jhunjhunu,mandawa,True,295393.0,12,bahadurwas | bharoo | birmi | churi chatarpura | diloi,,,candidate for review
+jhunjhunu,nawalgarh,26,jhunjhunu,nawalgarh,True,1301.0,16,barwasi | bugala | chelasi | dhaka ki dhani | dhania nawalgarh,,,candidate for review
+jhunjhunu,pilani,26,jhunjhunu,pilani,True,295394.0,8,bangothari kalan | ghandawa | ghumansar kalan | hameenpur | jherli,,,candidate for review
+jhunjhunu,singhana,22,jhunjhunu,singhana,True,295392.0,7,bhodan | heerwa | moi bharu | moi sadda | muradpur,,,candidate for review
+jhunjhunu,surajgarh,27,jhunjhunu,surajgarh,True,1302.0,13,agwana khurd | baloda | farat | jakhod | jeeni,,,candidate for review
+jhunjhunu,udaipurwati,24,jhunjhunu,udaipurwati,True,1303.0,9,bagoli | bagora | chanwara | chhapoli | jahaz,,,candidate for review
+jodhpur,aagolai,23,jodhpur,balesar,False,,4,agolai | bhandu jati | bhatelai purohitan | utambar,,,candidate for review
+jodhpur,aasop,21,jodhpur,bhopalgarh,False,,8,barni khurd | basni harisingh | chhapla | dhandhora | gaderi,,,candidate for review
+jodhpur,balesar,40,jodhpur,balesar,True,1304.0,6,belwa ranaji | bhandu charanan | judiya | kui inda | kui jodha,,,candidate for review
+jodhpur,bawadi,27,jodhpur,bawari,False,,7,anwana | bucheti | dhanari khurd | gangani | kasti,,,candidate for review
+jodhpur,bhopalgarh,18,jodhpur,bhopalgarh,True,1306.0,7,bagoriya | birani | dhoru | kumbhara | nadsar,,,candidate for review
+jodhpur,bhopalgarh,18,jodhpur,pipar sahar,False,,1,khariya khangar,,,candidate for review
+jodhpur,bilara,24,jodhpur,bilara,True,1307.0,6,beejasani | bhavi | ghanamagra | kalauna | patel nagar,,,candidate for review
+jodhpur,chaba,33,jodhpur,shergarh,False,,7,bhomsagar | chaba | devrajgarh | lumbansar | padamgarh,,,candidate for review
+jodhpur,chamu,48,jodhpur,chamu,True,295379.0,5,barnau | bhalu ratangarh | chamu | godelai | thadiya,,,candidate for review
+jodhpur,chamu,48,jodhpur,sekhala,False,,3,bhalu anopgarh | bhalu laxmangarh | bhalu rajwa,,,candidate for review
+jodhpur,dhawa,22,jodhpur,dhava,False,,6,daipada khichiyan | janadesar | melba | sinli | subdand,,,candidate for review
+jodhpur,hatundi,23,jodhpur,bawari,False,,4,mansagar | nandiya kalan | nandiya khurd | umadesar,,,candidate for review
+jodhpur,hatundi,23,jodhpur,osiyan,False,,3,chandrakh | gingala | kinjari,,,candidate for review
+jodhpur,jhanwar hq pal road,27,jodhpur,luni,False,,5,boranada | gangana | jhalamand | nandwan | salawas,,,candidate for review
+jodhpur,jhanwar hq pal road,27,jodhpur,dhava,False,,2,bhandukalan | narnadi,,,candidate for review
+jodhpur,kaparda,28,jodhpur,bilara,False,,7,chandelav | hariyada | hungaon kalan | olvi | ramasani,,,candidate for review
+jodhpur,kaparda,28,jodhpur,luni,False,,5,bhatinda | fitkasani | kakelav | lolawas | palasani,,,candidate for review
+jodhpur,kaparda,28,jodhpur,pipar sahar,False,,1,benan,,,candidate for review
+jodhpur,keru,26,jodhpur,keru,True,295381.0,5,bambor darjiyan | chawanda | ghantiyala | karani | manai,,,candidate for review
+jodhpur,luni,34,jodhpur,luni,True,1308.0,7,kankani | kharabera purohitan | luni | modi joshiyan | naya sajada khurd,,,candidate for review
+jodhpur,luni,34,jodhpur,dhava,False,,1,hamir nagar,,,candidate for review
+jodhpur,mandor,36,jodhpur,mandore,False,1309.0,6,jajiwal kalan | jajiwal khichiyan | khatiyasani | kokunda | pithawas,,,candidate for review
+jodhpur,osian,32,jodhpur,osiyan,False,1310.0,7,jatipura mukam simrathnagar | khetasar | nevra | osian | pandit ji ki dhani,,,candidate for review
+jodhpur,peepad sahar,22,jodhpur,pipar sahar,False,,8,borunda | chirdhani | jaspali | kagal | ratkudiya,,,candidate for review
+jodhpur,salwakhurd,21,jodhpur,pipar sahar,False,,6,bhundana | khangata | kood | kosana | shekhnagar,,,candidate for review
+jodhpur,samrau,20,jodhpur,osiyan,False,,3,ekalkhori | samrathalnagar | samrau,,,candidate for review
+jodhpur,samrau,20,jodhpur,lohawat,False,,1,hariomnagar,,,candidate for review
+jodhpur,sekhala,31,jodhpur,sekhala,True,262801.0,7,dheerpura | gogadevgarh | ketu hema | khirja aasha | khirja khas,,,candidate for review
+jodhpur,shergarh,31,jodhpur,shergarh,True,1312.0,6,devigarh | gumansinghpura | sabarsar | sai | sointra,,,candidate for review
+jodhpur,tinwari,41,jodhpur,tinwari,True,262759.0,6,bada kotecha | chandaliya | cherai | gopasariya | malunga,,,candidate for review
+jodhpur,ummednagar,20,jodhpur,tinwari,False,,3,rajasani | rampura bhatiyan | ummednagar,,,candidate for review
+jodhpur,ummednagar,20,jodhpur,bawari,False,,1,danwara,,,candidate for review
+karauli,balghat,26,karauli,todabhim,False,,4,balghat | bhopur | kirwada | nangal sherpur,,,candidate for review
+karauli,hindaun,27,karauli,hindaun,True,1313.0,6,bajanakala | banki | jhareda | mahukhas | rewai,,,candidate for review
+karauli,karauli,25,karauli,kaurali,False,1314.0,2,gunesra | raghuvanshi,,,candidate for review
+karauli,kudgaon,32,karauli,kaurali,False,,6,bijalpur | gerai | jahangirpur | karsai | mamchari,,,candidate for review
+karauli,kudgaon,32,karauli,sapotra,False,,3,baloti | kudgaon | lediya,,,candidate for review
+karauli,mandrayal,29,karauli,mandrayal,True,262184.0,9,bahadarpur | bugdar | chandelipura | dhoreta | kased,,,candidate for review
+karauli,masalpur,26,karauli,masalpur,True,295309.0,7,bhavli | guvreda | khunda | ledorkala | masalpur,,,candidate for review
+karauli,nadauti,38,karauli,nadoti,False,1315.0,11,bardala | dalpura | dholeta | jeetkipur | kemla,,,candidate for review
+karauli,sapotra,32,karauli,sapotra,True,1316.0,6,bagida | ekat | hariya ka mandir | inayati | jeerota,,,candidate for review
+karauli,sherpur-suroth,25,karauli,hindaun,False,,9,baijatt | bhango | hukmikheda | jagar | karsoli,,,candidate for review
+karauli,sherpur-suroth,25,karauli,shrimhaveerji,False,,1,bajheda,,,candidate for review
+karauli,shri mahaveer ji,24,karauli,shrimhaveerji,False,,6,chandangaon | danalpur | kanchroli | katkad | sanet,,,candidate for review
+karauli,todabhim,24,karauli,todabhim,True,1317.0,3,bhanakpura | gorda | nangal mandal,,,candidate for review
+khairthal-tijara,kishangarh bas,32,alwar,kishangarhbas,False,1160.0,7,chamroda | chorbasai | ghasoli | ismailpur | kolgaon,,,candidate for review
+khairthal-tijara,kotkasim,32,alwar,kotkasim,True,1161.0,8,aakoli | budhibawal | ikrotiya | jakopur | jodiya,,,candidate for review
+khairthal-tijara,kotkasim,32,alwar,mundawar,False,,1,khanpur ahir,,,candidate for review
+khairthal-tijara,mandawar,30,alwar,mundawar,False,1163.0,7,bhanot | chandpur | jalawas | karnikot | manka,,,candidate for review
+khairthal-tijara,tapukada,29,alwar,tijara,False,,7,jhiwana | karenda | mahesara | milakpur turk | mithiyawas,,,candidate for review
+khairthal-tijara,tatarpur,26,alwar,mundawar,False,,8,behroj | gopipura | jhajharpur | jindoli | mator,,,candidate for review
+khairthal-tijara,tijara,31,alwar,tijara,True,1169.0,9,bichhala | hasanpur mafi | jairoli | jojaka | khalilpuri,,,candidate for review
+kota,chechat,24,kota,kherabad,False,,5,askali | chechat | hathiyakhedi | kukda khurd | modak gaon,,,candidate for review
+kota,itawa,42,kota,itawa,True,1318.0,9,ayana | ayani | bagli | balupa | binayaka,,,candidate for review
+kota,khairabad,23,kota,kherabad,False,1319.0,4,goyanda | julmi | kumbhkot | lakhariya,,,candidate for review
+kota,ladpura,29,kota,ladpura,True,1320.0,10,alniya | baniyani | borabas | dolya | kasar,,,candidate for review
+kota,sangod,48,kota,sangod,True,1321.0,12,amritkuan | basyahedi | borinakalan | dillipura | kamolar,,,candidate for review
+kota,sultanpur,44,kota,sultanpur,True,1322.0,7,bhandaheda | budhadeet | dungarjya | kherula | polaikalan,,,candidate for review
+kotputli-behror,bansur,45,alwar,bansur,True,1157.0,6,babera | devsan | indrada | loyati | nangal lakha,,,candidate for review
+kotputli-behror,behror,23,alwar,behror,True,1158.0,4,gadoj | gandala | karoda | kohrana,,,candidate for review
+kotputli-behror,behror,23,alwar,bansur,False,,1,bhupseda,,,candidate for review
+kotputli-behror,kotputli,30,jaipur,kotputli,True,1274.0,7,banethi | churi | kalyanpura kalan | khadab | kheda nihalpura,,,candidate for review
+kotputli-behror,maid kundla,18,jaipur,viratnagar,False,,3,bhamod | jodhula | med,,,candidate for review
+kotputli-behror,narayanpur,25,alwar,bansur,False,,2,basdayal | bilali,,,candidate for review
+kotputli-behror,narayanpur,25,alwar,thanagazi,False,,2,chandpuri | mundawara,,,candidate for review
+kotputli-behror,neemrana,40,alwar,neemrana,True,1164.0,9,dabarwas | giglana | kanhawas | kolila joga | nanagwas,,,candidate for review
+kotputli-behror,neemrana,40,alwar,behror,False,,1,dhundharia,,,candidate for review
+kotputli-behror,neemrana,40,alwar,mundawar,False,,1,pipli,,,candidate for review
+kotputli-behror,paota,30,jaipur,pawata,False,,4,bhonawas | buchara | dantil | taskola,,,candidate for review
+kotputli-behror,viratnagar,27,jaipur,viratnagar,True,1279.0,3,dhani gaiskan | jawanpura | sothana,,,candidate for review
+kotputli-behror,viratnagar,27,alwar,mundawar,False,,1,gandhinagar,,,candidate for review
+nagaur,bherunda,31,nagaur,bhairunda,False,,4,dhanipura | mandal jodha | sathana kalan | thata,,,candidate for review
+nagaur,degana,46,nagaur,degana,True,1323.0,17,banwarla | butati | chui | chuva | degana gaon,,,candidate for review
+nagaur,deh,23,nagaur,jayal,False,,5,kamediya | manglod | ratanga | soneli | surpaliya,,,candidate for review
+nagaur,jayal,30,nagaur,jayal,True,1325.0,5,barnel | dotina | gorau | kathoti | tarnau,,,candidate for review
+nagaur,khinvsar,26,nagaur,khinwasar,False,,9,berawas | dhingsara | kantiya | khundala | lalap,,,candidate for review
+nagaur,merta city,25,nagaur,merta,False,,8,aakeli a | beetan | dabariyani kalan | kalru | katyasani,,,candidate for review
+nagaur,merta road - gotan,24,nagaur,merta,False,,8,basni seja | datani | gagrana | jaroda kalan | lamba jatan,,,candidate for review
+nagaur,mundwa,38,nagaur,mundwa,True,1330.0,13,balaya | bhadora | gaju | geloli | inana,,,candidate for review
+nagaur,nagaur,28,nagaur,nagaur,True,1331.0,9,athiyasan | balwa | barangaon | bhakrod | chau,,,candidate for review
+nagaur,panchaudi,25,nagaur,khinwasar,False,,6,bhojas | birloka | deu | khatoda | madpura,,,candidate for review
+nagaur,riyanbadi,25,nagaur,riyan,False,,10,arniyala | baggad | beejathal | chundiya | jasnagar,,,candidate for review
+nagaur,sri balaji - alay,26,nagaur,nagaur,False,,6,barani | khadkali | mundasar | satheran | shribalaji,,,candidate for review
+pali,bagadi,15,pali,sojat,False,,5,chandawal | chandawal station | hariyamali | kelwad | sandiya,,,candidate for review
+pali,bali,62,pali,bali,True,1334.0,18,bedal | berdi | boya | chamunderi ranawatan | dhani,,,candidate for review
+pali,desuri,28,pali,desuri,True,1335.0,13,badaud | dadai | desuri | dhalop | dudapura,,,candidate for review
+pali,marwar jun,51,pali,marwar jun,True,1337.0,22,barsa | basni jojawar | borimada | chirpatiya | dhanla,,,candidate for review
+pali,pali,24,pali,pali,True,1338.0,9,bhanwari | bomadara | denda | dingai | guda endla,,,candidate for review
+pali,rani station,29,pali,rani,False,1340.0,13,balrai | bijowa | busi | chanchori | khinwara,,,candidate for review
+pali,rohat,32,pali,rohat,True,1341.0,13,chenda | chotila | dhabar | diwandi | gelawas,,,candidate for review
+pali,sojat,28,pali,sojat,True,1342.0,10,basana | bilawas | dhinawas | dhurasani | gaguda,,,candidate for review
+pali,sumerpur,34,pali,sumerpur,True,1343.0,13,bamnera | basant | dujana | galthani | gogra,,,candidate for review
+phalodi,aau,22,jodhpur,aau,True,295387.0,4,denok | gorchiya ka bera | saranpura | shri laxmannagar,,,candidate for review
+phalodi,bap,59,jodhpur,bap,True,1305.0,11,akhadhana | charnai | dedasari | hindalgol | jamba,,,candidate for review
+phalodi,bap,59,jaisalmer,nachna,False,,3,bodana | shaktinagar | talariya,,,candidate for review
+phalodi,bap,59,jodhpur,phalodi,False,,1,sihada,,,candidate for review
+phalodi,bapini,31,jodhpur,bapini,True,262760.0,10,bedu | ishru | jakhan | matoda | motaniya nagar,,,candidate for review
+phalodi,dechu,22,jodhpur,dechu,True,262719.0,2,chandsama | sagra,,,candidate for review
+phalodi,dechu,22,jodhpur,lohawat,False,,1,kushlawa,,,candidate for review
+phalodi,ghantiyali,44,jodhpur,ghantiyali,True,295378.0,9,baba ka dhora | barjasar | chakhu | chimana | dadudayal nagar,,,candidate for review
+phalodi,ghantiyali,44,jodhpur,bap,False,,1,udat,,,candidate for review
+phalodi,lohawat,43,jodhpur,lohawat,True,262762.0,6,aamla | hansadesh | jeriya | kalimali | nausar,,,candidate for review
+phalodi,lohawat,43,jodhpur,aau,False,,2,moriya | palina,,,candidate for review
+phalodi,peelwa,26,jodhpur,dechu,False,,2,bhojakor | masjid ki dhani,,,candidate for review
+phalodi,peelwa,26,jodhpur,lohawat,False,,1,palli,,,candidate for review
+phalodi,phalodi,36,jodhpur,phalodi,True,1311.0,7,eka bhatiyan | hoparadi | jagariya | jod | kalra,,,candidate for review
+phalodi,setrava,22,jodhpur,dechu,False,,5,kalau | khetsagar | khiyasariya | padampur | viramdevgarh,,,candidate for review
+pratapgarh,arnod,22,pratapgarh,arnod,True,1223.0,6,achnara | bedma | jajali | kodinera | moheda,,,candidate for review
+pratapgarh,chhoti sadri,44,pratapgarh,choti sadri,False,,10,ambawali | gagrol | gomana | kalakot | karanpur kalan,,,candidate for review
+pratapgarh,dalot,28,pratapgarh,dalot,True,295390.0,10,ambirama | banslai | bhachundla | bori a | chakunda,,,candidate for review
+pratapgarh,dhamotar,38,pratapgarh,dhamotar,True,295424.0,11,baravarda | bardiya | chiklad | dhamotar | dhikaniya,,,candidate for review
+pratapgarh,dhariawad,53,pratapgarh,dhriabad,False,1377.0,15,ambav | anat | bildiya | charpotiya | gadwas,,,candidate for review
+pratapgarh,dhariawad,53,pratapgarh,dhamotar,False,,1,mandkala,,,candidate for review
+pratapgarh,peepal khoont,36,pratapgarh,suhagpura,False,,2,banghati | sodalpur,,,candidate for review
+pratapgarh,peepal khoont,36,pratapgarh,pipalkhunt,False,,1,thechla,,,candidate for review
+pratapgarh,pratapgarh,37,pratapgarh,pratapgarh,True,1235.0,11,akshaypur | barotha | basad | kerwas | kuni,,,candidate for review
+pratapgarh,suhagpura,19,pratapgarh,suhagpura,True,295389.0,5,dhariyakhedi | kachotiya | motikhedi | suhagpura | talaya,,,candidate for review
+rajsamand,amet,31,rajsamand,amet,True,1344.0,7,gowal | jilola | khakharmala | lodhiyana | olanakhera,,,candidate for review
+rajsamand,bhim,39,rajsamand,bhim,True,1345.0,10,barar | barjal | chhapali | dunga ji ka gaon | hamela ki weir,,,candidate for review
+rajsamand,charbhuja hq gadhbore,25,rajsamand,kumbhalgarh,False,,8,antaliya | dhanin | gadhbor | gajpur | kharnota,,,candidate for review
+rajsamand,delwada,21,rajsamand,delvada,False,,2,nedach | salor,,,candidate for review
+rajsamand,deogarh,26,rajsamand,deogarh,True,1346.0,10,jeeran | kakrod | kalesariya | kundwa | lasani,,,candidate for review
+rajsamand,khamnor,30,rajsamand,khamnor,True,1347.0,12,bijnol | gunjol | khamnor | kothariya | machind,,,candidate for review
+rajsamand,kumbhalgarh,26,rajsamand,kumbhalgarh,True,1348.0,6,gawar | kakarwa | morcha | sameecha | taladari,,,candidate for review
+rajsamand,railmagra,38,rajsamand,railmagra,True,1349.0,8,banediya | charana | gogathala | jeetawas | kuraj,,,candidate for review
+rajsamand,rajsamand,44,rajsamand,rajsamand,True,1350.0,11,badarada | bhana | bhawa | binol | farara,,,candidate for review
+s. madhopur,bamanwas,49,s. madhopur,bamanwas,True,,13,bairada | barnala | batoda | bhinora | chandanholi,,,candidate for review
+s. madhopur,bonli,32,s. madhopur,bonli,True,,10,bagdoli | datuli | galadkala | hathdoli | hindupura,,,candidate for review
+s. madhopur,chauth ka barwara,27,s. madhopur,chouth ka barwada,False,,7,bhagwatgarh | bhedola | isarda | mui | pancholas,,,candidate for review
+s. madhopur,gangapur city,27,s. madhopur,gangapurcity,False,,9,baman baroda | barh kalan | bucholai | hirapur | jat baroda,,,candidate for review
+s. madhopur,gangapur city,27,s. madhopur,khandar,False,,1,talawara,,,candidate for review
+s. madhopur,khandar,35,s. madhopur,khandar,True,,11,akshaygarh | allapur | baler | barnavada | chitara,,,candidate for review
+s. madhopur,khandar,35,s. madhopur,gangapurcity,False,,1,talawada,,,candidate for review
+s. madhopur,malarna dungar,29,s. madhopur,malarna dungar,True,,8,bharja nadi | donaycha | jolanda | kundli nadi | sankada,,,candidate for review
+s. madhopur,sawai madhopur,41,s. madhopur,s.madhopur,False,,16,ajnoti | atoon kalan | badolas | gogor | jadavata,,,candidate for review
+s. madhopur,wajeerpur,22,s. madhopur,gangapurcity,False,,4,baglai | jeewli | khandeep | piloda,,,candidate for review
+salumber,geengla,21,udaipur,salumber,False,,8,gingla | gudel | idana | jawarda | kaduni,,,candidate for review
+salumber,jaisamand,29,udaipur,jaysamand,False,,3,adwas | naijhar | palodra,,,candidate for review
+salumber,jhallara,35,udaipur,jhallara,True,262257.0,6,bhabrana | budel | ghated | jharmal | sajnot,,,candidate for review
+salumber,lasadiya,29,udaipur,lasadia,False,6846.0,9,anjani | bedas | bedawal | chandaji ka guda | dhikiya,,,candidate for review
+salumber,salumbar,31,udaipur,salumber,False,1384.0,7,bamaniya | bassi samchot | dagar | dal | dharod,,,candidate for review
+salumber,salumbar,31,udaipur,jhallara,False,,2,banoda | samoda,,,candidate for review
+salumber,sarada,32,udaipur,sarada,True,1385.0,6,balua | katanwada | kharbar a | nathara | pal sarada,,,candidate for review
+salumber,semari,30,udaipur,semari,True,262269.0,6,bhorai | chandora | dhankawara | rathora | semari,,,candidate for review
+sikar,ajeetgarh,20,sikar,ajitgarh,False,,9,aspura | divrala | hardas ka bas | hathideh | hathora,,,candidate for review
+sikar,balaran,20,sikar,laxmangarh,False,,2,kheerwa | rinu,,,candidate for review
+sikar,danta ramgarh,23,sikar,dantaramgarh,False,1356.0,4,bharija | kankara | mundiyawas | sulyawas,,,candidate for review
+sikar,danta ramgarh,23,sikar,palsana,False,,1,kochhor,,,candidate for review
+sikar,dhod,31,sikar,dhod,True,1357.0,7,bosana | jana | nagwa | pewa | sami,,,candidate for review
+sikar,dhod gramin hq sikar,33,sikar,dhod,False,,5,harsh | kirdoli | kudan | mandota | palthana,,,candidate for review
+sikar,dhod gramin hq sikar,33,sikar,dantaramgarh,False,,2,banuda | khud,,,candidate for review
+sikar,fatehpur,28,sikar,fatehpur,True,1358.0,6,beswa | bibipur chhota | biraniya | deenwa ladkhani | garinda,,,candidate for review
+sikar,khachariyawas,19,sikar,dantaramgarh,False,,6,chak | karad | khachariyawas | khora | kuli,,,candidate for review
+sikar,khachariyawas,19,sikar,palsana,False,,1,lamiyan,,,candidate for review
+sikar,khandela,52,sikar,khandela,True,1359.0,11,chomu purohitan | garhbhopji | gokul ka bas | gurara | jaitusar,,,candidate for review
+sikar,lachhmangarh,25,sikar,laxmangarh,False,1360.0,5,alakhpura bogan | badusar | bathoth | ghassu | kumas jatan,,,candidate for review
+sikar,nechwa,26,sikar,nechwa,True,295268.0,6,bhilunda | dhahar ka bas | kachhwa | rulyana mali | suthoth,,,candidate for review
+sikar,neem ka thana,39,sikar,neemkathana,False,1361.0,9,bhudoli | chala | guhala | harjanpura | khadra,,,candidate for review
+sikar,neem ka thana,39,sikar,ajitgarh,False,,1,mokalwas,,,candidate for review
+sikar,palsana,28,sikar,palsana,True,295269.0,3,aloda | madani | samer,,,candidate for review
+sikar,patan,26,sikar,patan,True,262226.0,9,bega ki nangal | bihar | biharipur | chhaja ki nangal | dokan,,,candidate for review
+sikar,piprali,27,sikar,piprali,True,1362.0,4,bajor | jurathara | purohit ka bas | singhasan,,,candidate for review
+sikar,ramgarh shekhawati,24,sikar,fatehpur,False,,5,dadunda | kayamsar | khotiya | takhalsar | thedi,,,candidate for review
+sikar,sri madhopur,28,sikar,srimadhopur,False,1363.0,4,hanspur | jorawar nagar | mundru | thoi,,,candidate for review
+sirohi,abu road,43,sirohi,abu road,True,1364.0,14,amthala | bahadurpura | bhesasingh | chanar | chandela,,,candidate for review
+sirohi,bhavari,27,sirohi,pindwara,False,,7,dhanari | kachholi | mandwara dev | mandwara khalsa | nagpura,,,candidate for review
+sirohi,kalandri,20,sirohi,sirohi,False,,11,amlari | barloot | fungani | jaila | mandwariya,,,candidate for review
+sirohi,mandar,22,sirohi,reodar,False,,9,bant | bhatana | nimbaj | padar | peethapura,,,candidate for review
+sirohi,pindwara,30,sirohi,pindwara,True,1365.0,11,ajari | basantgarh | gharat | janapur | lotana,,,candidate for review
+sirohi,reodar,31,sirohi,reodar,True,1366.0,9,dabani | dak | dattani | dhan | gulabganj,,,candidate for review
+sirohi,sheoganj,28,sirohi,shivganj,False,1367.0,14,alpa | andor | arathwara | bagseen | chhibagaon,,,candidate for review
+sirohi,sirohi,21,sirohi,sirohi,True,1368.0,7,dodua | khambal | mankroda | padeev | sanpur,,,candidate for review
+tonk,deoli,48,tonk,deoli,True,1369.0,15,anwa | banthali | chandli | chandsinghpura | charnet,,,candidate for review
+tonk,malpura,22,tonk,malpura,True,1370.0,5,chabrana | dholi | indoli | morla | tordi,,,candidate for review
+tonk,newai,52,tonk,niwai,False,1371.0,9,chanani | dangarthal | gunsi | hanotiya bujurg | hingoniya bujurg,,,candidate for review
+tonk,pachevar,20,tonk,malpura,False,,5,antoli | deshma | ganvar | kacholiya | parli,,,candidate for review
+tonk,peeplu,31,tonk,piplu,False,,4,chogai | gahlod | kureda | naner,,,candidate for review
+tonk,todaraisingh,38,tonk,todaraisingh,True,1372.0,10,aliyari | botunda | datob | ganeti | indokiya,,,candidate for review
+tonk,tonk,26,tonk,tonk,True,1373.0,8,baroni | dakhiya | ghans | hathona | mehandwas,,,candidate for review
+tonk,uniara,45,tonk,uniara,True,1374.0,11,balithal | banetha | dhikoliya | kakod | khelniya,,,candidate for review
+udaipur,bargaon,30,udaipur,badgaon,False,1375.0,10,dhar | iswal | kadmal | kailashpuri | kathar,,,candidate for review
+udaipur,bhinder,32,udaipur,bhinder,True,1376.0,11,dharta | dhawariya | heenta | kedariya | kheroda,,,candidate for review
+udaipur,devla,26,udaipur,kotda,False,,8,dang | kham | merpur | mewaron ka math | palchha,,,candidate for review
+udaipur,ghasa,26,udaipur,mawali,False,,10,dabok | dhunimata | ghasa | khemli | mangthala,,,candidate for review
+udaipur,girwa,27,udaipur,girwa,True,1378.0,4,chanbora | kaya | lakarwas | tidi,,,candidate for review
+udaipur,girwa,27,udaipur,kurabad,False,,1,chansada,,,candidate for review
+udaipur,gogunda,39,udaipur,gogunda,True,1379.0,8,chhali | gogunda | madarda | madra | morwal,,,candidate for review
+udaipur,jhadol,34,udaipur,jhadol,True,1380.0,14,adol | badrana | baghpura | chandwas | godana,,,candidate for review
+udaipur,kalyanpur,20,,,False,,0,,,,no candidate
+udaipur,kherwara,36,udaipur,kherwada,False,1381.0,8,bayadi | heeka | jawas | katarwas | khanmeen,,,candidate for review
+udaipur,kotra,36,udaipur,kotda,False,1382.0,5,dehri | dhadhamta | gura | mahad | sawan ka kyara,,,candidate for review
+udaipur,kurabad,29,udaipur,kurabad,True,262276.0,8,bichhadi | dantisar | jagat | kurabad | ramaj,,,candidate for review
+udaipur,mavli,29,udaipur,mawali,False,1383.0,11,bhansol | bhimal | boyna | dhundiya | jewana,,,candidate for review
+udaipur,mavli,29,udaipur,jaysamand,False,,1,javad,,,candidate for review
+udaipur,naai,20,udaipur,girwa,False,,7,alsigarh | bachhar | barapal | dodawali | kharpina,,,candidate for review
+udaipur,nayagaon,31,udaipur,nayagaon,True,295178.0,7,dabaycha | demat | jayra | jhanjhri | kanbai,,,candidate for review
+udaipur,ogana,24,udaipur,jhadol,False,,6,atatiya | chokhlabara | kada | netaji ka bara | ranpur,,,candidate for review
+udaipur,ogana,24,udaipur,phalasiya,False,,4,bheshana | birothi | gurad | newaj,,,candidate for review
+udaipur,phalasiya,35,udaipur,phalasiya,True,262252.0,10,ambasa | devdavas | garanwas | kavel | kolyari,,,candidate for review
+udaipur,rishbhdeo,30,udaipur,hrushabhdev,False,,11,bharda | chikla | gadawat | jalpaka | kanuwara,,,candidate for review
+udaipur,sayra,35,udaipur,sayara,False,,13,bhanpura | chitrawas | dhol | diyan | ghanawal,,,candidate for review
+udaipur,sulav,23,udaipur,kotda,False,,6,bikarni | dadmiya | kaucha | khuna | rujiya khuna,,,candidate for review
+udaipur,vallabhnagar,28,udaipur,vallabhnagar,True,295182.0,8,adinda | balathal | bhatewar | daroli | gotipa,,,candidate for review
+udaipur,vallabhnagar,28,udaipur,gogunda,False,,1,majawada,,,candidate for review
+udaipur,vallabhnagar,28,udaipur,mawali,False,,1,nandwel,,,candidate for review

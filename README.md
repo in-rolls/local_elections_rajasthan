@@ -32,7 +32,7 @@ The [data guide](data/README.md) maps collections to their source records and re
 | [linkage/sarpanch_2005_2020.parquet](data/release/linkage/sarpanch_2005_2020.parquet) | 6,024 | Unambiguous GP link across all four years |
 | [linkage/sarpanch_2010_2015.parquet](data/release/linkage/sarpanch_2010_2015.parquet) | 7,899 | Unambiguous GP link between 2010 and 2015 |
 | [linkage/sarpanch_2015_2020.parquet](data/release/linkage/sarpanch_2015_2020.parquet) | 8,291 | Unambiguous GP link between 2015 and 2020 |
-| [linkage/sarpanch_2020_2026.parquet](data/release/linkage/sarpanch_2020_2026.parquet) | 3,040 | Unique block and GP names within a reviewed district pair |
+| [linkage/sarpanch_2020_2026.parquet](data/release/linkage/sarpanch_2020_2026.parquet) | 3,793 | Unique block and GP names within a reviewed district pair |
 | [linkage/sarpanch_lgd.parquet](data/release/linkage/sarpanch_lgd.parquet) | 24,465 | Sarpanch source record with an LGD GP code |
 | [nomination_stats.parquet](data/release/nomination_stats.parquet) | 13,473 | Gram Panchayat nomination-statistics record |
 | [sarpanch_candidates.parquet](data/release/sarpanch_candidates.parquet) | 68,202 | Contesting Sarpanch candidate |
