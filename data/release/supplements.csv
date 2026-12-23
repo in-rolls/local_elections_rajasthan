@@ -1,0 +1,15 @@
+source_table,n_rows,reason,sha256
+data/release/2020/sarpanch_candidate_events.parquet,67689,"Aggregate, source series or overlapping event extract",83e66e172059217b558276048d9e0b2be1fd6cf32716eef746bbe5578837f005
+data/release/2020/sarpanch_winner_events.parquet,11300,"Aggregate, source series or overlapping event extract",f33b1288167c9d6eb40b9a393edba91877b7a29c9c9e8b958918f4497c80e72b
+data/release/2026/council_bodies.parquet,458,"Aggregate, source series or overlapping event extract",5aeb816f0a22891567691e9251bd4f8ee9f9dbd74acecbe54f3c8f171abb5974
+data/release/2026/council_party_counts.parquet,10128,"Aggregate, source series or overlapping event extract",83005bddb632b8f11f9642e31aaf6295d3f2d7fe1d80a06bbb4ea751b2be554c
+data/release/2026/council_party_report_rows.parquet,1066,"Aggregate, source series or overlapping event extract",1ad37e4bdd035618e59d5dab3fab0613eca5714a1a20426fedee0ebc09fc1bab
+data/release/linkage/gp_lgd_crosswalk.parquet,6473,"Linkage, profile or inference supplement",3a30702011c86c2227542082f4dd44b83068d685d547de55736cbbebc27e0e40
+data/release/linkage/sarpanch_2005_2010.parquet,8320,"Linkage, profile or inference supplement",3507238fa021529cb2e79939df6f3a9662ef6989d78d44b65048421ba32b7a29
+data/release/linkage/sarpanch_2005_2020.parquet,6024,"Linkage, profile or inference supplement",a12d693532f2c42fd5bb6390a11633d3b682004bb838852300f7029fe2bbe406
+data/release/linkage/sarpanch_2010_2015.parquet,7899,"Linkage, profile or inference supplement",a4c9c42518993ae3f3d091b10d20dc97bb3e2f234fee6ed3022fb03dc3a8fffe
+data/release/linkage/sarpanch_2015_2020.parquet,8291,"Linkage, profile or inference supplement",077552570fefceca90ac8f9356267e2450b30b763be12944dd3fc76366d413ae
+data/release/linkage/sarpanch_2020_2026.parquet,4088,"Linkage, profile or inference supplement",4a65ddb1e8494c1fa558da7a268fe14fb4c40a6f4ae94f8d484a6ad1a6d0586a
+data/release/linkage/sarpanch_lgd.parquet,24465,"Linkage, profile or inference supplement",55920c4dc5843f6e8521a00c66482ce2f129c47e60b1f04bdbecb6c8067d0517
+data/release/nomination_stats.parquet,13473,"Aggregate, source series or overlapping event extract",417950c440284617d59b7d0caa103b675f6783a390fb9b5b7fa70581f9fdff08
+data/release/sarpanch_source_records.parquet,39520,"Aggregate, source series or overlapping event extract",0b1c9997f26b4ad0fe62aa639d9692b24cb117dbfda73f7002b4dd5a4e40c855
