@@ -3,7 +3,7 @@
 import pandas as pd
 
 from local_elections_rajasthan.build.block_review_2026 import block_routes, keys
-from local_elections_rajasthan.build.common import jaro_distance
+from local_elections_rajasthan.build.common import jaro_distance, save
 from local_elections_rajasthan.paths import MANUAL, table
 
 
@@ -106,7 +106,7 @@ def main():
         1.0 - jaro_distance(a, b)
         for a, b in zip(links.gp_2020, links.gp_2026, strict=True)
     ]
-    links.sort_values(ids).to_parquet(table("sarpanch_links_2020_2026"), index=False)
+    save(links.sort_values(ids), "sarpanch_links_2020_2026")
 
 
 if __name__ == "__main__":

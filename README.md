@@ -32,7 +32,7 @@ The [data guide](data/README.md) maps collections to their source records and re
 | [linkage/sarpanch_2005_2020.parquet](data/release/linkage/sarpanch_2005_2020.parquet) | 6,024 | Unambiguous GP link across all four years |
 | [linkage/sarpanch_2010_2015.parquet](data/release/linkage/sarpanch_2010_2015.parquet) | 7,899 | Unambiguous GP link between 2010 and 2015 |
 | [linkage/sarpanch_2015_2020.parquet](data/release/linkage/sarpanch_2015_2020.parquet) | 8,291 | Unambiguous GP link between 2015 and 2020 |
-| [linkage/sarpanch_2020_2026.parquet](data/release/linkage/sarpanch_2020_2026.parquet) | 4,088 | Unique block and GP names within a reviewed district pair |
+| [linkage/sarpanch_2020_2026.parquet](data/release/linkage/sarpanch_2020_2026.parquet) | 4,088 | One-to-one GP office link between 2020 and 2026 |
 | [linkage/sarpanch_lgd.parquet](data/release/linkage/sarpanch_lgd.parquet) | 24,465 | Sarpanch source record with an LGD GP code |
 | [nomination_stats.parquet](data/release/nomination_stats.parquet) | 13,473 | Gram Panchayat nomination-statistics record |
 | [sarpanch_candidates.parquet](data/release/sarpanch_candidates.parquet) | 68,202 | Contesting Sarpanch candidate |
@@ -41,6 +41,8 @@ The [data guide](data/README.md) maps collections to their source records and re
 | [ward_member_winners.parquet](data/release/ward_member_winners.parquet) | 110,296 | Ward-winning Panch record |
 
 <!-- datasets:end -->
+
+The 2020–2026 links pair Gram Panchayat offices across elections. The `link_basis` column distinguishes exact block and GP name matches from links based on reviewed block pairs, spelling variants or a documented manual review. A link does not establish that the boundaries stayed the same.
 
 The separate website collection is available as Parquet in `data/release/` (`sarpanch_candidates`, `sarpanch_winners`, `ward_member_winners`, `nomination_stats`; their row IDs in the 2020 event tables read `sarpanch_candidates:<row>` and `sarpanch_winners:<row>`). Its [conversion record](data/build/scrape_conversion.json) gives source and output hashes. The DOI [10.7910/DVN/6YPB5C](https://doi.org/10.7910/DVN/6YPB5C) identifies this deposited 2020–2022 collection, not the subsequently added 2005–2020 standardized files.
 
