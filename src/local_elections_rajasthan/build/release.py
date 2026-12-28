@@ -88,7 +88,7 @@ UNITS = {
     "sarpanch_links_2005_2010": "Unambiguous GP link between 2005 and 2010",
     "sarpanch_links_2010_2015": "Unambiguous GP link between 2010 and 2015",
     "sarpanch_links_2015_2020": "Unambiguous GP link between 2015 and 2020",
-    "sarpanch_links_2020_2026": "Unique block and GP names within a reviewed district pair",
+    "sarpanch_links_2020_2026": "One-to-one GP office link between 2020 and 2026",
     "sarpanch_links_2005_2020": "Unambiguous GP link across all four years",
     "gp_lgd_crosswalk": "Accepted election match key to LGD GP link",
     "sarpanch_lgd": "Sarpanch source record with an LGD GP code",
@@ -144,7 +144,7 @@ def same_values(expected, actual, name):
         )
 
 
-# What candidate_events, election_panels and geographic_bridge write.
+# Products rebuilt in the temporary elections directory.
 PRODUCTS = [
     "sarpanch_source_records",
     "sarpanch_candidate_events_2020",
@@ -152,6 +152,7 @@ PRODUCTS = [
     "sarpanch_links_2005_2010",
     "sarpanch_links_2010_2015",
     "sarpanch_links_2015_2020",
+    "sarpanch_links_2020_2026",
     "sarpanch_links_2005_2020",
     "gp_lgd_crosswalk",
     "sarpanch_lgd",
@@ -230,7 +231,12 @@ def verify():
             )
             same_values(pq.read_table(table(book)), pq.read_table(out / name), name)
         env = {**os.environ, "ELECTION_PRODUCTS_DIR": str(out / "elections")}
-        for stage in ("candidate_events", "election_panels", "geographic_bridge"):
+        for stage in (
+            "candidate_events",
+            "election_panels",
+            "link_2026",
+            "geographic_bridge",
+        ):
             subprocess.run(
                 [sys.executable, "-m", f"local_elections_rajasthan.build.{stage}"],
                 env=env,
@@ -242,9 +248,7 @@ def verify():
                 pq.read_table(out / "elections" / TABLES[key]),
                 key,
             )
-    print(
-        f"Verified {len(metadata_paths())} table records and rebuilt historical tables."
-    )
+    print(f"Verified {len(metadata_paths())} tables and rebuilt panels and links.")
 
 
 def main():
