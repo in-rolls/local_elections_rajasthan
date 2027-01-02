@@ -7,7 +7,7 @@ authors = [{ name = "Gaurav Sood" }, { name = "Suriyan Laohaprapanon" }]
 license = "MIT"
 license-files = ["LICENSE"]
 keywords = ["Rajasthan", "elections", "panchayats", "reservation", "data"]
-requires-python = ">=3.12"
+requires-python = ">=3.14"
 classifiers = ["Private :: Do Not Upload"]
 dependencies = ["pandas>=3.0", "numpy>=2.0", "rapidfuzz>=3.14", "pdfplumber>=0.11", "pyarrow==23.0.1"]
 
@@ -20,7 +20,7 @@ dev = ["ruff>=0.14"]
 
 [tool.ruff]
 line-length = 88
-target-version = "py312"
+target-version = "py314"
 
 [tool.ruff.lint]
 select = ["E", "W", "F", "I", "B", "UP", "SIM", "RUF"]
